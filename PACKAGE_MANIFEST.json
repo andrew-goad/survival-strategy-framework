@@ -88,8 +88,8 @@
       "sha256": "3c3d0163f3b5524ccc05647f385414d0913eda75dd75fe3ada03b99151953c92"
     },
     "docs/showcase/decisions.css": {
-      "bytes": 16563,
-      "sha256": "d046d345732adedecc35a922e01908771b8fb096e550261b45ecf8ac93fe1bee"
+      "bytes": 17396,
+      "sha256": "051af438fc3d75d1fd6a57dca17f461312eb2d5aeb98a580bfa43d79ed2d360b"
     },
     "docs/showcase/decisions.js": {
       "bytes": 6002,
@@ -140,8 +140,8 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 29332,
-      "sha256": "48adf109236b0093c08144d5b187b65f0cc4bfec2b54cfbfa120cc005455d452"
+      "bytes": 29445,
+      "sha256": "5112883a5e25341f78776203eb801da99e76aefc345e5c2e98eade3dec8299c6"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
