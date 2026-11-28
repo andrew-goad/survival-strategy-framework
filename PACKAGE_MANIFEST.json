@@ -16,8 +16,8 @@
       "sha256": "8f60b986ae7d01ce47072d26d114d200a4e1666b20819d57e4f448c3a93eb30a"
     },
     "PROJECT_ARTIFACT_MAP.md": {
-      "bytes": 4593,
-      "sha256": "f45868386a990f1ca91da9bf22626e2e20802de38f409757ae741dc0e70b26cf"
+      "bytes": 5076,
+      "sha256": "29918ca58dcbdd7f001f522ad771daa1f01372f7a7763421a3ccb06e77a9624b"
     },
     "README.md": {
       "bytes": 2727,
@@ -56,8 +56,8 @@
       "sha256": "14bd8ee90ed0f5bf747711ffb769965cf5ca5fa828348da64ab03580cc7f57f9"
     },
     "docs/showcase/abs-replay.html": {
-      "bytes": 7840,
-      "sha256": "19dc912c4b8aadb1596e93afe693c2523b9749625cc341c5d3c1b8dfbc111328"
+      "bytes": 7967,
+      "sha256": "f7b097c7064790bf30753510f0f0e045e55bbbe1402d54ad771fd9556f3838e6"
     },
     "docs/showcase/abs-replay.js": {
       "bytes": 13276,
@@ -124,8 +124,8 @@
       "sha256": "3454d49cabc5f82b57b371b1fbed6ddd7659fa25eb526aad6ac44bc07bfeb52d"
     },
     "docs/showcase/fourth-down.html": {
-      "bytes": 15730,
-      "sha256": "4442e8aeedd1495426f2031863f25e20cbf219c181bb9d16dd9781ab9af89af0"
+      "bytes": 15863,
+      "sha256": "21f5a087553b75faed14ae2d1a337c0a09790815aad7a00b4572f6a7f07c12ba"
     },
     "docs/showcase/fourth-down.js": {
       "bytes": 2826,
@@ -140,8 +140,8 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 29445,
-      "sha256": "5112883a5e25341f78776203eb801da99e76aefc345e5c2e98eade3dec8299c6"
+      "bytes": 29574,
+      "sha256": "ce5c261c602d41a25baba7be71f135a22b4bab73e8850250e9fa5cb7007e7e0b"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
@@ -160,8 +160,8 @@
       "sha256": "c541828ec426c890ef1c9ec41246b0dfccb6084a4238d208fa74908f9245d4cb"
     },
     "docs/showcase/mortgage-lock.html": {
-      "bytes": 7321,
-      "sha256": "bd513aeaba0d5aa03afdbd898d11d1ad165044255a63d1019e242f141d107558"
+      "bytes": 7448,
+      "sha256": "d0ad3379fae5fcc5c55f6988f3550c97a9f886b848e8d6a2beb64e6402320f12"
     },
     "docs/showcase/mortgage-lock.js": {
       "bytes": 12908,
