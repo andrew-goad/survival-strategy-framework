@@ -1,7 +1,7 @@
 {
-  "distribution": "Survival Strategy Framework | GitHub source",
+  "distribution": "Survival Strategy Framework | Four decisions about timing",
   "public_base": "620991e428942b0cc09faaafc111670ad35deca2",
-  "file_count": 341,
+  "file_count": 340,
   "files": {
     ".gitignore": {
       "bytes": 56,
@@ -20,10 +20,6 @@
       "sha256": "f45868386a990f1ca91da9bf22626e2e20802de38f409757ae741dc0e70b26cf"
     },
     "README.md": {
-      "bytes": 3133,
-      "sha256": "63abbb7867c54d971eb711e4a2e08eeba6f0eaf13c510f012ac3e8c9560fd480"
-    },
-    "README.offline.md": {
       "bytes": 2727,
       "sha256": "80f715196b6e505f6c36e3325d0695de6b65a8d7b35cbd09a74247a729b498ee"
     },
@@ -1367,6 +1363,5 @@
       "bytes": 1151,
       "sha256": "a7000d06e2b50ae93f074902b67d9396f94e2cd3c02757c32ce5f73f20075310"
     }
-  },
-  "operator_sha256": "5bdc915e6e043afc04eaeb60d14fc3793857676f440b5341af8c0e642bf0c015"
+  }
 }
