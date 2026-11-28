@@ -26,4 +26,4 @@ Open **index.html** from the extracted release to read the stories offline. To a
 
 ## Review the evidence
 
-[Business requirements](BUSINESS_REQUIREMENTS.md) · [Validation record](VALIDATION.md) · [Change log](CHANGELOG.md) · [Files and study guides](PROJECT_ARTIFACT_MAP.md)
+[Business requirements](BUSINESS_REQUIREMENTS.md) · [Validation record](VALIDATION.md) · [Change log](CHANGELOG.md) · [Files and study guides](PROJECT_ARTIFACT_MAP.md) · [Development history](docs/AI_COLLABORATION.md)

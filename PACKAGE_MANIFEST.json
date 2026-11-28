@@ -1,7 +1,7 @@
 {
   "distribution": "Survival Strategy Framework | GitHub source",
   "public_base": "620991e428942b0cc09faaafc111670ad35deca2",
-  "file_count": 341,
+  "file_count": 342,
   "files": {
     ".gitignore": {
       "bytes": 56,
@@ -20,8 +20,8 @@
       "sha256": "29918ca58dcbdd7f001f522ad771daa1f01372f7a7763421a3ccb06e77a9624b"
     },
     "README.md": {
-      "bytes": 3266,
-      "sha256": "fbb2166d49036ee60f6a8a19d82ea10d9124c0216db1f4d249a82fa5770ae799"
+      "bytes": 3317,
+      "sha256": "52273831834765e4fe519403006c231c5f1bfaef672770f7723529485d65975a"
     },
     "README.offline.md": {
       "bytes": 2727,
@@ -38,6 +38,10 @@
     "VALIDATION.md": {
       "bytes": 29638,
       "sha256": "06d21d4950756accee2fb65d22c3fcaa28d7b0c6a669749fe3ac7981d3c3e3d4"
+    },
+    "docs/AI_COLLABORATION.md": {
+      "bytes": 3639,
+      "sha256": "f45ceb478c4673268594cd36a05e81d0644fe7a58b36bef699bf3078b54cec7d"
     },
     "docs/Enterprise Survival Strategy Framework Architecture.png": {
       "bytes": 1893482,
@@ -144,8 +148,8 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 29574,
-      "sha256": "ce5c261c602d41a25baba7be71f135a22b4bab73e8850250e9fa5cb7007e7e0b"
+      "bytes": 29701,
+      "sha256": "f8fea52e57189b28f6c18579cd1c45362edfb246f586bc17839a3f4dbc94b31b"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
