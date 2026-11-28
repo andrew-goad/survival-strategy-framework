@@ -1,0 +1,153 @@
+{
+  "title": "How long does a Supreme Court nomination stay pending?",
+  "question": "How long does a formally submitted U.S. Supreme Court nomination remain pending?",
+  "intro": "The Senate can confirm or reject a nomination. The president can withdraw it, and the Senate can return it. Each outcome ends that submission’s time on the calendar. Following every formal nomination from 1981 through 2022 shows how long that process took.",
+  "entry": "The date on the president’s formal nomination letter to the Senate.",
+  "event": "The nomination is confirmed, rejected, withdrawn, or returned to the president.",
+  "censor": "The nomination remains pending at the end of the chosen observation date.",
+  "unit": "Calendar days per formal nomination",
+  "cutoff": "December 31, 2022",
+  "metrics": [
+    {
+      "label": "Formal nominations",
+      "value": "20",
+      "detail": "16 confirmed, two withdrawn, one rejected and one returned."
+    },
+    {
+      "label": "Median time pending",
+      "value": "66 days",
+      "detail": "First day when at least half the submissions had reached a disposition."
+    },
+    {
+      "label": "Pending after 60 days",
+      "value": "13/20",
+      "detail": "At day 60, five had been confirmed and two withdrawn. Seven had ended in total."
+    }
+  ],
+  "chart": {
+    "title": "Share of nominations still pending",
+    "x_label": "Days from the formal nomination letter",
+    "y_label": "Share still pending",
+    "series": [
+      {
+        "name": "1981–2022 nominations",
+        "points": [
+          [
+            0,
+            1.0
+          ],
+          [
+            21,
+            0.95
+          ],
+          [
+            23,
+            0.9
+          ],
+          [
+            27,
+            0.85
+          ],
+          [
+            33,
+            0.8
+          ],
+          [
+            38,
+            0.75
+          ],
+          [
+            39,
+            0.7
+          ],
+          [
+            42,
+            0.65
+          ],
+          [
+            65,
+            0.55
+          ],
+          [
+            66,
+            0.5
+          ],
+          [
+            69,
+            0.45
+          ],
+          [
+            73,
+            0.4
+          ],
+          [
+            82,
+            0.35
+          ],
+          [
+            85,
+            0.3
+          ],
+          [
+            87,
+            0.25
+          ],
+          [
+            88,
+            0.2
+          ],
+          [
+            89,
+            0.15
+          ],
+          [
+            99,
+            0.1
+          ],
+          [
+            108,
+            0.05
+          ],
+          [
+            293,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "case": {
+    "title": "What could an observer know on October 15, 2020?",
+    "text": "Amy Coney Barrett’s nomination had been pending for 16 days. It contributes 16 observed days to the historical replay, then leaves the risk set through administrative censoring. With the October 26 confirmation available, the completed record has an event at day 27.",
+    "timeline": [
+      {
+        "label": "September 29, 2020",
+        "detail": "The formal nomination letter starts the clock."
+      },
+      {
+        "label": "October 15, 2020",
+        "detail": "The replay ends while the submission is pending. Its later result is hidden."
+      },
+      {
+        "label": "October 26, 2020",
+        "detail": "Confirmation ends the nomination after 27 elapsed days."
+      }
+    ]
+  },
+  "limitations": [
+    "The historical list uses the date on the president’s letter. A press announcement, hearing, floor vote and swearing-in measure different stages.",
+    "The 20 submissions belong to 19 people. John Roberts’s withdrawn associate-justice nomination and his subsequent chief-justice nomination concern separate seats.",
+    "At day 60, 5/20 were confirmed (25%), 2/20 ended another way (10%), and 13/20 remained pending (65%). The complement of the pending curve is the chance of any disposition in this cohort.",
+    "One nomination remained pending beyond day 108. Merrick Garland’s formal return at day 293 accounts for the final drop. This small historical cohort describes past Senate proceedings. Future Senate conditions may differ."
+  ],
+  "sources": [
+    {
+      "label": "U.S. Senate historical nomination table and date definitions",
+      "url": "https://www.senate.gov/legislative/nominations/SupremeCourtNominations1789present.htm"
+    },
+    {
+      "label": "Senate floor activity, January 3, 2017 (Garland return)",
+      "url": "https://www.senate.gov/legislative/LIS/floor_activity/2017/01_03_2017_final114_Senate_Floor.htm"
+    }
+  ]
+}

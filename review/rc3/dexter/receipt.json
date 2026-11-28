@@ -1,0 +1,106 @@
+{
+  "source_basis": "Showtime original casting announcement and CBS pilot regular list reconciled; Paramount original-series catalog and episode-specific narrative summary; contemporary pilot, penultimate and finale accounts. See labs/dexter/sources.json and row-specific evidence keys in roster.csv.",
+  "independent_original_episode_order": {
+    "provider": "TVmaze, show 161 original Dexter, regular episodes",
+    "url": "https://api.tvmaze.com/singlesearch/shows?q=dexter&embed=episodes",
+    "raw_sha256": "09c1f7bbe97f531c1e7ffb2f2df9b7692b00933c0532d3c8a44326a4f37385e4",
+    "regular_episodes": 96,
+    "episodes_per_season": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "first_original_airdate": "2006-10-01",
+    "last_original_airdate": "2013-09-22"
+  },
+  "pilot_regulars": 7,
+  "pre_entry_death_excluded": 1,
+  "snapshots": {
+    "96": {
+      "records": 6,
+      "events": 4,
+      "risk_table": [
+        {
+          "episode": 24,
+          "at_risk": 6,
+          "events": 1,
+          "censored": 0,
+          "event_free": "5/6"
+        },
+        {
+          "episode": 48,
+          "at_risk": 5,
+          "events": 1,
+          "censored": 0,
+          "event_free": "2/3"
+        },
+        {
+          "episode": 84,
+          "at_risk": 4,
+          "events": 1,
+          "censored": 0,
+          "event_free": "1/2"
+        },
+        {
+          "episode": 96,
+          "at_risk": 3,
+          "events": 1,
+          "censored": 2,
+          "event_free": "1/3"
+        }
+      ]
+    },
+    "95": {
+      "records": 6,
+      "events": 3,
+      "risk_table": [
+        {
+          "episode": 24,
+          "at_risk": 6,
+          "events": 1,
+          "censored": 0,
+          "event_free": "5/6"
+        },
+        {
+          "episode": 48,
+          "at_risk": 5,
+          "events": 1,
+          "censored": 0,
+          "event_free": "2/3"
+        },
+        {
+          "episode": 84,
+          "at_risk": 4,
+          "events": 1,
+          "censored": 0,
+          "event_free": "1/2"
+        },
+        {
+          "episode": 95,
+          "at_risk": 3,
+          "events": 0,
+          "censored": 3,
+          "event_free": "1/2"
+        }
+      ]
+    }
+  },
+  "episode_48_denominators": {
+    "observed_by_48": 2,
+    "all_pilot_eligible": 6,
+    "all_eventual_events": 4
+  },
+  "sha256": {
+    "roster.csv": "4512a29e1395df781e91642adfd18b77b6eb333175e542af2af4833eaeca361b",
+    "sources.json": "a37fa4cddf24081450b24ad31c0a37f93fc79bac50272252519a5f9b26b2a19b",
+    "cohort.csv": "cc09aadd0adfea217b8f709166fc80556cb29eeacc8530f2fcad6a7f5af8278b",
+    "cohort-episode-95.csv": "90fee653c17fc5045694fee1e5d74450fba50c41e65f95e258480478b044417d",
+    "question.json": "9dfefbd1e405177a0674984327048deee4aa7a407bcc137ad8e6252471b4ac3a",
+    "exhibit.json": "edd4e1203b9134eaa6c75941a174859e0c045fc10d4372662d65e6c85cd3ebff"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "groups": [
+    {
+      "group": "Auto-renew on",
+      "customers": 6825,
+      "steps": 2329,
+      "max_absolute_difference_from_lifelines": 4.9959147929712344e-11,
+      "horizons": [
+        {
+          "month": 0,
+          "retained": 1,
+          "atRisk": 6825
+        },
+        {
+          "month": 6,
+          "retained": 0.7901831502,
+          "atRisk": 5393
+        },
+        {
+          "month": 12,
+          "retained": 0.6796052404,
+          "atRisk": 3430
+        },
+        {
+          "month": 18,
+          "retained": 0.6073121731,
+          "atRisk": 1475
+        }
+      ]
+    },
+    {
+      "group": "Auto-renew off",
+      "customers": 675,
+      "steps": 448,
+      "max_absolute_difference_from_lifelines": 4.9988679862167373e-11,
+      "horizons": [
+        {
+          "month": 0,
+          "retained": 1,
+          "atRisk": 675
+        },
+        {
+          "month": 6,
+          "retained": 0.4222222222,
+          "atRisk": 285
+        },
+        {
+          "month": 12,
+          "retained": 0.3117969367,
+          "atRisk": 173
+        },
+        {
+          "month": 18,
+          "retained": 0.2581058942,
+          "atRisk": 75
+        }
+      ]
+    }
+  ],
+  "public_source_sha256": "c3752e201853ee91ecab3411d3ae6bae16e751547851f12aa3836a7ec87549b4",
+  "byte_identical_rebuild": true
+}

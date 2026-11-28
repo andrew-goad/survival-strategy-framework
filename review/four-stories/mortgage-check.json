@@ -1,0 +1,33 @@
+{
+  "origins_verified": 203,
+  "illustrative_payments": {
+    "2024-09-05": [
+      2178,
+      2144,
+      2119,
+      2116,
+      2126
+    ],
+    "2024-09-19": [
+      2119,
+      2116,
+      2126,
+      2171,
+      2198
+    ]
+  },
+  "later_date_scores": {
+    "2024": {
+      "mortgage_only_brier": 0.149375,
+      "with_treasury_brier": 0.14820106
+    },
+    "2025": {
+      "mortgage_only_brier": 0.08997848,
+      "with_treasury_brier": 0.09196921
+    },
+    "2026": {
+      "mortgage_only_brier": 0.04261659,
+      "with_treasury_brier": 0.04345301
+    }
+  }
+}

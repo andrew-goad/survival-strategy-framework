@@ -1,0 +1,300 @@
+{
+  "runtime": {
+    "system": "Linux",
+    "python": "3.12.14",
+    "powershell": "7.7.0",
+    "browser": "headless Chromium"
+  },
+  "commands": "Run replay_input_controls.py from this directory or the project root with --output and optionally --chromium. The supplied RC3 evidence ZIP contains payoff/forecast_fixture.py for the 48-merchant fixture and model/alias_probe.py for the independent outcome-copy reproduction.",
+  "baseline_package_sha256": "9f599742c864e2b364c66a9b6f8d5e25b79b34cdd622acc7703dc4703f36b3d0",
+  "rc3": {
+    "median": {
+      "late events": {
+        "expected": 12,
+        "native_median": 300.0,
+        "records": 24,
+        "event_free_day_12": 0.5000000000000001
+      },
+      "censored tail": {
+        "expected": 12,
+        "native_median": null,
+        "records": 24,
+        "event_free_day_12": 0.5000000000000001
+      },
+      "above half": {
+        "expected": 300,
+        "native_median": 300.0,
+        "records": 25,
+        "event_free_day_12": 0.52
+      },
+      "above half, censored": {
+        "expected": null,
+        "native_median": null,
+        "records": 25,
+        "event_free_day_12": 0.52
+      }
+    },
+    "outcome_copy": {
+      "-Fit": {
+        "original_exit": 0,
+        "altered_exit": 0,
+        "new_output_installed": true,
+        "attempt_on_existing_exit": 2,
+        "all_prior_files_preserved": true,
+        "prior_files": 47,
+        "original_concordance": 0.6050688726774478,
+        "altered_concordance": 0.9689133742195972
+      },
+      "-CompareModels": {
+        "original_exit": 0,
+        "altered_exit": 1,
+        "new_output_installed": false,
+        "attempt_on_existing_exit": 2,
+        "all_prior_files_preserved": true,
+        "prior_files": 3,
+        "rejection": "Comparison failed: Predictor 'service_metric' copies, or is named as a transformation of, an outcome or ID. Use only measurements available at entry."
+      }
+    }
+  },
+  "rc4": {
+    "median": {
+      "late events": {
+        "expected": 12,
+        "native_median": 12.0,
+        "records": 24,
+        "event_free_day_12": 0.5000000000000001,
+        "browser_readout": "The estimated median time to the event is 12 days, when the event-free curve first reaches 50% or less."
+      },
+      "censored tail": {
+        "expected": 12,
+        "native_median": 12.0,
+        "records": 24,
+        "event_free_day_12": 0.5000000000000001,
+        "browser_readout": "The estimated median time to the event is 12 days, when the event-free curve first reaches 50% or less."
+      },
+      "above half": {
+        "expected": 300,
+        "native_median": 300.0,
+        "records": 25,
+        "event_free_day_12": 0.52,
+        "browser_readout": "The estimated median time to the event is 300 days, when the event-free curve first reaches 50% or less."
+      },
+      "above half, censored": {
+        "expected": null,
+        "native_median": null,
+        "records": 25,
+        "event_free_day_12": 0.52,
+        "browser_readout": "The estimated event-free curve stays above 50% throughout observed follow-up."
+      }
+    },
+    "outcome_copy": {
+      "-Fit": {
+        "original_exit": 0,
+        "altered_exit": 1,
+        "new_output_installed": false,
+        "attempt_on_existing_exit": 2,
+        "all_prior_files_preserved": true,
+        "prior_files": 47,
+        "original_concordance": 0.6050688726774478,
+        "rejection": "Study failed: Predictor 'service_metric' copies, or is named as a transformation of, an outcome or ID. Use only measurements available at entry."
+      },
+      "-CompareModels": {
+        "original_exit": 0,
+        "altered_exit": 1,
+        "new_output_installed": false,
+        "attempt_on_existing_exit": 2,
+        "all_prior_files_preserved": true,
+        "prior_files": 3,
+        "rejection": "Comparison failed: Predictor 'service_metric' copies, or is named as a transformation of, an outcome or ID. Use only measurements available at entry."
+      }
+    },
+    "report_aliases": [
+      {
+        "helper": "day30.py",
+        "source": "training",
+        "kind": "direct",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30.py",
+        "source": "training",
+        "kind": "relative",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30.py",
+        "source": "training",
+        "kind": "symlink",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30.py",
+        "source": "training",
+        "kind": "hardlink",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30.py",
+        "source": "holdout",
+        "kind": "direct",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30.py",
+        "source": "holdout",
+        "kind": "relative",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30.py",
+        "source": "holdout",
+        "kind": "symlink",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30.py",
+        "source": "holdout",
+        "kind": "hardlink",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "training",
+        "kind": "direct",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "training",
+        "kind": "relative",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "training",
+        "kind": "symlink",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "training",
+        "kind": "hardlink",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "holdout",
+        "kind": "direct",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "holdout",
+        "kind": "relative",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "holdout",
+        "kind": "symlink",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "holdout",
+        "kind": "hardlink",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "public-endpoints",
+        "kind": "direct",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "public-endpoints",
+        "kind": "relative",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "public-endpoints",
+        "kind": "symlink",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      },
+      {
+        "helper": "day30_25k.py",
+        "source": "public-endpoints",
+        "kind": "hardlink",
+        "exit": 1,
+        "destination_rejected_before_ingestion": true,
+        "all_source_hashes_preserved": true
+      }
+    ]
+  },
+  "independent_disposable_forecast_ledger": {
+    "path_days_each_source": 5760,
+    "rc3": {
+      "training_paths": 48,
+      "holdout_paths": 48,
+      "ordinary_return": 0,
+      "source_hash_before": "ac3987dc42eb216801688398a72434d0da269c359e8f07b2a2dd54f7e0263d2c",
+      "alias_exit": 0,
+      "alias_stdout": "Completed day-30 study on 48 training and 48 held-out eligible paths",
+      "source_hash_after": "321699497a80026c6c4563812af0ebbbb776ffbbef8fdd138c2c2d1e7f69f0ec",
+      "written_source_matches_healthy_report": true,
+      "outcome": "input replaced"
+    },
+    "rc4": {
+      "training_paths": 48,
+      "holdout_paths": 48,
+      "ordinary_return": 0,
+      "source_hash_before": "ac3987dc42eb216801688398a72434d0da269c359e8f07b2a2dd54f7e0263d2c",
+      "alias_exit": 1,
+      "alias_stdout": "",
+      "source_hash_after": "ac3987dc42eb216801688398a72434d0da269c359e8f07b2a2dd54f7e0263d2c",
+      "written_source_matches_healthy_report": false,
+      "outcome": "input preserved"
+    }
+  },
+  "private_ledger_fresh_refits": "fresh-msbf-refits.json"
+}

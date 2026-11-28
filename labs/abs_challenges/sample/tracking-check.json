@@ -1,0 +1,31 @@
+{
+  "sample_statcast_csv_sha256": "77bcfbc56454caa015b0cd931ad7f2857e1e15ece2c85cc99aabf757b2c057e7",
+  "result": {
+    "joined": 825,
+    "tracked_takes": 451,
+    "missing_coordinates_on_takes": 0,
+    "reviewed_checked": 15,
+    "reviewed_disagreements": 0,
+    "passed_checked": 407,
+    "estimated_misses": 13,
+    "passed_with_one": 123,
+    "estimated_misses_with_one": 6,
+    "passes_within_one_tenth_inch_of_threshold": 0,
+    "estimated_missed_pitch_ids": [
+      "e5e56293-fa71-3894-8568-add99c87611e",
+      "09ee175a-d2e4-3e8b-9f08-aa8a21e371dc",
+      "da844701-6fae-3a3b-b062-6dc7897e16ec",
+      "ee048642-253a-3eea-a9bb-0fe849f2b5d0",
+      "58b44adc-5cde-3d6a-a1cd-bf8e90515870",
+      "48777d2e-9f74-30cc-9a7a-3a178096afda",
+      "a60e783f-912f-3281-b11d-e559c861f391",
+      "f8bb0e4c-ce92-3d88-8141-bfce52fab134",
+      "0ca149b6-135d-32e2-9e29-fdf5bda85cb6",
+      "58259f2c-3ab0-3aa4-852f-d7d55a8fdb82",
+      "f36b6dca-d526-3238-890f-01e1fe4ec1cc",
+      "b6b933b3-d28f-31b7-ab9f-e295c4c565be",
+      "29aca2c7-6151-3c17-a253-54a1d4f3b8fa"
+    ],
+    "reviewed_disagreement_ids": []
+  }
+}

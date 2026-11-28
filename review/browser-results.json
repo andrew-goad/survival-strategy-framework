@@ -1,0 +1,30 @@
+[
+  {
+    "viewport": 320,
+    "javascript_errors": [],
+    "http_requests": [],
+    "missing_local_links": [],
+    "document_width": 320
+  },
+  {
+    "viewport": 390,
+    "javascript_errors": [],
+    "http_requests": [],
+    "missing_local_links": [],
+    "document_width": 390
+  },
+  {
+    "viewport": 768,
+    "javascript_errors": [],
+    "http_requests": [],
+    "missing_local_links": [],
+    "document_width": 768
+  },
+  {
+    "viewport": 1440,
+    "javascript_errors": [],
+    "http_requests": [],
+    "missing_local_links": [],
+    "document_width": 1440
+  }
+]

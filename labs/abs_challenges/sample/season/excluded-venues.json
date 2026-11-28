@@ -1,0 +1,45 @@
+{
+  "MLB_explanation": "https://www.mlb.com/news/abs-challenge-system-mlb-2026",
+  "games": [
+    {
+      "game_pk": 823669,
+      "date": "2026-08-13",
+      "away": "Philadelphia Phillies",
+      "home": "Minnesota Twins",
+      "venue": "Field of Dreams",
+      "counter_present": false,
+      "abs_reviews": 0,
+      "source": "https://statsapi.mlb.com/api/v1.1/game/823669/feed/live"
+    },
+    {
+      "game_pk": 823745,
+      "date": "2026-08-23",
+      "away": "Atlanta Braves",
+      "home": "Milwaukee Brewers",
+      "venue": "Journey Bank Ballpark",
+      "counter_present": false,
+      "abs_reviews": 0,
+      "source": "https://statsapi.mlb.com/api/v1.1/game/823745/feed/live"
+    },
+    {
+      "game_pk": 825093,
+      "date": "2026-04-25",
+      "away": "San Diego Padres",
+      "home": "Arizona Diamondbacks",
+      "venue": "Estadio Alfredo Harp Helu",
+      "counter_present": false,
+      "abs_reviews": 0,
+      "source": "https://statsapi.mlb.com/api/v1.1/game/825093/feed/live"
+    },
+    {
+      "game_pk": 825094,
+      "date": "2026-04-26",
+      "away": "San Diego Padres",
+      "home": "Arizona Diamondbacks",
+      "venue": "Estadio Alfredo Harp Helu",
+      "counter_present": false,
+      "abs_reviews": 0,
+      "source": "https://statsapi.mlb.com/api/v1.1/game/825094/feed/live"
+    }
+  ]
+}

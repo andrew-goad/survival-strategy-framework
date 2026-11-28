@@ -1,0 +1,39 @@
+{
+  "train_games": 797,
+  "test_games": 1017,
+  "test_decisions": 3338,
+  "test_seasons": {
+    "2020": 473,
+    "2021": 467,
+    "2022": 609,
+    "2023": 633,
+    "2024": 570,
+    "2025": 586
+  },
+  "reconciliation": {
+    "all": {
+      "n": 3338,
+      "minute_return": 2171,
+      "brier": {
+        "clock_minute_return": 0.08108453,
+        "clock_action_minute_return": 0.08086512,
+        "state_minute_return": 0.07627309,
+        "clock_any_return": 0.07560942,
+        "clock_action_any_return": 0.07226383,
+        "state_any_return": 0.06760254
+      }
+    },
+    "trailing_late_field_goal": {
+      "n": 170,
+      "minute_return": 36,
+      "brier": {
+        "clock_minute_return": 0.09424914,
+        "clock_action_minute_return": 0.0943487,
+        "state_minute_return": 0.08795886,
+        "clock_any_return": 0.1284115,
+        "clock_action_any_return": 0.13314054,
+        "state_any_return": 0.1340179
+      }
+    }
+  }
+}

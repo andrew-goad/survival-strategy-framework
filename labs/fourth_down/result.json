@@ -1,0 +1,1124 @@
+{
+  "train_seasons": [
+    2015,
+    2019
+  ],
+  "test_seasons": [
+    2020,
+    2025
+  ],
+  "train_n": 2674,
+  "train_games": 797,
+  "fit": "Fixed penalized multinomial logistic regression, C=1, standardized training-only features.",
+  "source_sha256": "abe263c6ff02d43fb5118421835e265a78ebd6605279f01c56fbfb1fcc4dcb40",
+  "sklearn": "1.9.1",
+  "holdout": {
+    "all": {
+      "decisions": 3338,
+      "games": 1017,
+      "endpoints": {
+        "any_return": {
+          "events": 2600,
+          "observed": 0.7789095266626722,
+          "models": {
+            "clock": {
+              "mean": 0.7905244319196895,
+              "brier": 0.0756094181334503
+            },
+            "clock_action": {
+              "mean": 0.7869824713500365,
+              "brier": 0.07226382549930095
+            },
+            "state": {
+              "mean": 0.7862328469660217,
+              "brier": 0.0676025368425563
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.01101355700058357,
+            -0.0051261137221295435
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.007116067134969334,
+            -0.002351693660576537
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 411,
+              "predicted": 0.07931047290125572,
+              "actual": 0.0413625304136253
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 161,
+              "predicted": 0.2878367121645719,
+              "actual": 0.33540372670807456
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 149,
+              "predicted": 0.5061169637162706,
+              "actual": 0.5637583892617449
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 262,
+              "predicted": 0.7197675750365263,
+              "actual": 0.7213740458015268
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 2355,
+              "predicted": 0.9687967710821123,
+              "actual": 0.9579617834394905
+            }
+          ]
+        },
+        "minute_return": {
+          "events": 2171,
+          "observed": 0.6503894547633313,
+          "models": {
+            "clock": {
+              "mean": 0.6701029499679736,
+              "brier": 0.08108452931993855
+            },
+            "clock_action": {
+              "mean": 0.669278506100501,
+              "brier": 0.0808651198878648
+            },
+            "state": {
+              "mean": 0.6642972133168685,
+              "brier": 0.07627309372945712
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.0070515190748936816,
+            -0.002501239796090049
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.0069449742663948546,
+            -0.0023241900589790077
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 728,
+              "predicted": 0.036288507762850725,
+              "actual": 0.019230769230769232
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 245,
+              "predicted": 0.2907905036669435,
+              "actual": 0.2979591836734694
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 214,
+              "predicted": 0.5086193700649878,
+              "actual": 0.5186915887850467
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 308,
+              "predicted": 0.7040349769081358,
+              "actual": 0.6785714285714286
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 1843,
+              "predicted": 0.9734536478135308,
+              "actual": 0.9571351058057515
+            }
+          ]
+        }
+      },
+      "observed_returns": {
+        "n": 2600,
+        "median_seconds_left": 247.0,
+        "median_yards_to_goal": 74.0
+      }
+    },
+    "trailing_late": {
+      "decisions": 735,
+      "games": 540,
+      "endpoints": {
+        "any_return": {
+          "events": 285,
+          "observed": 0.3877551020408163,
+          "models": {
+            "clock": {
+              "mean": 0.49687584858508815,
+              "brier": 0.1519424736596612
+            },
+            "clock_action": {
+              "mean": 0.4507746278040583,
+              "brier": 0.1391378284364868
+            },
+            "state": {
+              "mean": 0.40324583031382594,
+              "brier": 0.13500460030100142
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.02778324168912031,
+            -0.00582157465807948
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.012832913030535973,
+            0.004494113251681
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 294,
+              "predicted": 0.07263059558622635,
+              "actual": 0.030612244897959183
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 103,
+              "predicted": 0.2931029047547546,
+              "actual": 0.33980582524271846
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 86,
+              "predicted": 0.5092037647815776,
+              "actual": 0.5581395348837209
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 122,
+              "predicted": 0.7131443125310276,
+              "actual": 0.7377049180327869
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 130,
+              "predicted": 0.8772889314505443,
+              "actual": 0.7923076923076923
+            }
+          ]
+        },
+        "minute_return": {
+          "events": 171,
+          "observed": 0.23265306122448978,
+          "models": {
+            "clock": {
+              "mean": 0.2699689322468609,
+              "brier": 0.11034694597698873
+            },
+            "clock_action": {
+              "mean": 0.25809666498747463,
+              "brier": 0.10659784947591015
+            },
+            "state": {
+              "mean": 0.24080281819239618,
+              "brier": 0.10044440907565097
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.01616051853381133,
+            -0.003259238878242207
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.012130537814126284,
+            0.00021322078161886316
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 432,
+              "predicted": 0.03361730301325165,
+              "actual": 0.013888888888888888
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 89,
+              "predicted": 0.29222234095524313,
+              "actual": 0.3146067415730337
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 84,
+              "predicted": 0.5015995103946256,
+              "actual": 0.5238095238095238
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 106,
+              "predicted": 0.7013563301542306,
+              "actual": 0.6886792452830188
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 24,
+              "predicted": 0.8325615939655352,
+              "actual": 0.8333333333333334
+            }
+          ]
+        }
+      },
+      "observed_returns": {
+        "n": 285,
+        "median_seconds_left": 87.0,
+        "median_yards_to_goal": 75.0
+      }
+    },
+    "trailing_late_field_goal": {
+      "decisions": 170,
+      "games": 155,
+      "endpoints": {
+        "any_return": {
+          "events": 69,
+          "observed": 0.40588235294117647,
+          "models": {
+            "clock": {
+              "mean": 0.44032679154082927,
+              "brier": 0.12841150298551243
+            },
+            "clock_action": {
+              "mean": 0.47876481667904114,
+              "brier": 0.13314054157607766
+            },
+            "state": {
+              "mean": 0.474018200675816,
+              "brier": 0.13401790449553877
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.005281780392856475,
+            0.017103354324945814
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.010106455744815751,
+            0.011985296583120274
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 68,
+              "predicted": 0.07997582765955061,
+              "actual": 0.014705882352941176
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 16,
+              "predicted": 0.28941904359896853,
+              "actual": 0.375
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 12,
+              "predicted": 0.5030883207956617,
+              "actual": 0.5833333333333334
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 15,
+              "predicted": 0.7405144633588319,
+              "actual": 0.6
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 59,
+              "predicted": 0.9045636667207689,
+              "actual": 0.7796610169491526
+            }
+          ]
+        },
+        "minute_return": {
+          "events": 36,
+          "observed": 0.21176470588235294,
+          "models": {
+            "clock": {
+              "mean": 0.24093648932677572,
+              "brier": 0.09424914014333689
+            },
+            "clock_action": {
+              "mean": 0.24304685114572544,
+              "brier": 0.09434869814219746
+            },
+            "state": {
+              "mean": 0.2625517187648626,
+              "brier": 0.08795886242634646
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.015595430232181408,
+            0.0034630403129944664
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.016067205041975677,
+            0.003259442717606116
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 98,
+              "predicted": 0.013522119275211764,
+              "actual": 0.01020408163265306
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 19,
+              "predicted": 0.30730427024565493,
+              "actual": 0.10526315789473684
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 14,
+              "predicted": 0.4991468659670361,
+              "actual": 0.35714285714285715
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 21,
+              "predicted": 0.732241848894866,
+              "actual": 0.6666666666666666
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 18,
+              "predicted": 0.8391504675587639,
+              "actual": 0.7777777777777778
+            }
+          ]
+        }
+      },
+      "observed_returns": {
+        "n": 69,
+        "median_seconds_left": 65.0,
+        "median_yards_to_goal": 74.0
+      }
+    },
+    "field_goal": {
+      "decisions": 931,
+      "games": 659,
+      "endpoints": {
+        "any_return": {
+          "events": 750,
+          "observed": 0.8055853920515574,
+          "models": {
+            "clock": {
+              "mean": 0.7822029159760244,
+              "brier": 0.0625402017371276
+            },
+            "clock_action": {
+              "mean": 0.8078424162629502,
+              "brier": 0.061839888706482035
+            },
+            "state": {
+              "mean": 0.8199721558891321,
+              "brier": 0.055646932555621746
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.011293969941370972,
+            -0.002790514447040173
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.0095850770560234,
+            -0.002770513341672132
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 109,
+              "predicted": 0.09001323658005858,
+              "actual": 0.01834862385321101
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 28,
+              "predicted": 0.2856774460838594,
+              "actual": 0.35714285714285715
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 32,
+              "predicted": 0.5151868669109851,
+              "actual": 0.5625
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 52,
+              "predicted": 0.7287359370094075,
+              "actual": 0.75
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 710,
+              "predicted": 0.9735259399853055,
+              "actual": 0.9591549295774648
+            }
+          ]
+        },
+        "minute_return": {
+          "events": 614,
+          "observed": 0.6595059076262084,
+          "models": {
+            "clock": {
+              "mean": 0.6669342211378761,
+              "brier": 0.07219362921021583
+            },
+            "clock_action": {
+              "mean": 0.677063430984087,
+              "brier": 0.07257337120153531
+            },
+            "state": {
+              "mean": 0.6761718836822685,
+              "brier": 0.0715163971387691
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.004319044829113148,
+            0.0030448499972080484
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.005231716480580474,
+            0.003247555362837763
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 200,
+              "predicted": 0.027249380079569403,
+              "actual": 0.02
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 71,
+              "predicted": 0.2820558998795815,
+              "actual": 0.30985915492957744
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 45,
+              "predicted": 0.5045399678260066,
+              "actual": 0.4666666666666667
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 76,
+              "predicted": 0.7147734544585137,
+              "actual": 0.6842105263157895
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 539,
+              "predicted": 0.9777608491833221,
+              "actual": 0.9554730983302412
+            }
+          ]
+        }
+      },
+      "observed_returns": {
+        "n": 750,
+        "median_seconds_left": 261.5,
+        "median_yards_to_goal": 73.5
+      }
+    },
+    "go": {
+      "decisions": 873,
+      "games": 584,
+      "endpoints": {
+        "any_return": {
+          "events": 489,
+          "observed": 0.5601374570446735,
+          "models": {
+            "clock": {
+              "mean": 0.6520894766829416,
+              "brier": 0.113451920665705
+            },
+            "clock_action": {
+              "mean": 0.5884185657012226,
+              "brier": 0.10171288385250143
+            },
+            "state": {
+              "mean": 0.560329182175052,
+              "brier": 0.0966564044634689
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.02613926662806945,
+            -0.00680402844795967
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.012093492389245633,
+            0.0021885099583494345
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 250,
+              "predicted": 0.06837409844462565,
+              "actual": 0.036
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 95,
+              "predicted": 0.2915956321547167,
+              "actual": 0.3473684210526316
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 82,
+              "predicted": 0.5074158837239616,
+              "actual": 0.5487804878048781
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 104,
+              "predicted": 0.7041070242069123,
+              "actual": 0.7211538461538461
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 342,
+              "predicted": 0.9635585771639831,
+              "actual": 0.956140350877193
+            }
+          ]
+        },
+        "minute_return": {
+          "events": 381,
+          "observed": 0.436426116838488,
+          "models": {
+            "clock": {
+              "mean": 0.49100253531802707,
+              "brier": 0.09035265351509865
+            },
+            "clock_action": {
+              "mean": 0.46787314153661863,
+              "brier": 0.08690182225472799
+            },
+            "state": {
+              "mean": 0.4461308444140409,
+              "brier": 0.08140719329592244
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.014875693194676623,
+            -0.003089630446219703
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.010883541828975732,
+            -0.0005589986092026903
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 378,
+              "predicted": 0.039637034903308256,
+              "actual": 0.018518518518518517
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 81,
+              "predicted": 0.28434245900370775,
+              "actual": 0.35802469135802467
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 73,
+              "predicted": 0.5047467770265315,
+              "actual": 0.5342465753424658
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 57,
+              "predicted": 0.6850278716598205,
+              "actual": 0.631578947368421
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 284,
+              "predicted": 0.9702978358914096,
+              "actual": 0.9507042253521126
+            }
+          ]
+        }
+      },
+      "observed_returns": {
+        "n": 489,
+        "median_seconds_left": 165.0,
+        "median_yards_to_goal": 75.0
+      }
+    },
+    "punt": {
+      "decisions": 1534,
+      "games": 752,
+      "endpoints": {
+        "any_return": {
+          "events": 1361,
+          "observed": 0.8872229465449805,
+          "models": {
+            "clock": {
+              "mean": 0.8743582306584333,
+              "brier": 0.0620050737751179
+            },
+            "clock_action": {
+              "mean": 0.887325157736928,
+              "brier": 0.061830746758603713
+            },
+            "state": {
+              "mean": 0.894317985659047,
+              "brier": 0.05832394568093918
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.006575043636755315,
+            -0.0007875880366587033
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.006354378901931459,
+            -0.0007068230255380103
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 52,
+              "predicted": 0.10945455700064044,
+              "actual": 0.11538461538461539
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 38,
+              "predicted": 0.28003045035394564,
+              "actual": 0.2894736842105263
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 35,
+              "predicted": 0.4947812967773698,
+              "actual": 0.6
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 106,
+              "predicted": 0.7307330699769984,
+              "actual": 0.7075471698113207
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 1303,
+              "predicted": 0.9675947391548156,
+              "actual": 0.9577897160399079
+            }
+          ]
+        },
+        "minute_return": {
+          "events": 1176,
+          "observed": 0.7666232073011734,
+          "models": {
+            "clock": {
+              "mean": 0.773952199335786,
+              "brier": 0.08120601274873719
+            },
+            "clock_action": {
+              "mean": 0.7791736287847583,
+              "brier": 0.0824619757292606
+            },
+            "state": {
+              "mean": 0.7812489225358912,
+              "brier": 0.0762381625719645
+            }
+          },
+          "state_minus_clock_ci95": [
+            -0.007596537150875559,
+            -0.0022313021930974487
+          ],
+          "state_minus_action_clock_ci95": [
+            -0.00916339946220817,
+            -0.003185181955488475
+          ],
+          "calibration": [
+            {
+              "range": "(-0.002, 0.2]",
+              "n": 150,
+              "predicted": 0.03990238961327284,
+              "actual": 0.02
+            },
+            {
+              "range": "(0.2, 0.4]",
+              "n": 93,
+              "predicted": 0.3030748959962423,
+              "actual": 0.23655913978494625
+            },
+            {
+              "range": "(0.4, 0.6]",
+              "n": 96,
+              "predicted": 0.5134763741541695,
+              "actual": 0.53125
+            },
+            {
+              "range": "(0.6, 0.8]",
+              "n": 175,
+              "predicted": 0.7055622952242799,
+              "actual": 0.6914285714285714
+            },
+            {
+              "range": "(0.8, 1.0]",
+              "n": 1020,
+              "predicted": 0.9720562645268298,
+              "actual": 0.9598039215686275
+            }
+          ]
+        }
+      },
+      "observed_returns": {
+        "n": 1361,
+        "median_seconds_left": 271.0,
+        "median_yards_to_goal": 73.0
+      }
+    }
+  },
+  "seasons": {
+    "2020": {
+      "decisions": 473,
+      "games": 159,
+      "actual": 0.6363636363636364,
+      "mean": 0.6449770557573014,
+      "state_brier": 0.06832647907914402,
+      "clock_brier": 0.07085472481197602
+    },
+    "2021": {
+      "decisions": 467,
+      "games": 157,
+      "actual": 0.6381156316916489,
+      "mean": 0.6622180897819677,
+      "state_brier": 0.07796813846898165,
+      "clock_brier": 0.0822495986865685
+    },
+    "2022": {
+      "decisions": 609,
+      "games": 181,
+      "actual": 0.6403940886699507,
+      "mean": 0.6692486558385956,
+      "state_brier": 0.08402139754232911,
+      "clock_brier": 0.09236738976522973
+    },
+    "2023": {
+      "decisions": 633,
+      "games": 173,
+      "actual": 0.6714060031595577,
+      "mean": 0.6689777650881203,
+      "state_brier": 0.07524944138623357,
+      "clock_brier": 0.07699063312883273
+    },
+    "2024": {
+      "decisions": 570,
+      "games": 171,
+      "actual": 0.6473684210526316,
+      "mean": 0.6665537549064834,
+      "state_brier": 0.08290567307549442,
+      "clock_brier": 0.09094138437384133
+    },
+    "2025": {
+      "decisions": 586,
+      "games": 176,
+      "actual": 0.6621160409556314,
+      "mean": 0.6691520575889833,
+      "state_brier": 0.0679383625352939,
+      "clock_brier": 0.07152203279282797
+    }
+  },
+  "worked_game": {
+    "season": 2020,
+    "game_id": "2020_20_TB_GB",
+    "game_date": "2021-01-24",
+    "game_type": "POST",
+    "play_id": 3728,
+    "team": "GB",
+    "drive": 21,
+    "seconds": 129,
+    "action": "field_goal",
+    "off_timeouts": 3,
+    "def_timeouts": 3,
+    "score_margin": -8,
+    "yards_to_goal": 8,
+    "yards_to_go": 8,
+    "return_play": -1,
+    "return_drive": -1,
+    "return_seconds": -1,
+    "return_yards_to_goal": -1,
+    "return_type": null,
+    "any_return": 0,
+    "minute_return": 0,
+    "clock_any_return": 0.8132277597,
+    "clock_minute_return": 0.5435491383,
+    "clock_action_any_return": 0.7666388841,
+    "clock_action_minute_return": 0.4588287206,
+    "state_any_return": 0.8197394107,
+    "state_minute_return": 0.4507421954
+  },
+  "scenarios": [
+    {
+      "seconds": 129,
+      "timeouts": 0,
+      "action": "field_goal",
+      "any": 0.6116987564462695,
+      "minute": 0.24420120085375369,
+      "clock_minute": 0.2469635627530364,
+      "action_clock_minute": 0.27935222672064774,
+      "local_training_n": 4,
+      "local_minute_events": 2
+    },
+    {
+      "seconds": 129,
+      "timeouts": 0,
+      "action": "go",
+      "any": 0.3888888825213802,
+      "minute": 0.14108500317594733,
+      "clock_minute": 0.2469635627530364,
+      "action_clock_minute": 0.14527268397237436,
+      "local_training_n": 13,
+      "local_minute_events": 1
+    },
+    {
+      "seconds": 129,
+      "timeouts": 1,
+      "action": "field_goal",
+      "any": 0.689466451835063,
+      "minute": 0.30938815160440375,
+      "clock_minute": 0.4473684210526315,
+      "action_clock_minute": 0.5389473684210526,
+      "local_training_n": 11,
+      "local_minute_events": 3
+    },
+    {
+      "seconds": 129,
+      "timeouts": 1,
+      "action": "go",
+      "any": 0.4709410739296651,
+      "minute": 0.193499947770261,
+      "clock_minute": 0.4473684210526315,
+      "action_clock_minute": 0.2921960072595281,
+      "local_training_n": 28,
+      "local_minute_events": 6
+    },
+    {
+      "seconds": 129,
+      "timeouts": 2,
+      "action": "field_goal",
+      "any": 0.7596871518682371,
+      "minute": 0.37930474992440155,
+      "clock_minute": 0.38492417484388936,
+      "action_clock_minute": 0.43203183970356135,
+      "local_training_n": 13,
+      "local_minute_events": 5
+    },
+    {
+      "seconds": 129,
+      "timeouts": 2,
+      "action": "go",
+      "any": 0.5570518073927744,
+      "minute": 0.25665272424418517,
+      "clock_minute": 0.38492417484388936,
+      "action_clock_minute": 0.391842831359044,
+      "local_training_n": 33,
+      "local_minute_events": 9
+    },
+    {
+      "seconds": 129,
+      "timeouts": 3,
+      "action": "field_goal",
+      "any": 0.8197394106732676,
+      "minute": 0.45074219537822274,
+      "clock_minute": 0.543549138332557,
+      "action_clock_minute": 0.4588287206138308,
+      "local_training_n": 10,
+      "local_minute_events": 3
+    },
+    {
+      "seconds": 129,
+      "timeouts": 3,
+      "action": "go",
+      "any": 0.6422156062818754,
+      "minute": 0.3284206648650757,
+      "clock_minute": 0.543549138332557,
+      "action_clock_minute": 0.5889542843431991,
+      "local_training_n": 25,
+      "local_minute_events": 8
+    },
+    {
+      "seconds": 189,
+      "timeouts": 0,
+      "action": "field_goal",
+      "any": 0.7173497435299876,
+      "minute": 0.47454568288477195,
+      "clock_minute": 0.6914970930232558,
+      "action_clock_minute": 0.6595809108527132,
+      "local_training_n": 2,
+      "local_minute_events": 1
+    },
+    {
+      "seconds": 189,
+      "timeouts": 0,
+      "action": "go",
+      "any": 0.5049420909964882,
+      "minute": 0.288103846365921,
+      "clock_minute": 0.6914970930232558,
+      "action_clock_minute": 0.6595809108527132,
+      "local_training_n": 5,
+      "local_minute_events": 2
+    },
+    {
+      "seconds": 189,
+      "timeouts": 1,
+      "action": "field_goal",
+      "any": 0.7821213169342245,
+      "minute": 0.5502456251501257,
+      "clock_minute": 0.6853325173398612,
+      "action_clock_minute": 0.7022218822249422,
+      "local_training_n": 6,
+      "local_minute_events": 3
+    },
+    {
+      "seconds": 189,
+      "timeouts": 1,
+      "action": "go",
+      "any": 0.5864422430674406,
+      "minute": 0.3620282309614938,
+      "clock_minute": 0.6853325173398612,
+      "action_clock_minute": 0.5796073631410948,
+      "local_training_n": 15,
+      "local_minute_events": 7
+    },
+    {
+      "seconds": 189,
+      "timeouts": 2,
+      "action": "field_goal",
+      "any": 0.8365307423703137,
+      "minute": 0.6209993717330147,
+      "clock_minute": 0.6649287321830457,
+      "action_clock_minute": 0.6429699530145694,
+      "local_training_n": 11,
+      "local_minute_events": 7
+    },
+    {
+      "seconds": 189,
+      "timeouts": 2,
+      "action": "go",
+      "any": 0.6654483578041753,
+      "minute": 0.4405372604971271,
+      "clock_minute": 0.6649287321830457,
+      "action_clock_minute": 0.48968492123030755,
+      "local_training_n": 20,
+      "local_minute_events": 9
+    },
+    {
+      "seconds": 189,
+      "timeouts": 3,
+      "action": "field_goal",
+      "any": 0.8802083657759782,
+      "minute": 0.6845336059455208,
+      "clock_minute": 0.7568202146690519,
+      "action_clock_minute": 0.8243375447227191,
+      "local_training_n": 9,
+      "local_minute_events": 6
+    },
+    {
+      "seconds": 189,
+      "timeouts": 3,
+      "action": "go",
+      "any": 0.7377834827806118,
+      "minute": 0.519388990063995,
+      "clock_minute": 0.7568202146690519,
+      "action_clock_minute": 0.7076455521222963,
+      "local_training_n": 16,
+      "local_minute_events": 8
+    },
+    {
+      "seconds": 249,
+      "timeouts": 0,
+      "action": "field_goal",
+      "any": 0.7677544218993595,
+      "minute": 0.6087173736382592,
+      "clock_minute": 0.6914970930232558,
+      "action_clock_minute": 0.6595809108527132,
+      "local_training_n": 1,
+      "local_minute_events": 0
+    },
+    {
+      "seconds": 249,
+      "timeouts": 0,
+      "action": "go",
+      "any": 0.5601265598678701,
+      "minute": 0.37734895354662856,
+      "clock_minute": 0.6914970930232558,
+      "action_clock_minute": 0.6595809108527132,
+      "local_training_n": 2,
+      "local_minute_events": 1
+    },
+    {
+      "seconds": 249,
+      "timeouts": 1,
+      "action": "field_goal",
+      "any": 0.8200216508616347,
+      "minute": 0.6737500282745198,
+      "clock_minute": 0.6853325173398612,
+      "action_clock_minute": 0.7022218822249422,
+      "local_training_n": 8,
+      "local_minute_events": 6
+    },
+    {
+      "seconds": 249,
+      "timeouts": 1,
+      "action": "go",
+      "any": 0.6321377226894408,
+      "minute": 0.4507242807631977,
+      "clock_minute": 0.6853325173398612,
+      "action_clock_minute": 0.5796073631410948,
+      "local_training_n": 4,
+      "local_minute_events": 3
+    },
+    {
+      "seconds": 249,
+      "timeouts": 2,
+      "action": "field_goal",
+      "any": 0.8632253423960521,
+      "minute": 0.7312981215393145,
+      "clock_minute": 0.6649287321830457,
+      "action_clock_minute": 0.6429699530145694,
+      "local_training_n": 17,
+      "local_minute_events": 13
+    },
+    {
+      "seconds": 249,
+      "timeouts": 2,
+      "action": "go",
+      "any": 0.7001755007431437,
+      "minute": 0.524690384561265,
+      "clock_minute": 0.6649287321830457,
+      "action_clock_minute": 0.48968492123030755,
+      "local_training_n": 6,
+      "local_minute_events": 3
+    },
+    {
+      "seconds": 249,
+      "timeouts": 3,
+      "action": "field_goal",
+      "any": 0.8977646473953778,
+      "minute": 0.7807288174699758,
+      "clock_minute": 0.7568202146690519,
+      "action_clock_minute": 0.8243375447227191,
+      "local_training_n": 16,
+      "local_minute_events": 13
+    },
+    {
+      "seconds": 249,
+      "timeouts": 3,
+      "action": "go",
+      "any": 0.7615700658182638,
+      "minute": 0.5959462020693108,
+      "clock_minute": 0.7568202146690519,
+      "action_clock_minute": 0.7076455521222963,
+      "local_training_n": 5,
+      "local_minute_events": 3
+    }
+  ]
+}

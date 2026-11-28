@@ -1,0 +1,79 @@
+{
+  "candidate": "RC4",
+  "source_archive": "620991e428942b0cc09faaafc111670ad35deca2",
+  "source_sha256": {
+    "input_snapshot.csv": "c3752e201853ee91ecab3411d3ae6bae16e751547851f12aa3836a7ec87549b4",
+    "cross_validated_predictions.csv": "884614f4a9f00f863b887fe2d767aecc1293db592888b2373c7ae6d186003adc",
+    "framework_config.json": "cf3d3e86191c40934649cbe17af4be752b5dc5139c0e662d011ee9fdea5a239d",
+    "scenario_target_scores.csv": "103eb93dcbf054834cbc25ca23cc2a2efd21e641baafbda9688a6289b4a1d340",
+    "scenario_results.csv": "1229d0740f29499333138509e83a31ad8a4da186b73814e84a8c1f29cdb343e1",
+    "cox_baseline_cumulative_hazard.csv": "d4196054ad40b317cd23abd1262eb99ec64f90989e3ff8711960542f5673290f"
+  },
+  "archived_Cox_max_absolute_prediction_error": 1.432187701766452e-14,
+  "subjects": 7500,
+  "corrected_fold_model_rows": 25,
+  "fixed_censoring_weight_convention": "Training reverse KM, event before censor at ties. Cases use G(T-), horizon survivors use G(h).",
+  "top250_onboarding_matches_RC3": true,
+  "selected_counts_and_overlaps_match_RC3": true,
+  "independent_held_out_Cox_scores": {
+    "archived_Cox_Brier_and_AUC": {
+      "6": [
+        0.110249984606083,
+        0.874110767331627
+      ],
+      "12": [
+        0.13024081355064412,
+        0.8772548941560991
+      ],
+      "18": [
+        0.13320233706533968,
+        0.8838527412223073
+      ]
+    },
+    "top_quarter_event_capture": 0.5916910675040195
+  },
+  "reader_and_evidence_sha256": {
+    "reference-result.json": "5500a98c83b2b1d9c14d17eae86845eece54b01a67be6b87150a15eacd22e3a8",
+    "reference-result.js": "3c712fc9e7c122e341100c67c618e262be9d09e56b84b9ecdbd04495579dbe88",
+    "run-evidence.json": "248cb1ab64cace29f47cbe27d174e19c6ef4a910ec2322b8d8929556ef84ace9"
+  },
+  "RC4_metrics": [
+    {
+      "id": "km",
+      "brier_at_12": 0.22862990483,
+      "integrated_brier_6_to_18": 0.22339328376,
+      "event_capture": null
+    },
+    {
+      "id": "cox",
+      "brier_at_12": 0.13024081355,
+      "integrated_brier_6_to_18": 0.12805583482,
+      "event_capture": 0.5916910675
+    },
+    {
+      "id": "aft",
+      "brier_at_12": 0.12946062737,
+      "integrated_brier_6_to_18": 0.12749376374,
+      "event_capture": 0.59141767184
+    },
+    {
+      "id": "forest",
+      "brier_at_12": 0.1395772992,
+      "integrated_brier_6_to_18": 0.13723676845,
+      "event_capture": 0.57388616802
+    },
+    {
+      "id": "cox_light",
+      "brier_at_12": 0.12950132506,
+      "integrated_brier_6_to_18": 0.12751887698,
+      "event_capture": 0.59151970933
+    }
+  ],
+  "integration_grid": "13 monthly points from month 6 through 18",
+  "implementation_sha256": {
+    "src/ipcw.py": "c8d990e862dad86cc19d9d2bcceefa4f5e48760023307a2a2f422b2e0bdc181c",
+    "labs/retention/models.py": "658bffb4c87a1449891f9e733e2fade5c8bc7a05fdfc2adf2426d3ec747af161",
+    "labs/retention/run_retention_lab.py": "25723318e88a83a80095f6872738928cb7bb9d117fa66b81372847f6a24f79db",
+    "labs/retention/crossing_risk.py": "799518e03c7cfee314729b17973a291f8efa92a836d7859ed0b52899ea0e4d7e"
+  }
+}

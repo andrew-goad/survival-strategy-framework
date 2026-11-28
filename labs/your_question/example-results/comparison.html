@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Model comparison · How long do commissioned devices operate before a first service interruption?</title>
+<style>
+:root{color-scheme:light;--ink:#142d3b;--teal:#12665f;--text:#294651;--line:#c9d6d3;--paper:#fcfbf7}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:1rem/1.54 system-ui, sans-serif}
+main,header>div,footer>div{max-width:65rem;margin:auto;padding:0 clamp(1rem,5vw,3.5rem)}
+header{background:#1b283a;color:#f5f7fa;padding:2.1rem 0 2.7rem}header p{color:#c9dddd;margin-bottom:.3rem}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.14;overflow-wrap:anywhere;font-weight:normal}
+h1{font-size:clamp(2rem,4.7vw,3.5rem);max-width:23ch;margin:.5rem 0}
+h2{font-size:clamp(1.65rem,3.6vw,2.3rem);color:var(--ink);margin:0 0 .7rem}
+header .horizon{font-size:1.1rem;color:white}.intro{max-width:47rem}
+section{padding:2.3rem 0;border-bottom:1px solid var(--line)}
+.numbers{display:grid;gap:.85rem;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));margin:1.1rem 0 0}
+.numbers div{padding:.7rem 0;border-top:2px solid #83ada4}
+.numbers dt{font-size:.88rem}.numbers dd{margin:0;font:2rem Georgia,serif;color:var(--ink)}
+.bars{padding:0;list-style:none;max-width:47rem}
+.bars li{display:grid;align-items:center;gap:.85rem;grid-template-columns:minmax(9rem,1fr) minmax(6rem,1.3fr) 4.3rem;margin:.7rem 0}
+.track{height:.82rem;background:#e4ece8;border-radius:2px}.fill{height:100%;min-width:0;background:var(--teal);border-radius:2px}
+.score{font-variant-numeric:tabular-nums;text-align:right;color:var(--ink)}
+.note{color:#435f68;font-size:.91rem}table{width:100%;border-collapse:collapse;font-size:.94rem;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:.6rem .48rem;border-bottom:1px solid var(--line)}th:first-child{text-align:left}thead{background:#e8eeeb}caption{text-align:left;color:#435f68;margin:.5rem 0}
+.scroll{overflow:auto;max-width:100%}summary{cursor:pointer;padding:.45rem 0;color:var(--ink);font-weight:650}
+.details-list{margin:1rem 0 0;display:grid;gap:.65rem}.details-list div{border-left:2px solid #8bb5ad;padding-left:.65rem}
+.details-list dt{font-weight:650}.details-list dd{margin:.1rem 0;overflow-wrap:anywhere}
+a{color:var(--teal)}:focus-visible{outline:3px solid #a45924;outline-offset:3px}
+footer{padding:1.3rem 0 2.2rem}.foot{overflow-wrap:anywhere}
+@media(max-width:35rem){.bars li{grid-template-columns:minmax(0,1fr) 3.8rem;gap:.2rem .75rem}.bars .track{grid-column:1;grid-row:auto}.bars .label{grid-column:1/-1}.scroll table{min-width:33rem}}
+@media print{body{font-size:10pt}header{background:white;padding:.6rem 0;color:var(--ink)}header p,header .horizon{color:var(--ink)}
+section{padding:.8rem 0}details>summary{display:none}.bars li, tr, .numbers{break-inside:avoid}.scroll{overflow:visible}}
+</style></head><body>
+<header><div><p>Andrew R. Goad · Survival Strategy Framework</p><h1>How long do commissioned devices operate before a first service interruption?</h1>
+<div class="horizon">Held-out model comparison at <strong>30 days</strong> after entry.</div></div></header>
+<main><section><h2>Who entered the comparison?</h2><p class="intro">Each subject supplied one held-out prediction per model.
+All models used the same 5 folds and the same horizon. The event and censoring totals describe the entire observed follow-up.</p>
+<dl class="numbers"><div><dt>Subjects</dt><dd>180</dd></div>
+<div><dt>Observed events</dt><dd>96</dd></div>
+<div><dt>Right censored</dt><dd>84</dd></div>
+<div><dt>At risk just before 30 days</dt><dd>111</dd></div></dl></section>
+<section><h2>Which probabilities were closer?</h2>
+<p class="intro">The censoring-adjusted Brier score measures squared probability error for remaining event-free through 30 days. Shorter bars indicate lower error on these held-out subjects. Small differences can change with another cohort or decision horizon.</p>
+<ul class="bars" aria-label="Censoring-adjusted Brier score by model"><li><span class="label">Kaplan–Meier</span><div class="track" aria-hidden="true"><div class="fill" style="width:89.010810%"></div></div><span class="score">0.2225</span></li><li><span class="label">Penalized Cox</span><div class="track" aria-hidden="true"><div class="fill" style="width:85.775149%"></div></div><span class="score">0.2144</span></li><li><span class="label">Weibull AFT</span><div class="track" aria-hidden="true"><div class="fill" style="width:85.816109%"></div></div><span class="score">0.2145</span></li><li><span class="label">Random survival forest</span><div class="track" aria-hidden="true"><div class="fill" style="width:94.577855%"></div></div><span class="score">0.2364</span></li></ul>
+<p class="note">The bars use a common scale from 0 to 0.25. Kaplan–Meier uses the training-fold event history as its population benchmark.</p></section>
+<section><h2>How well did the forecasts rank subjects and estimate the average?</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="Ranking and calibration at the selected horizon"><table>
+<caption>Each figure is a mean across held-out folds weighted by fold size.</caption><thead><tr>
+<th scope="col">Model</th><th scope="col">Dynamic AUC</th><th scope="col">Predicted event-free</th><th scope="col">Observed event-free (KM)</th><th scope="col">Gap (pp)</th></tr></thead>
+<tbody><tr><th scope="row">Kaplan–Meier</th><td>0.5000</td><td>67.71%</td><td>67.77%</td><td>-0.06</td></tr><tr><th scope="row">Penalized Cox</th><td>0.6167</td><td>67.94%</td><td>67.77%</td><td>+0.17</td></tr><tr><th scope="row">Weibull AFT</th><td>0.6175</td><td>69.37%</td><td>67.77%</td><td>+1.60</td></tr><tr><th scope="row">Random survival forest</th><td>0.5131</td><td>66.53%</td><td>67.77%</td><td>-1.24</td></tr></tbody></table></div>
+<p class="intro"><strong>Ranking.</strong> Dynamic AUC measures how often an event by the horizon is assigned higher risk than a subject known to remain event-free past it, accounting for censoring. An AUC near 0.50 indicates chance-level ordering at this horizon.</p>
+<p class="intro"><strong>Calibration.</strong> The gap is mean predicted event-free probability minus the held-out Kaplan–Meier estimate, in percentage points. A positive value means the model expected more subjects to stay event-free than the observed estimate indicates. A small overall gap can conceal errors within subgroups.</p></section>
+<section><details><summary>Study definition and evidence in each fold</summary><dl class="details-list"><div><dt>Entry</dt><dd>Each device enters on its commissioning date, while operating.</dd></div><div><dt>First event</dt><dd>First service interruption recorded after commissioning.</dd></div><div><dt>Censoring rule</dt><dd>Observation ends while the device is still observed to be operating without an interruption.</dd></div>
+<div><dt>Predictors available at entry</dt><dd>baseline_load, age_at_install</dd></div></dl><div class="scroll" role="region" tabindex="0" aria-label="Held-out follow-up by fold">
+<table><caption>Observed outcome support for each held-out fold at 30 days.</caption><thead><tr>
+<th>Fold</th><th>Training</th><th>Held out</th><th>Event by horizon</th><th>Followed past horizon</th><th>Censored by horizon</th></tr></thead>
+<tbody><tr><th scope="row">1</th><td>144</td><td>36</td><td>13</td><td>19</td><td>4</td></tr><tr><th scope="row">2</th><td>144</td><td>36</td><td>13</td><td>21</td><td>2</td></tr><tr><th scope="row">3</th><td>144</td><td>36</td><td>13</td><td>20</td><td>3</td></tr><tr><th scope="row">4</th><td>144</td><td>36</td><td>6</td><td>27</td><td>3</td></tr><tr><th scope="row">5</th><td>144</td><td>36</td><td>11</td><td>20</td><td>5</td></tr></tbody></table></div>
+<p class="note">The three outcome columns sum to the held-out count. Each subject enters one test fold. Training-fold censoring estimates supply the probability-error weights.</p>
+</details></section></main><footer><div class="foot"><a href="result.json">Open the full comparison receipt (JSON)</a>
+<p class="note">Single-event, right-censored study. The results describe this cohort and its study design. A later population requires fresh validation.</p></div></footer></body></html>

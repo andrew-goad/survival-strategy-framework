@@ -1,0 +1,121 @@
+{
+  "predecessor_zip_sha256": "9f599742c864e2b364c66a9b6f8d5e25b79b34cdd622acc7703dc4703f36b3d0",
+  "checked": {
+    "three_subject_fixture": {
+      "case_control_early_censor_weights": [
+        1.0,
+        2.9999999999999996,
+        0.0
+      ],
+      "Brier": {
+        "0.5": 0.3333333333333333,
+        "0.75": 0.25
+      }
+    },
+    "devices": {
+      "subjects": 180,
+      "changed_weights": 21,
+      "Brier_and_AUC": {
+        "km": [
+          0.22252702406339026,
+          0.5
+        ],
+        "cox": [
+          0.21443787208853532,
+          0.6167496792346256
+        ],
+        "aft": [
+          0.21454027324304423,
+          0.6175482305339699
+        ],
+        "forest": [
+          0.23644463733081383,
+          0.5131198898781524
+        ]
+      }
+    },
+    "native": {
+      "6": {
+        "supported": true,
+        "changed_weights": 0,
+        "RC3_on_same_predictions": 0.11024998460608297,
+        "corrected_Brier": 0.11024998460608297
+      },
+      "12": {
+        "supported": true,
+        "changed_weights": 9,
+        "RC3_on_same_predictions": 0.1302409616283633,
+        "corrected_Brier": 0.1302408135506441
+      },
+      "18": {
+        "supported": true,
+        "changed_weights": 16,
+        "RC3_on_same_predictions": 0.13320271030426328,
+        "corrected_Brier": 0.13320233706533965
+      },
+      "24": {
+        "supported": false,
+        "at_risk": 0
+      }
+    },
+    "retention": {
+      "archived_Cox_Brier_and_AUC": {
+        "6": [
+          0.110249984606083,
+          0.874110767331627
+        ],
+        "12": [
+          0.13024081355064412,
+          0.8772548941560991
+        ],
+        "18": [
+          0.13320233706533968,
+          0.8838527412223073
+        ]
+      },
+      "top_quarter_event_capture": 0.5916910675040195
+    }
+  },
+  "device_comparison": {
+    "subjects": 180,
+    "unchanged_forecasts": 720,
+    "changed_case_weights": 21,
+    "receipt_sha256": "2bdb00dc80bc56db4fe221be9c8c71d484d600462fbf328348bc9f46a8ddde75",
+    "verified_source_digests": {
+      "compare_models.py": "57afce474ea61ce45b0c781f50f76874523afc2e260eb5eab53a9ccc11947872",
+      "run_question.py": "427bd60d53a5e0446f7ff950f42527ef93d9872cdb0de1350aeb13b9f5deb7a8",
+      "render_comparison.py": "7a94b4adadeef46820b3198c3a4014411bb96bdaac6b2d6e63022b981ecf556e",
+      "src/ipcw.py": "c8d990e862dad86cc19d9d2bcceefa4f5e48760023307a2a2f422b2e0bdc181c"
+    },
+    "old_and_new_Day30_scores": {
+      "km": {
+        "RC3": 0.22332051377967393,
+        "RC4": 0.22252702406339028
+      },
+      "cox": {
+        "RC3": 0.21516602292285192,
+        "RC4": 0.21443787208853532
+      },
+      "aft": {
+        "RC3": 0.21528882373125358,
+        "RC4": 0.21454027324304425
+      },
+      "forest": {
+        "RC3": 0.23718834872131037,
+        "RC4": 0.2364446373308138
+      }
+    }
+  },
+  "independent_device_refit_maximum_absolute_errors": {
+    "km": 4.440892098500626e-16,
+    "cox": 1.1102230246251565e-16,
+    "aft": 4.440892098500626e-16,
+    "forest": 1.1102230246251565e-16
+  },
+  "fixed_retention_receipt": {
+    "reference-result.json": "5500a98c83b2b1d9c14d17eae86845eece54b01a67be6b87150a15eacd22e3a8",
+    "reference-result.js": "3c712fc9e7c122e341100c67c618e262be9d09e56b84b9ecdbd04495579dbe88",
+    "run-evidence.json": "248cb1ab64cace29f47cbe27d174e19c6ef4a910ec2322b8d8929556ef84ace9"
+  },
+  "forecast_time_weight_policy": "The censoring distribution is fitted separately in each training fold. The failure weight uses G(T-); survival past the horizon uses G(h). An early or horizon censor adds zero loss. The Brier denominator retains every held-out subject."
+}

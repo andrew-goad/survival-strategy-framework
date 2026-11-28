@@ -1,0 +1,28 @@
+{
+  "escaped_user_fields": true,
+  "unavailable_auc_tested": true,
+  "study_subjects": 180,
+  "models_held_out_aggregate": [
+    {
+      "width": 320,
+      "models_checked": 4,
+      "folds_checked": 5,
+      "overflow": false,
+      "javascript_errors": []
+    },
+    {
+      "width": 390,
+      "models_checked": 4,
+      "folds_checked": 5,
+      "overflow": false,
+      "javascript_errors": []
+    },
+    {
+      "width": 1440,
+      "models_checked": 4,
+      "folds_checked": 5,
+      "overflow": false,
+      "javascript_errors": []
+    }
+  ]
+}

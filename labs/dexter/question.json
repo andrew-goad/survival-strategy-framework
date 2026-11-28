@@ -1,0 +1,12 @@
+{
+  "question": "How many episodes pass before a living Dexter pilot regular’s death is first confirmed in the original series?",
+  "entry": "Opening of the pilot, among credited pilot series regulars alive in its present-day storyline.",
+  "event": "The original-series episode first confirms that the fictional character has died, from any cause.",
+  "censor": "The character is seen alive in the cutoff episode and an in-story death has yet to be confirmed.",
+  "unit": "episodes",
+  "horizon": 48,
+  "id_col": "character_id",
+  "duration_col": "episodes_observed",
+  "event_col": "death_confirmed",
+  "predictors": []
+}

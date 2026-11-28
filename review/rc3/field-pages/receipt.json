@@ -1,0 +1,210 @@
+{
+  "status": "pass",
+  "browser": "149.0.7827.55",
+  "offline_file_scheme": true,
+  "scope": "Static field-study pages, all selectable times, horizon conversions, links, menu, keyboard, limited follow-up, no-script fallback, and repeatable generation.",
+  "studies": {
+    "sports": {
+      "sha256": "ad774d9550bf6b66ae7cb0fcb8cfd6da3b2f696b2527cf8b0c3304a849abd2a9",
+      "raw_cohort_reconciliations": [
+        {
+          "file": "full_game_reveal.csv",
+          "subjects": 35,
+          "events": 35,
+          "points_checked": 36,
+          "file_sha256": "cbd50942f2852e87ecb614c931fa77dcf101d136a5fd4a263c04f6bd1dcd2dc1"
+        },
+        {
+          "file": "cohort.csv",
+          "subjects": 35,
+          "events": 31,
+          "points_checked": 33,
+          "file_sha256": "6c5c477a7a63762adaaf8a3928e8284e35d24e516ac2ef3c10d6afb876a70fdf"
+        }
+      ],
+      "horizon_in_chart_units": 15.0,
+      "default_readout": [
+        "11.4%",
+        "11.4%"
+      ],
+      "reviewed_widths": [
+        {
+          "width": 320,
+          "checked_elapsed_times": 37,
+          "resolved_local_links": 18
+        },
+        {
+          "width": 390,
+          "checked_elapsed_times": 37,
+          "resolved_local_links": 18
+        },
+        {
+          "width": 1440,
+          "checked_elapsed_times": 37,
+          "resolved_local_links": 18
+        }
+      ],
+      "no_js": "pass"
+    },
+    "politics": {
+      "sha256": "4f0cec48a75a958d7a5beee906204863ef6778974799fb73136f280b83772fa3",
+      "raw_cohort_reconciliations": [
+        {
+          "file": "cohort.csv",
+          "subjects": 20,
+          "events": 20,
+          "points_checked": 20,
+          "file_sha256": "0192aead3a17059463f56c77efbd71430e00a3b48c547dc807dd640b9c3cb407"
+        }
+      ],
+      "horizon_in_chart_units": 60.0,
+      "default_readout": [
+        "65.0%"
+      ],
+      "reviewed_widths": [
+        {
+          "width": 320,
+          "checked_elapsed_times": 21,
+          "resolved_local_links": 17
+        },
+        {
+          "width": 390,
+          "checked_elapsed_times": 21,
+          "resolved_local_links": 17
+        },
+        {
+          "width": 1440,
+          "checked_elapsed_times": 21,
+          "resolved_local_links": 17
+        }
+      ],
+      "no_js": "pass"
+    },
+    "baseball": {
+      "sha256": "6a69194b8e36f8cd70ea9f9202f77bd6d5bbdaf2e86115ee6924535b07110321",
+      "raw_cohort_reconciliations": [
+        {
+          "file": "cohort.csv",
+          "subjects": 71,
+          "events": 66,
+          "points_checked": 11,
+          "file_sha256": "44c91263198949bf72bcebdadd4e7ffdb4eb5b7a34c4418dd856a28bcbe85f53"
+        },
+        {
+          "file": "full-game.csv",
+          "subjects": 71,
+          "events": 71,
+          "points_checked": 14,
+          "file_sha256": "7d1322784fa8a00c61c06c8887a34bc2caa4d978847967e040a22c6dfed6c58b"
+        }
+      ],
+      "horizon_in_chart_units": 10.0,
+      "default_readout": [
+        "7.0%",
+        "7.0%"
+      ],
+      "reviewed_widths": [
+        {
+          "width": 320,
+          "checked_elapsed_times": 14,
+          "resolved_local_links": 18
+        },
+        {
+          "width": 390,
+          "checked_elapsed_times": 14,
+          "resolved_local_links": 18
+        },
+        {
+          "width": 1440,
+          "checked_elapsed_times": 14,
+          "resolved_local_links": 18
+        }
+      ],
+      "no_js": "pass"
+    },
+    "television": {
+      "sha256": "14656420e13b10caa7a487d8ff433e05aaa880680ebfb0b209d5170aacb9c2bf",
+      "raw_cohort_reconciliations": [
+        {
+          "file": "full_reveal.csv",
+          "subjects": 19,
+          "events": 19,
+          "points_checked": 7,
+          "file_sha256": "92644f1e0836146553bebadff9fbb56c1335c68eeb08e30fab25b36d5eb7e3ca"
+        },
+        {
+          "file": "cohort.csv",
+          "subjects": 19,
+          "events": 18,
+          "points_checked": 7,
+          "file_sha256": "af730e629d3b6b8a660f48556df22c728b2f7e6b784106b9d5a34c1f0c7c8504"
+        }
+      ],
+      "horizon_in_chart_units": 133.0,
+      "default_readout": [
+        "10.5%",
+        "10.5%"
+      ],
+      "reviewed_widths": [
+        {
+          "width": 320,
+          "checked_elapsed_times": 8,
+          "resolved_local_links": 17
+        },
+        {
+          "width": 390,
+          "checked_elapsed_times": 8,
+          "resolved_local_links": 17
+        },
+        {
+          "width": 1440,
+          "checked_elapsed_times": 8,
+          "resolved_local_links": 17
+        }
+      ],
+      "no_js": "pass"
+    },
+    "dexter": {
+      "sha256": "13d8af93970ff940946084d59c93a71a793347ca8eb5a4f9511448956373c6d1",
+      "raw_cohort_reconciliations": [
+        {
+          "file": "cohort.csv",
+          "subjects": 6,
+          "events": 4,
+          "points_checked": 5,
+          "file_sha256": "cc09aadd0adfea217b8f709166fc80556cb29eeacc8530f2fcad6a7f5af8278b"
+        }
+      ],
+      "horizon_in_chart_units": 48.0,
+      "default_readout": [
+        "66.7%"
+      ],
+      "reviewed_widths": [
+        {
+          "width": 320,
+          "checked_elapsed_times": 5,
+          "resolved_local_links": 18
+        },
+        {
+          "width": 390,
+          "checked_elapsed_times": 5,
+          "resolved_local_links": 18
+        },
+        {
+          "width": 1440,
+          "checked_elapsed_times": 5,
+          "resolved_local_links": 18
+        }
+      ],
+      "no_js": "pass"
+    }
+  },
+  "widths": [
+    320,
+    390,
+    1440
+  ],
+  "escape_and_validation_controls": "pass",
+  "builder_sha256": "a21667e576abd06b135664b3f3ab2e899d52cc60fa724c1896a8d6868cf20d69",
+  "style_sha256": "765f834db3e285f499d9be0d1e41205f54f0c7a3b5e643879647543d840e5c7a"
+}

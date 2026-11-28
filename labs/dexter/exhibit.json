@@ -1,0 +1,113 @@
+{
+  "title": "Follow the pilot cast of Dexter",
+  "question": "How many episodes pass before a living Dexter pilot regular’s death is first confirmed in the original series?",
+  "intro": "Set the roster when the pilot begins. Then follow those characters through eight seasons. The study uses episode order to show how the starting group, the evidence available to viewers and the choice of ending point shape a survival curve.",
+  "entry": "Opening of the pilot, among credited pilot series regulars alive in its present-day storyline.",
+  "event": "The original-series episode first confirms that the fictional character has died, from any cause.",
+  "censor": "The character is seen alive in the cutoff episode and an in-story death has yet to be confirmed.",
+  "unit": "Numbered original-series episodes",
+  "cutoff": "Season 8, episode 12 · September 22, 2013",
+  "metrics": [
+    {
+      "label": "Pilot series regulars",
+      "value": "7",
+      "detail": "Credited in the network’s pilot roster."
+    },
+    {
+      "label": "Eligible characters",
+      "value": "6",
+      "detail": "Alive in the pilot’s present-day storyline."
+    },
+    {
+      "label": "Original-series episodes",
+      "value": "96",
+      "detail": "Eight seasons, each with 12 numbered episodes."
+    }
+  ],
+  "chart": {
+    "title": "Share of the pilot cohort without a confirmed death",
+    "x_label": "Episodes observed from the pilot",
+    "y_label": "Share event-free",
+    "series": [
+      {
+        "name": "Original-series pilot cohort",
+        "points": [
+          [
+            0,
+            1.0
+          ],
+          [
+            24,
+            0.833333333333
+          ],
+          [
+            48,
+            0.666666666667
+          ],
+          [
+            84,
+            0.5
+          ],
+          [
+            96,
+            0.333333333333
+          ]
+        ]
+      }
+    ]
+  },
+  "anonymous_comparison": "By episode 48, 2 of the 4 characters whose deaths the full series confirms had reached the event (50%). That same count among all 6 eligible at entry is 33%. The first question describes timing within an eventual-outcome group selected using the finale. The second describes the original pilot cohort.",
+  "case": {
+    "title": "What changes between the penultimate episode and the finale?",
+    "text": "Debra Morgan is alive in episode 95. The episode 95 file closes her row there. Episode 96 confirms her death and shows Dexter Morgan and Angel Batista alive. All three are in the risk set at the start of episode 96. One event and two administrative censors leave the event-free share at two of the original six.",
+    "timeline": [
+      {
+        "label": "Pilot · eligibility",
+        "detail": "Seven characters are credited as regulars. Harry Morgan’s death predates the pilot’s present-day action, so six enter the cohort."
+      },
+      {
+        "label": "Episodes 24, 48 and 84",
+        "detail": "The series confirms the deaths of James Doakes, Rita Bennett and Maria LaGuerta, respectively."
+      },
+      {
+        "label": "Episode 95 · penultimate cutoff",
+        "detail": "Debra Morgan, Dexter Morgan and Angel Batista are observed alive. All three are censored if viewing ends here."
+      },
+      {
+        "label": "Episode 96 · original-series cutoff",
+        "detail": "One more death is confirmed. The two characters observed alive contribute the full 96 episodes."
+      }
+    ]
+  },
+  "limitations": [
+    "Episode numbers measure when a viewer can confirm an event. The clock starts immediately before episode one and advances by one per episode watched.",
+    "The cohort describes six fictional characters in one scripted story. Its curve supports no inference about other characters, real people or future series.",
+    "Later guest appearances and flashbacks need story context. A missing screen appearance supplies no evidence of death. The follow-up ends with the original series."
+  ],
+  "sources": [
+    {
+      "label": "CBS pilot production notes · regulars and additional cast",
+      "url": "https://www.paramountpressexpress.com/cbs-sports/releases/?view=17729"
+    },
+    {
+      "label": "Paramount’s original-series catalogue and episode count",
+      "url": "https://paramountglobalcontent.com/title/dexter"
+    },
+    {
+      "label": "Paramount+ original-series episode guide",
+      "url": "https://www.paramountplus.com/shows/dexter/episodes/"
+    },
+    {
+      "label": "Paramount+ · narrative outcomes by episode (spoilers)",
+      "url": "https://www.paramountplus.com/sneak-peak/dexter-most-shocking-deaths/"
+    },
+    {
+      "label": "TVLine · 2013 original-series finale recap (spoilers)",
+      "url": "https://www.tvline.com/news/dexter-finale-recap-deb-dies-final-season-last-episode-460538/"
+    },
+    {
+      "label": "WhatCulture · season eight, episode eleven recap (spoilers)",
+      "url": "https://whatculture.com/amp/tv/tv-review-dexter-8-11-monkey-in-a-box"
+    }
+  ]
+}

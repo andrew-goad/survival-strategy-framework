@@ -1,0 +1,134 @@
+{
+  "browser": "149.0.7827.55",
+  "comparison": "Same figures, CSV bytes and JSON definitions across revised and prior reader files",
+  "widths": [
+    390,
+    1440
+  ],
+  "prior_archive_sha256": "6a7a667e467f2d72adf14f0f143ac85d8bb2ca85d0be9ab94c2f7f72c10386ea",
+  "exercised": {
+    "guide_records": [
+      [
+        "T01",
+        "Mar 1",
+        "Mar 11",
+        "10",
+        "1"
+      ],
+      [
+        "T02",
+        "Mar 17",
+        "Mar 31",
+        "14",
+        "0"
+      ],
+      [
+        "T03",
+        "Mar 10",
+        "Mar 16",
+        "6",
+        "0"
+      ],
+      [
+        "T04",
+        "Mar 21",
+        "Mar 31",
+        "10",
+        "0"
+      ]
+    ],
+    "curve": [
+      [
+        "8",
+        "0",
+        "0",
+        "8",
+        "100%"
+      ],
+      [
+        "8",
+        "1",
+        "0",
+        "7",
+        "87.5%"
+      ],
+      [
+        "7",
+        "0",
+        "1",
+        "6",
+        "87.5%"
+      ],
+      [
+        "6",
+        "1",
+        "1",
+        "4",
+        "72.9%"
+      ],
+      [
+        "4",
+        "1",
+        "0",
+        "3",
+        "54.7%"
+      ],
+      [
+        "3",
+        "1",
+        "0",
+        "2",
+        "36.5%"
+      ],
+      [
+        "1",
+        "0",
+        "1",
+        "0",
+        "36.5%"
+      ]
+    ],
+    "device_forecast": "67.7%",
+    "device_definition": {
+      "question": "How long do commissioned devices operate before a first service interruption?",
+      "entry": "Each device enters on its commissioning date, while operating.",
+      "event": "First service interruption recorded after commissioning.",
+      "censor": "Observation ends while the device is still observed to be operating without an interruption.",
+      "unit": "days",
+      "horizon": 30,
+      "id_col": "device_id",
+      "duration_col": "days_observed",
+      "event_col": "interrupted",
+      "predictors": [
+        "baseline_load",
+        "age_at_install"
+      ]
+    },
+    "device_source_sha256": "7173e8b733981bb14ab76590961d2bba12758ba272843f666cfd3c09e548401a",
+    "device_scores": [
+      "0.2225",
+      "0.2144",
+      "0.2145",
+      "0.2364"
+    ],
+    "device_average_forecasts": [
+      "67.7%",
+      "67.9%",
+      "69.4%",
+      "66.5%"
+    ],
+    "ticket_horizon": "66.7%",
+    "ticket_config_sha256": "9860b6157cd131718a222a19103c70843ba9c59207d8257f7be246725b650c7d",
+    "ticket_source_sha256": "9f5d95579a0f22b13480a4978e9ab0ef9db83f49bceba23d724e53266f363457",
+    "out_of_range": "Beyond follow-up",
+    "earlier_treasury": "U.S. Treasury inversion spells \u00b7 As of 2023-12-29 \u00b7 Observed \u00b7 23 subject records",
+    "treasury_config_sha256": "e83de1a8f14726f8d7d1925bde65e4d46756c3d82041e34fb8c81b2378b18013"
+  },
+  "revised_sha256": {
+    "input-guide.html": "5db6c6bb50e93f6695796db4ad0d448a8837c3567059a76707b4a6636ce09b0c",
+    "input-guide.js": "3effa859f946c1ccea6dcfdeed2dd9a93676742d10c3cbdebae008ad6e98db29",
+    "question-studio.js": "e2fa2c7463026df1d3485c6fbf48dfc0191bc650cc730750ea52e2504da14bc3",
+    "framework-charts.js": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113",
+    "portable-studies.js": "ef50550bae1cd33b48460d976c1f325a55ab03bd2a8b082990f99deba226aad3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "question": "How long does a formally submitted U.S. Supreme Court nomination remain pending?",
+  "entry": "The date on the president’s formal nomination letter to the Senate.",
+  "event": "The nomination is confirmed, rejected, withdrawn, or returned to the president.",
+  "censor": "The nomination remains pending at the end of the chosen observation date.",
+  "unit": "days",
+  "horizon": 60,
+  "id_col": "nomination_id",
+  "duration_col": "days_pending",
+  "event_col": "disposed",
+  "predictors": []
+}

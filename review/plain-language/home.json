@@ -1,0 +1,268 @@
+{
+  "browser": "149.0.7827.55",
+  "execution": "offline Chromium, desktop and emulated phone; actual viewport screenshots",
+  "assertions": 131,
+  "passed": [
+    "Archive reconstructs 1,875 eligible customers, 250 seats and zero shared names",
+    "phone \u00b7 no horizontal overflow at opening",
+    "phone-01-opening is a raw viewport capture",
+    "phone \u00b7 opening offers both business choices without either payoff date or balance after day 30",
+    "phone \u00b7 entry uses the archived day-30 balance and mean payment for M006449",
+    "phone \u00b7 selection shows arithmetic without opening the outcome",
+    "phone \u00b7 chosen result reconciles A day 47, B day 87, B balance and continuing day-60 observation",
+    "phone \u00b7 timeline reads straight-line payment time and actual payoff for M006449",
+    "phone \u00b7 timeline reads straight-line payment time and actual payoff for M011187",
+    "phone-02-first-reveal is a raw viewport capture",
+    "phone \u00b7 no horizontal overflow at opening",
+    "phone \u00b7 entry uses the archived day-30 balance and mean payment for M011187",
+    "phone \u00b7 selection shows arithmetic without opening the outcome",
+    "phone \u00b7 chosen result reconciles A day 47, B day 87, B balance and continuing day-60 observation",
+    "phone \u00b7 timeline reads straight-line payment time and actual payoff for M006449",
+    "phone \u00b7 timeline reads straight-line payment time and actual payoff for M011187",
+    "phone \u00b7 follow-through opens portfolio",
+    "phone \u00b7 portfolio denominator distinguishes histories from merchants",
+    "phone \u00b7 pre-reveal planning total for benchmark",
+    "phone \u00b7 selected bar matches computed count, percentage and geometric width for benchmark",
+    "phone \u00b7 observed bar is invariant under benchmark",
+    "phone \u00b7 pre-reveal planning total for pace",
+    "phone \u00b7 selected bar matches computed count, percentage and geometric width for pace",
+    "phone \u00b7 observed bar is invariant under pace",
+    "phone-03-portfolio-follow-through is a raw viewport capture",
+    "phone \u00b7 pre-reveal planning total for expanded",
+    "phone \u00b7 selected bar matches computed count, percentage and geometric width for expanded",
+    "phone \u00b7 observed bar is invariant under expanded",
+    "phone \u00b7 overconfident payment-pace predictions match source",
+    "phone \u00b7 no horizontal overflow at #pilot",
+    "phone \u00b7 list outcome stays hidden before reveal for risk",
+    "phone \u00b7 targeting, capacity, average change and overlap for risk",
+    "phone \u00b7 list outcome stays hidden before reveal for improvement",
+    "phone \u00b7 targeting, capacity, average change and overlap for improvement",
+    "phone-04-retention is a raw viewport capture",
+    "phone \u00b7 no horizontal overflow at opening",
+    "phone \u00b7 learn link opens the curve lesson",
+    "phone \u00b7 month-four lesson reconciles risks, events, censoring and survival",
+    "phone \u00b7 no horizontal overflow at opening",
+    "phone \u00b7 bring your own data lands inside the visible workbench",
+    "phone \u00b7 ticket CSV example gives 66.7% at day 10",
+    "phone \u00b7 ticket CSV and settings downloads preserve inputs",
+    "phone \u00b7 no horizontal overflow at #treasury",
+    "phone \u00b7 historical Treasury choice is in address and panel has no future 537-day exit",
+    "phone \u00b7 historical Treasury preset retains date and workbench anchor",
+    "phone \u00b7 historical workbench retains earlier sample across reload",
+    "phone \u00b7 historical Treasury curve reproduces four of 23 at interval 20",
+    "phone \u00b7 download contains the open 372-interval spell and no future exit",
+    "phone \u00b7 no horizontal overflow at #field-studies",
+    "phone \u00b7 case link opens abs-replay.html",
+    "phone \u00b7 no horizontal overflow at #field-studies",
+    "phone \u00b7 case link opens fourth-down.html",
+    "phone \u00b7 no horizontal overflow at #field-studies",
+    "phone \u00b7 case link opens sports.html#case",
+    "phone \u00b7 no horizontal overflow at #field-studies",
+    "phone \u00b7 case link opens baseball.html#case",
+    "phone \u00b7 no horizontal overflow at #field-studies",
+    "phone \u00b7 case link opens politics.html#case",
+    "phone \u00b7 no horizontal overflow at #field-studies",
+    "phone \u00b7 case link opens dexter.html#case",
+    "phone \u00b7 no horizontal overflow at #field-studies",
+    "phone \u00b7 matched-merchant link opens comparable 25k group",
+    "phone \u00b7 no horizontal overflow at opening",
+    "phone \u00b7 input guide reachable via Contents",
+    "phone \u00b7 no uncaught JavaScript error",
+    "phone \u00b7 zero failed local resource requests",
+    "desktop \u00b7 no horizontal overflow at opening",
+    "desktop-01-opening is a raw viewport capture",
+    "desktop \u00b7 opening offers both business choices without either payoff date or balance after day 30",
+    "desktop \u00b7 entry uses the archived day-30 balance and mean payment for M006449",
+    "desktop \u00b7 selection shows arithmetic without opening the outcome",
+    "desktop \u00b7 chosen result reconciles A day 47, B day 87, B balance and continuing day-60 observation",
+    "desktop \u00b7 timeline reads straight-line payment time and actual payoff for M006449",
+    "desktop \u00b7 timeline reads straight-line payment time and actual payoff for M011187",
+    "desktop-02-first-reveal is a raw viewport capture",
+    "desktop \u00b7 no horizontal overflow at opening",
+    "desktop \u00b7 entry uses the archived day-30 balance and mean payment for M011187",
+    "desktop \u00b7 selection shows arithmetic without opening the outcome",
+    "desktop \u00b7 chosen result reconciles A day 47, B day 87, B balance and continuing day-60 observation",
+    "desktop \u00b7 timeline reads straight-line payment time and actual payoff for M006449",
+    "desktop \u00b7 timeline reads straight-line payment time and actual payoff for M011187",
+    "desktop \u00b7 follow-through opens portfolio",
+    "desktop \u00b7 portfolio denominator distinguishes histories from merchants",
+    "desktop \u00b7 pre-reveal planning total for benchmark",
+    "desktop \u00b7 selected bar matches computed count, percentage and geometric width for benchmark",
+    "desktop \u00b7 observed bar is invariant under benchmark",
+    "desktop \u00b7 pre-reveal planning total for pace",
+    "desktop \u00b7 selected bar matches computed count, percentage and geometric width for pace",
+    "desktop \u00b7 observed bar is invariant under pace",
+    "desktop-03-portfolio-follow-through is a raw viewport capture",
+    "desktop \u00b7 pre-reveal planning total for expanded",
+    "desktop \u00b7 selected bar matches computed count, percentage and geometric width for expanded",
+    "desktop \u00b7 observed bar is invariant under expanded",
+    "desktop \u00b7 overconfident payment-pace predictions match source",
+    "desktop \u00b7 no horizontal overflow at #pilot",
+    "desktop \u00b7 list outcome stays hidden before reveal for risk",
+    "desktop \u00b7 targeting, capacity, average change and overlap for risk",
+    "desktop \u00b7 list outcome stays hidden before reveal for improvement",
+    "desktop \u00b7 targeting, capacity, average change and overlap for improvement",
+    "desktop-04-retention is a raw viewport capture",
+    "desktop \u00b7 no horizontal overflow at opening",
+    "desktop \u00b7 learn link opens the curve lesson",
+    "desktop \u00b7 month-four lesson reconciles risks, events, censoring and survival",
+    "desktop \u00b7 no horizontal overflow at opening",
+    "desktop \u00b7 bring your own data lands inside the visible workbench",
+    "desktop \u00b7 ticket CSV example gives 66.7% at day 10",
+    "desktop \u00b7 ticket CSV and settings downloads preserve inputs",
+    "desktop \u00b7 no horizontal overflow at #treasury",
+    "desktop \u00b7 historical Treasury choice is in address and panel has no future 537-day exit",
+    "desktop \u00b7 historical Treasury preset retains date and workbench anchor",
+    "desktop \u00b7 historical workbench retains earlier sample across reload",
+    "desktop \u00b7 historical Treasury curve reproduces four of 23 at interval 20",
+    "desktop \u00b7 download contains the open 372-interval spell and no future exit",
+    "desktop \u00b7 no horizontal overflow at #field-studies",
+    "desktop \u00b7 case link opens abs-replay.html",
+    "desktop \u00b7 no horizontal overflow at #field-studies",
+    "desktop \u00b7 case link opens fourth-down.html",
+    "desktop \u00b7 no horizontal overflow at #field-studies",
+    "desktop \u00b7 case link opens sports.html#case",
+    "desktop \u00b7 no horizontal overflow at #field-studies",
+    "desktop \u00b7 case link opens baseball.html#case",
+    "desktop \u00b7 no horizontal overflow at #field-studies",
+    "desktop \u00b7 case link opens politics.html#case",
+    "desktop \u00b7 no horizontal overflow at #field-studies",
+    "desktop \u00b7 case link opens dexter.html#case",
+    "desktop \u00b7 no horizontal overflow at #field-studies",
+    "desktop \u00b7 matched-merchant link opens comparable 25k group",
+    "desktop \u00b7 no horizontal overflow at opening",
+    "desktop \u00b7 input guide reachable via Contents",
+    "desktop \u00b7 no uncaught JavaScript error",
+    "desktop \u00b7 zero failed local resource requests"
+  ],
+  "portfolio_forecasts": {
+    "benchmark": [
+      1579,
+      "50.0%"
+    ],
+    "pace": [
+      1872,
+      "59.3%"
+    ],
+    "expanded": [
+      1828,
+      "57.9%"
+    ]
+  },
+  "observed": [
+    1576,
+    3157
+  ],
+  "retention_rebuilt": {
+    "eligible": 1875,
+    "capacity": 250,
+    "overlap": 0,
+    "risk": 0.37480023570218524,
+    "improvement": 14.561830363651138
+  },
+  "screenshots": {
+    "phone-01-opening.png": {
+      "sha256": "25b3b1b01115f9910c317089396a51ed9057382f4fb3babf0f91e28ee23dd9d6",
+      "width": 390,
+      "height": 844,
+      "scroll_y": 0
+    },
+    "phone-02-first-reveal.png": {
+      "sha256": "ec89a9d2b25fd4277dd8b9595a90baf0a37238bbb55afe6036b2de41fa897334",
+      "width": 390,
+      "height": 844,
+      "scroll_y": 795
+    },
+    "phone-03-portfolio-follow-through.png": {
+      "sha256": "1dedbea8af1a0086dafb26552e3542daeab47c935a253fc72bf65c206efd52e8",
+      "width": 390,
+      "height": 844,
+      "scroll_y": 2325
+    },
+    "phone-04-retention.png": {
+      "sha256": "e28cfbabfe995ac635c4b9a57b8613bf7006b63af90fe01fa9ed1e7e84b28349",
+      "width": 390,
+      "height": 844,
+      "scroll_y": 1462
+    },
+    "desktop-01-opening.png": {
+      "sha256": "d3530e63a4dcc4f2c338855485bc95212ea4b633be4c443673a795dd279950bd",
+      "width": 1440,
+      "height": 960,
+      "scroll_y": 0
+    },
+    "desktop-02-first-reveal.png": {
+      "sha256": "352ed958917efda231f013a833c45210017bdd032eeb854128f30401484d3a4c",
+      "width": 1440,
+      "height": 960,
+      "scroll_y": 674
+    },
+    "desktop-03-portfolio-follow-through.png": {
+      "sha256": "831b36759b4135ec346f4dc0c6eb6592dd1da6fc1c809c06ef05de7b5bc72559",
+      "width": 1440,
+      "height": 960,
+      "scroll_y": 1816
+    },
+    "desktop-04-retention.png": {
+      "sha256": "121b0a7a9b90ffe28c1519ecce1dc3a1b1798ff6daba3b9a9d98cf76435aa4b6",
+      "width": 1440,
+      "height": 960,
+      "scroll_y": 1200
+    }
+  },
+  "opening_geometry": {
+    "phone": {
+      "opening": {
+        "#opening": {
+          "x": 0,
+          "y": 56,
+          "width": 390,
+          "height": 265.8125
+        },
+        "#day30": {
+          "x": 0,
+          "y": 321.8125,
+          "width": 390,
+          "height": 649.40625
+        },
+        "#pair-choice": {
+          "x": 33,
+          "y": 542.453125,
+          "width": 324,
+          "height": 195.15625
+        }
+      }
+    },
+    "desktop": {
+      "opening": {
+        "#opening": {
+          "x": 0,
+          "y": 56,
+          "width": 1440,
+          "height": 307.203125
+        },
+        "#day30": {
+          "x": 0,
+          "y": 363.203125,
+          "width": 1440,
+          "height": 554.640625
+        },
+        "#pair-choice": {
+          "x": 769.5,
+          "y": 454.59375,
+          "width": 478.3125,
+          "height": 199.140625
+        }
+      }
+    }
+  },
+  "entry_input_sha256": {
+    "index.html": "e7aa60b1f78f2c53a4203f444b7727190ac1ca3da382b9523160124d8c26f46d",
+    "decisions.js": "39e9e89effd2dd0e13170fa8692d277fc1c490bb01017ed9dcf1fb070a4eed8e",
+    "decisions.css": "edf9f882c7998aa3e430d95f8c7bcdcfe0455c89af146a57a5f3149047109c66",
+    "showcase.js": "7183aaeeb629e26e7c5027df1705c1528f3937a378718c7faab0951ef17ecc89",
+    "question-studio.js": "e2fa2c7463026df1d3485c6fbf48dfc0191bc650cc730750ea52e2504da14bc3",
+    "framework-charts.js": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113",
+    "portable-studies.js": "ef50550bae1cd33b48460d976c1f325a55ab03bd2a8b082990f99deba226aad3"
+  }
+}

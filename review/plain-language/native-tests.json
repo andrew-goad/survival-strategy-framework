@@ -1,0 +1,97 @@
+{
+  "tests_run": 82,
+  "tests_passed": 82,
+  "environment": "Linux, Python 3.12.14, one interpreter per module.",
+  "modules": [
+    {
+      "module": "test_abs_future_opportunity.py",
+      "tests": 6,
+      "passed": true
+    },
+    {
+      "module": "test_abs_gonzales.py",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_abs_models.py",
+      "tests": 4,
+      "passed": true
+    },
+    {
+      "module": "test_abs_qualification.py",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_baseball.py",
+      "tests": 3,
+      "passed": true
+    },
+    {
+      "module": "test_dexter.py",
+      "tests": 3,
+      "passed": true
+    },
+    {
+      "module": "test_fourth_down.py",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_governance_controls.py",
+      "tests": 10,
+      "passed": true
+    },
+    {
+      "module": "test_own_question.py",
+      "tests": 6,
+      "passed": true
+    },
+    {
+      "module": "test_payoff_lab.py",
+      "tests": 6,
+      "passed": true
+    },
+    {
+      "module": "test_politics.py",
+      "tests": 3,
+      "passed": true
+    },
+    {
+      "module": "test_portable_models.py",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_report_context.py",
+      "tests": 1,
+      "passed": true
+    },
+    {
+      "module": "test_retention_lab.py",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_sports.py",
+      "tests": 4,
+      "passed": true
+    },
+    {
+      "module": "test_television.py",
+      "tests": 4,
+      "passed": true
+    },
+    {
+      "module": "test_timing_metrics.py",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_treasury.py",
+      "tests": 5,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "question": "How long does a World Series game stay scoreless?",
+  "entry": "First pitch, before either team has batted.",
+  "event": "The first half-inning in which either team records a run.",
+  "censor": "Follow the final line score. All included games have an observed first run.",
+  "unit": "half-innings",
+  "horizon": 10,
+  "id_col": "game_id",
+  "duration_col": "halves",
+  "event_col": "scored",
+  "predictors": []
+}

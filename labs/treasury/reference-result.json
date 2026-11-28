@@ -1,0 +1,4062 @@
+{
+  "sourceUrl": "https://home.treasury.gov/interest-rates-data-csv-archive/",
+  "sourceLabel": "U.S. Department of the Treasury · Daily Treasury Par Yield Curve Rates",
+  "begin": "1990-01-02",
+  "through": "2026-11-27",
+  "summary": {
+    "episodes": 25,
+    "events": 25,
+    "censored": 0,
+    "zeroFollowupExcludedFromCurve": 0,
+    "validQuotes": 9232,
+    "missingQuoteRows": 1,
+    "medianSessions": 5,
+    "curve": [
+      {
+        "time": 1,
+        "atRisk": 25,
+        "events": 6,
+        "censored": 0,
+        "survival": 0.76
+      },
+      {
+        "time": 2,
+        "atRisk": 19,
+        "events": 4,
+        "censored": 0,
+        "survival": 0.6
+      },
+      {
+        "time": 3,
+        "atRisk": 15,
+        "events": 2,
+        "censored": 0,
+        "survival": 0.52
+      },
+      {
+        "time": 5,
+        "atRisk": 13,
+        "events": 2,
+        "censored": 0,
+        "survival": 0.44
+      },
+      {
+        "time": 6,
+        "atRisk": 11,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.39999999999999997
+      },
+      {
+        "time": 7,
+        "atRisk": 10,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.36
+      },
+      {
+        "time": 13,
+        "atRisk": 9,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.31999999999999995
+      },
+      {
+        "time": 15,
+        "atRisk": 8,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.27999999999999997
+      },
+      {
+        "time": 16,
+        "atRisk": 7,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.23999999999999996
+      },
+      {
+        "time": 18,
+        "atRisk": 6,
+        "events": 2,
+        "censored": 0,
+        "survival": 0.15999999999999998
+      },
+      {
+        "time": 25,
+        "atRisk": 4,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.11999999999999998
+      },
+      {
+        "time": 147,
+        "atRisk": 3,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.07999999999999999
+      },
+      {
+        "time": 220,
+        "atRisk": 2,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.039999999999999994
+      },
+      {
+        "time": 537,
+        "atRisk": 1,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.0
+      }
+    ],
+    "horizons": [
+      {
+        "time": 5,
+        "atRisk": 13,
+        "survival": 0.44
+      },
+      {
+        "time": 20,
+        "atRisk": 4,
+        "survival": 0.15999999999999998
+      },
+      {
+        "time": 60,
+        "atRisk": 3,
+        "survival": 0.11999999999999998
+      },
+      {
+        "time": 120,
+        "atRisk": 3,
+        "survival": 0.11999999999999998
+      }
+    ]
+  },
+  "interim": {
+    "episodes": 23,
+    "events": 22,
+    "censored": 1,
+    "zeroFollowupExcludedFromCurve": 0,
+    "validQuotes": 8506,
+    "missingQuoteRows": 1,
+    "medianSessions": 5,
+    "curve": [
+      {
+        "time": 1,
+        "atRisk": 23,
+        "events": 4,
+        "censored": 0,
+        "survival": 0.8260869565217391
+      },
+      {
+        "time": 2,
+        "atRisk": 19,
+        "events": 4,
+        "censored": 0,
+        "survival": 0.6521739130434783
+      },
+      {
+        "time": 3,
+        "atRisk": 15,
+        "events": 2,
+        "censored": 0,
+        "survival": 0.5652173913043479
+      },
+      {
+        "time": 5,
+        "atRisk": 13,
+        "events": 2,
+        "censored": 0,
+        "survival": 0.47826086956521746
+      },
+      {
+        "time": 6,
+        "atRisk": 11,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.4347826086956522
+      },
+      {
+        "time": 7,
+        "atRisk": 10,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.39130434782608703
+      },
+      {
+        "time": 13,
+        "atRisk": 9,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.3478260869565218
+      },
+      {
+        "time": 15,
+        "atRisk": 8,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.30434782608695654
+      },
+      {
+        "time": 16,
+        "atRisk": 7,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.2608695652173913
+      },
+      {
+        "time": 18,
+        "atRisk": 6,
+        "events": 2,
+        "censored": 0,
+        "survival": 0.17391304347826086
+      },
+      {
+        "time": 25,
+        "atRisk": 4,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.13043478260869565
+      },
+      {
+        "time": 147,
+        "atRisk": 3,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.08695652173913043
+      },
+      {
+        "time": 220,
+        "atRisk": 2,
+        "events": 1,
+        "censored": 0,
+        "survival": 0.043478260869565216
+      },
+      {
+        "time": 372,
+        "atRisk": 1,
+        "events": 0,
+        "censored": 1,
+        "survival": 0.043478260869565216
+      }
+    ],
+    "horizons": [
+      {
+        "time": 5,
+        "atRisk": 13,
+        "survival": 0.47826086956521746
+      },
+      {
+        "time": 20,
+        "atRisk": 4,
+        "survival": 0.17391304347826086
+      },
+      {
+        "time": 60,
+        "atRisk": 3,
+        "survival": 0.13043478260869565
+      },
+      {
+        "time": 120,
+        "atRisk": 3,
+        "survival": 0.13043478260869565
+      }
+    ],
+    "through": "2023-12-29",
+    "caseElapsed": 372,
+    "caseSpread": -35
+  },
+  "example": {
+    "start": "2022-07-06",
+    "end": "2024-08-27",
+    "sessions": 537,
+    "calendarDays": 783,
+    "points": [
+      {
+        "date": "2022-07-05",
+        "spread": 0,
+        "twoYear": 2.82,
+        "tenYear": 2.82,
+        "session": -1
+      },
+      {
+        "date": "2022-07-06",
+        "spread": -4,
+        "twoYear": 2.97,
+        "tenYear": 2.93,
+        "session": 0
+      },
+      {
+        "date": "2022-07-07",
+        "spread": -2,
+        "twoYear": 3.03,
+        "tenYear": 3.01,
+        "session": 1
+      },
+      {
+        "date": "2022-07-08",
+        "spread": -3,
+        "twoYear": 3.12,
+        "tenYear": 3.09,
+        "session": 2
+      },
+      {
+        "date": "2022-07-11",
+        "spread": -8,
+        "twoYear": 3.07,
+        "tenYear": 2.99,
+        "session": 3
+      },
+      {
+        "date": "2022-07-12",
+        "spread": -7,
+        "twoYear": 3.03,
+        "tenYear": 2.96,
+        "session": 4
+      },
+      {
+        "date": "2022-07-13",
+        "spread": -22,
+        "twoYear": 3.13,
+        "tenYear": 2.91,
+        "session": 5
+      },
+      {
+        "date": "2022-07-14",
+        "spread": -19,
+        "twoYear": 3.15,
+        "tenYear": 2.96,
+        "session": 6
+      },
+      {
+        "date": "2022-07-15",
+        "spread": -20,
+        "twoYear": 3.13,
+        "tenYear": 2.93,
+        "session": 7
+      },
+      {
+        "date": "2022-07-18",
+        "spread": -19,
+        "twoYear": 3.15,
+        "tenYear": 2.96,
+        "session": 8
+      },
+      {
+        "date": "2022-07-19",
+        "spread": -22,
+        "twoYear": 3.23,
+        "tenYear": 3.01,
+        "session": 9
+      },
+      {
+        "date": "2022-07-20",
+        "spread": -21,
+        "twoYear": 3.25,
+        "tenYear": 3.04,
+        "session": 10
+      },
+      {
+        "date": "2022-07-21",
+        "spread": -19,
+        "twoYear": 3.1,
+        "tenYear": 2.91,
+        "session": 11
+      },
+      {
+        "date": "2022-07-22",
+        "spread": -21,
+        "twoYear": 2.98,
+        "tenYear": 2.77,
+        "session": 12
+      },
+      {
+        "date": "2022-07-25",
+        "spread": -19,
+        "twoYear": 3.0,
+        "tenYear": 2.81,
+        "session": 13
+      },
+      {
+        "date": "2022-07-26",
+        "spread": -21,
+        "twoYear": 3.02,
+        "tenYear": 2.81,
+        "session": 14
+      },
+      {
+        "date": "2022-07-27",
+        "spread": -18,
+        "twoYear": 2.96,
+        "tenYear": 2.78,
+        "session": 15
+      },
+      {
+        "date": "2022-07-28",
+        "spread": -17,
+        "twoYear": 2.85,
+        "tenYear": 2.68,
+        "session": 16
+      },
+      {
+        "date": "2022-07-29",
+        "spread": -22,
+        "twoYear": 2.89,
+        "tenYear": 2.67,
+        "session": 17
+      },
+      {
+        "date": "2022-08-01",
+        "spread": -30,
+        "twoYear": 2.9,
+        "tenYear": 2.6,
+        "session": 18
+      },
+      {
+        "date": "2022-08-02",
+        "spread": -31,
+        "twoYear": 3.06,
+        "tenYear": 2.75,
+        "session": 19
+      },
+      {
+        "date": "2022-08-03",
+        "spread": -37,
+        "twoYear": 3.1,
+        "tenYear": 2.73,
+        "session": 20
+      },
+      {
+        "date": "2022-08-04",
+        "spread": -35,
+        "twoYear": 3.03,
+        "tenYear": 2.68,
+        "session": 21
+      },
+      {
+        "date": "2022-08-05",
+        "spread": -41,
+        "twoYear": 3.24,
+        "tenYear": 2.83,
+        "session": 22
+      },
+      {
+        "date": "2022-08-08",
+        "spread": -44,
+        "twoYear": 3.21,
+        "tenYear": 2.77,
+        "session": 23
+      },
+      {
+        "date": "2022-08-09",
+        "spread": -48,
+        "twoYear": 3.28,
+        "tenYear": 2.8,
+        "session": 24
+      },
+      {
+        "date": "2022-08-10",
+        "spread": -45,
+        "twoYear": 3.23,
+        "tenYear": 2.78,
+        "session": 25
+      },
+      {
+        "date": "2022-08-11",
+        "spread": -36,
+        "twoYear": 3.23,
+        "tenYear": 2.87,
+        "session": 26
+      },
+      {
+        "date": "2022-08-12",
+        "spread": -41,
+        "twoYear": 3.25,
+        "tenYear": 2.84,
+        "session": 27
+      },
+      {
+        "date": "2022-08-15",
+        "spread": -41,
+        "twoYear": 3.2,
+        "tenYear": 2.79,
+        "session": 28
+      },
+      {
+        "date": "2022-08-16",
+        "spread": -43,
+        "twoYear": 3.25,
+        "tenYear": 2.82,
+        "session": 29
+      },
+      {
+        "date": "2022-08-17",
+        "spread": -39,
+        "twoYear": 3.28,
+        "tenYear": 2.89,
+        "session": 30
+      },
+      {
+        "date": "2022-08-18",
+        "spread": -34,
+        "twoYear": 3.22,
+        "tenYear": 2.88,
+        "session": 31
+      },
+      {
+        "date": "2022-08-19",
+        "spread": -27,
+        "twoYear": 3.25,
+        "tenYear": 2.98,
+        "session": 32
+      },
+      {
+        "date": "2022-08-22",
+        "spread": -29,
+        "twoYear": 3.32,
+        "tenYear": 3.03,
+        "session": 33
+      },
+      {
+        "date": "2022-08-23",
+        "spread": -24,
+        "twoYear": 3.29,
+        "tenYear": 3.05,
+        "session": 34
+      },
+      {
+        "date": "2022-08-24",
+        "spread": -25,
+        "twoYear": 3.36,
+        "tenYear": 3.11,
+        "session": 35
+      },
+      {
+        "date": "2022-08-25",
+        "spread": -32,
+        "twoYear": 3.35,
+        "tenYear": 3.03,
+        "session": 36
+      },
+      {
+        "date": "2022-08-26",
+        "spread": -33,
+        "twoYear": 3.37,
+        "tenYear": 3.04,
+        "session": 37
+      },
+      {
+        "date": "2022-08-29",
+        "spread": -30,
+        "twoYear": 3.42,
+        "tenYear": 3.12,
+        "session": 38
+      },
+      {
+        "date": "2022-08-30",
+        "spread": -35,
+        "twoYear": 3.46,
+        "tenYear": 3.11,
+        "session": 39
+      },
+      {
+        "date": "2022-08-31",
+        "spread": -30,
+        "twoYear": 3.45,
+        "tenYear": 3.15,
+        "session": 40
+      },
+      {
+        "date": "2022-09-01",
+        "spread": -25,
+        "twoYear": 3.51,
+        "tenYear": 3.26,
+        "session": 41
+      },
+      {
+        "date": "2022-09-02",
+        "spread": -20,
+        "twoYear": 3.4,
+        "tenYear": 3.2,
+        "session": 42
+      },
+      {
+        "date": "2022-09-06",
+        "spread": -17,
+        "twoYear": 3.5,
+        "tenYear": 3.33,
+        "session": 43
+      },
+      {
+        "date": "2022-09-07",
+        "spread": -18,
+        "twoYear": 3.45,
+        "tenYear": 3.27,
+        "session": 44
+      },
+      {
+        "date": "2022-09-08",
+        "spread": -19,
+        "twoYear": 3.48,
+        "tenYear": 3.29,
+        "session": 45
+      },
+      {
+        "date": "2022-09-09",
+        "spread": -23,
+        "twoYear": 3.56,
+        "tenYear": 3.33,
+        "session": 46
+      },
+      {
+        "date": "2022-09-12",
+        "spread": -21,
+        "twoYear": 3.58,
+        "tenYear": 3.37,
+        "session": 47
+      },
+      {
+        "date": "2022-09-13",
+        "spread": -33,
+        "twoYear": 3.75,
+        "tenYear": 3.42,
+        "session": 48
+      },
+      {
+        "date": "2022-09-14",
+        "spread": -37,
+        "twoYear": 3.78,
+        "tenYear": 3.41,
+        "session": 49
+      },
+      {
+        "date": "2022-09-15",
+        "spread": -42,
+        "twoYear": 3.87,
+        "tenYear": 3.45,
+        "session": 50
+      },
+      {
+        "date": "2022-09-16",
+        "spread": -40,
+        "twoYear": 3.85,
+        "tenYear": 3.45,
+        "session": 51
+      },
+      {
+        "date": "2022-09-19",
+        "spread": -46,
+        "twoYear": 3.95,
+        "tenYear": 3.49,
+        "session": 52
+      },
+      {
+        "date": "2022-09-20",
+        "spread": -39,
+        "twoYear": 3.96,
+        "tenYear": 3.57,
+        "session": 53
+      },
+      {
+        "date": "2022-09-21",
+        "spread": -51,
+        "twoYear": 4.02,
+        "tenYear": 3.51,
+        "session": 54
+      },
+      {
+        "date": "2022-09-22",
+        "spread": -41,
+        "twoYear": 4.11,
+        "tenYear": 3.7,
+        "session": 55
+      },
+      {
+        "date": "2022-09-23",
+        "spread": -51,
+        "twoYear": 4.2,
+        "tenYear": 3.69,
+        "session": 56
+      },
+      {
+        "date": "2022-09-26",
+        "spread": -39,
+        "twoYear": 4.27,
+        "tenYear": 3.88,
+        "session": 57
+      },
+      {
+        "date": "2022-09-27",
+        "spread": -33,
+        "twoYear": 4.3,
+        "tenYear": 3.97,
+        "session": 58
+      },
+      {
+        "date": "2022-09-28",
+        "spread": -35,
+        "twoYear": 4.07,
+        "tenYear": 3.72,
+        "session": 59
+      },
+      {
+        "date": "2022-09-29",
+        "spread": -40,
+        "twoYear": 4.16,
+        "tenYear": 3.76,
+        "session": 60
+      },
+      {
+        "date": "2022-09-30",
+        "spread": -39,
+        "twoYear": 4.22,
+        "tenYear": 3.83,
+        "session": 61
+      },
+      {
+        "date": "2022-10-03",
+        "spread": -45,
+        "twoYear": 4.12,
+        "tenYear": 3.67,
+        "session": 62
+      },
+      {
+        "date": "2022-10-04",
+        "spread": -48,
+        "twoYear": 4.1,
+        "tenYear": 3.62,
+        "session": 63
+      },
+      {
+        "date": "2022-10-05",
+        "spread": -39,
+        "twoYear": 4.15,
+        "tenYear": 3.76,
+        "session": 64
+      },
+      {
+        "date": "2022-10-06",
+        "spread": -40,
+        "twoYear": 4.23,
+        "tenYear": 3.83,
+        "session": 65
+      },
+      {
+        "date": "2022-10-07",
+        "spread": -41,
+        "twoYear": 4.3,
+        "tenYear": 3.89,
+        "session": 66
+      },
+      {
+        "date": "2022-10-11",
+        "spread": -37,
+        "twoYear": 4.3,
+        "tenYear": 3.93,
+        "session": 67
+      },
+      {
+        "date": "2022-10-12",
+        "spread": -37,
+        "twoYear": 4.28,
+        "tenYear": 3.91,
+        "session": 68
+      },
+      {
+        "date": "2022-10-13",
+        "spread": -50,
+        "twoYear": 4.47,
+        "tenYear": 3.97,
+        "session": 69
+      },
+      {
+        "date": "2022-10-14",
+        "spread": -48,
+        "twoYear": 4.48,
+        "tenYear": 4.0,
+        "session": 70
+      },
+      {
+        "date": "2022-10-17",
+        "spread": -43,
+        "twoYear": 4.45,
+        "tenYear": 4.02,
+        "session": 71
+      },
+      {
+        "date": "2022-10-18",
+        "spread": -42,
+        "twoYear": 4.43,
+        "tenYear": 4.01,
+        "session": 72
+      },
+      {
+        "date": "2022-10-19",
+        "spread": -41,
+        "twoYear": 4.55,
+        "tenYear": 4.14,
+        "session": 73
+      },
+      {
+        "date": "2022-10-20",
+        "spread": -38,
+        "twoYear": 4.62,
+        "tenYear": 4.24,
+        "session": 74
+      },
+      {
+        "date": "2022-10-21",
+        "spread": -28,
+        "twoYear": 4.49,
+        "tenYear": 4.21,
+        "session": 75
+      },
+      {
+        "date": "2022-10-24",
+        "spread": -25,
+        "twoYear": 4.5,
+        "tenYear": 4.25,
+        "session": 76
+      },
+      {
+        "date": "2022-10-25",
+        "spread": -32,
+        "twoYear": 4.42,
+        "tenYear": 4.1,
+        "session": 77
+      },
+      {
+        "date": "2022-10-26",
+        "spread": -35,
+        "twoYear": 4.39,
+        "tenYear": 4.04,
+        "session": 78
+      },
+      {
+        "date": "2022-10-27",
+        "spread": -34,
+        "twoYear": 4.3,
+        "tenYear": 3.96,
+        "session": 79
+      },
+      {
+        "date": "2022-10-28",
+        "spread": -39,
+        "twoYear": 4.41,
+        "tenYear": 4.02,
+        "session": 80
+      },
+      {
+        "date": "2022-10-31",
+        "spread": -41,
+        "twoYear": 4.51,
+        "tenYear": 4.1,
+        "session": 81
+      },
+      {
+        "date": "2022-11-01",
+        "spread": -47,
+        "twoYear": 4.54,
+        "tenYear": 4.07,
+        "session": 82
+      },
+      {
+        "date": "2022-11-02",
+        "spread": -51,
+        "twoYear": 4.61,
+        "tenYear": 4.1,
+        "session": 83
+      },
+      {
+        "date": "2022-11-03",
+        "spread": -57,
+        "twoYear": 4.71,
+        "tenYear": 4.14,
+        "session": 84
+      },
+      {
+        "date": "2022-11-04",
+        "spread": -49,
+        "twoYear": 4.66,
+        "tenYear": 4.17,
+        "session": 85
+      },
+      {
+        "date": "2022-11-07",
+        "spread": -50,
+        "twoYear": 4.72,
+        "tenYear": 4.22,
+        "session": 86
+      },
+      {
+        "date": "2022-11-08",
+        "spread": -53,
+        "twoYear": 4.67,
+        "tenYear": 4.14,
+        "session": 87
+      },
+      {
+        "date": "2022-11-09",
+        "spread": -49,
+        "twoYear": 4.61,
+        "tenYear": 4.12,
+        "session": 88
+      },
+      {
+        "date": "2022-11-10",
+        "spread": -52,
+        "twoYear": 4.34,
+        "tenYear": 3.82,
+        "session": 89
+      },
+      {
+        "date": "2022-11-14",
+        "spread": -52,
+        "twoYear": 4.4,
+        "tenYear": 3.88,
+        "session": 90
+      },
+      {
+        "date": "2022-11-15",
+        "spread": -57,
+        "twoYear": 4.37,
+        "tenYear": 3.8,
+        "session": 91
+      },
+      {
+        "date": "2022-11-16",
+        "spread": -68,
+        "twoYear": 4.35,
+        "tenYear": 3.67,
+        "session": 92
+      },
+      {
+        "date": "2022-11-17",
+        "spread": -66,
+        "twoYear": 4.43,
+        "tenYear": 3.77,
+        "session": 93
+      },
+      {
+        "date": "2022-11-18",
+        "spread": -69,
+        "twoYear": 4.51,
+        "tenYear": 3.82,
+        "session": 94
+      },
+      {
+        "date": "2022-11-21",
+        "spread": -65,
+        "twoYear": 4.48,
+        "tenYear": 3.83,
+        "session": 95
+      },
+      {
+        "date": "2022-11-22",
+        "spread": -71,
+        "twoYear": 4.47,
+        "tenYear": 3.76,
+        "session": 96
+      },
+      {
+        "date": "2022-11-23",
+        "spread": -75,
+        "twoYear": 4.46,
+        "tenYear": 3.71,
+        "session": 97
+      },
+      {
+        "date": "2022-11-25",
+        "spread": -74,
+        "twoYear": 4.42,
+        "tenYear": 3.68,
+        "session": 98
+      },
+      {
+        "date": "2022-11-28",
+        "spread": -77,
+        "twoYear": 4.46,
+        "tenYear": 3.69,
+        "session": 99
+      },
+      {
+        "date": "2022-11-29",
+        "spread": -73,
+        "twoYear": 4.48,
+        "tenYear": 3.75,
+        "session": 100
+      },
+      {
+        "date": "2022-11-30",
+        "spread": -70,
+        "twoYear": 4.38,
+        "tenYear": 3.68,
+        "session": 101
+      },
+      {
+        "date": "2022-12-01",
+        "spread": -72,
+        "twoYear": 4.25,
+        "tenYear": 3.53,
+        "session": 102
+      },
+      {
+        "date": "2022-12-02",
+        "spread": -77,
+        "twoYear": 4.28,
+        "tenYear": 3.51,
+        "session": 103
+      },
+      {
+        "date": "2022-12-05",
+        "spread": -81,
+        "twoYear": 4.41,
+        "tenYear": 3.6,
+        "session": 104
+      },
+      {
+        "date": "2022-12-06",
+        "spread": -83,
+        "twoYear": 4.34,
+        "tenYear": 3.51,
+        "session": 105
+      },
+      {
+        "date": "2022-12-07",
+        "spread": -84,
+        "twoYear": 4.26,
+        "tenYear": 3.42,
+        "session": 106
+      },
+      {
+        "date": "2022-12-08",
+        "spread": -83,
+        "twoYear": 4.31,
+        "tenYear": 3.48,
+        "session": 107
+      },
+      {
+        "date": "2022-12-09",
+        "spread": -76,
+        "twoYear": 4.33,
+        "tenYear": 3.57,
+        "session": 108
+      },
+      {
+        "date": "2022-12-12",
+        "spread": -78,
+        "twoYear": 4.39,
+        "tenYear": 3.61,
+        "session": 109
+      },
+      {
+        "date": "2022-12-13",
+        "spread": -71,
+        "twoYear": 4.22,
+        "tenYear": 3.51,
+        "session": 110
+      },
+      {
+        "date": "2022-12-14",
+        "spread": -74,
+        "twoYear": 4.23,
+        "tenYear": 3.49,
+        "session": 111
+      },
+      {
+        "date": "2022-12-15",
+        "spread": -79,
+        "twoYear": 4.23,
+        "tenYear": 3.44,
+        "session": 112
+      },
+      {
+        "date": "2022-12-16",
+        "spread": -69,
+        "twoYear": 4.17,
+        "tenYear": 3.48,
+        "session": 113
+      },
+      {
+        "date": "2022-12-19",
+        "spread": -68,
+        "twoYear": 4.25,
+        "tenYear": 3.57,
+        "session": 114
+      },
+      {
+        "date": "2022-12-20",
+        "spread": -56,
+        "twoYear": 4.25,
+        "tenYear": 3.69,
+        "session": 115
+      },
+      {
+        "date": "2022-12-21",
+        "spread": -53,
+        "twoYear": 4.21,
+        "tenYear": 3.68,
+        "session": 116
+      },
+      {
+        "date": "2022-12-22",
+        "spread": -57,
+        "twoYear": 4.24,
+        "tenYear": 3.67,
+        "session": 117
+      },
+      {
+        "date": "2022-12-23",
+        "spread": -56,
+        "twoYear": 4.31,
+        "tenYear": 3.75,
+        "session": 118
+      },
+      {
+        "date": "2022-12-27",
+        "spread": -48,
+        "twoYear": 4.32,
+        "tenYear": 3.84,
+        "session": 119
+      },
+      {
+        "date": "2022-12-28",
+        "spread": -43,
+        "twoYear": 4.31,
+        "tenYear": 3.88,
+        "session": 120
+      },
+      {
+        "date": "2022-12-29",
+        "spread": -51,
+        "twoYear": 4.34,
+        "tenYear": 3.83,
+        "session": 121
+      },
+      {
+        "date": "2022-12-30",
+        "spread": -53,
+        "twoYear": 4.41,
+        "tenYear": 3.88,
+        "session": 122
+      },
+      {
+        "date": "2023-01-03",
+        "spread": -61,
+        "twoYear": 4.4,
+        "tenYear": 3.79,
+        "session": 123
+      },
+      {
+        "date": "2023-01-04",
+        "spread": -67,
+        "twoYear": 4.36,
+        "tenYear": 3.69,
+        "session": 124
+      },
+      {
+        "date": "2023-01-05",
+        "spread": -74,
+        "twoYear": 4.45,
+        "tenYear": 3.71,
+        "session": 125
+      },
+      {
+        "date": "2023-01-06",
+        "spread": -69,
+        "twoYear": 4.24,
+        "tenYear": 3.55,
+        "session": 126
+      },
+      {
+        "date": "2023-01-09",
+        "spread": -66,
+        "twoYear": 4.19,
+        "tenYear": 3.53,
+        "session": 127
+      },
+      {
+        "date": "2023-01-10",
+        "spread": -63,
+        "twoYear": 4.24,
+        "tenYear": 3.61,
+        "session": 128
+      },
+      {
+        "date": "2023-01-11",
+        "spread": -66,
+        "twoYear": 4.2,
+        "tenYear": 3.54,
+        "session": 129
+      },
+      {
+        "date": "2023-01-12",
+        "spread": -69,
+        "twoYear": 4.12,
+        "tenYear": 3.43,
+        "session": 130
+      },
+      {
+        "date": "2023-01-13",
+        "spread": -73,
+        "twoYear": 4.22,
+        "tenYear": 3.49,
+        "session": 131
+      },
+      {
+        "date": "2023-01-17",
+        "spread": -65,
+        "twoYear": 4.18,
+        "tenYear": 3.53,
+        "session": 132
+      },
+      {
+        "date": "2023-01-18",
+        "spread": -69,
+        "twoYear": 4.06,
+        "tenYear": 3.37,
+        "session": 133
+      },
+      {
+        "date": "2023-01-19",
+        "spread": -70,
+        "twoYear": 4.09,
+        "tenYear": 3.39,
+        "session": 134
+      },
+      {
+        "date": "2023-01-20",
+        "spread": -66,
+        "twoYear": 4.14,
+        "tenYear": 3.48,
+        "session": 135
+      },
+      {
+        "date": "2023-01-23",
+        "spread": -69,
+        "twoYear": 4.21,
+        "tenYear": 3.52,
+        "session": 136
+      },
+      {
+        "date": "2023-01-24",
+        "spread": -66,
+        "twoYear": 4.12,
+        "tenYear": 3.46,
+        "session": 137
+      },
+      {
+        "date": "2023-01-25",
+        "spread": -65,
+        "twoYear": 4.11,
+        "tenYear": 3.46,
+        "session": 138
+      },
+      {
+        "date": "2023-01-26",
+        "spread": -68,
+        "twoYear": 4.17,
+        "tenYear": 3.49,
+        "session": 139
+      },
+      {
+        "date": "2023-01-27",
+        "spread": -67,
+        "twoYear": 4.19,
+        "tenYear": 3.52,
+        "session": 140
+      },
+      {
+        "date": "2023-01-30",
+        "spread": -70,
+        "twoYear": 4.25,
+        "tenYear": 3.55,
+        "session": 141
+      },
+      {
+        "date": "2023-01-31",
+        "spread": -69,
+        "twoYear": 4.21,
+        "tenYear": 3.52,
+        "session": 142
+      },
+      {
+        "date": "2023-02-01",
+        "spread": -70,
+        "twoYear": 4.09,
+        "tenYear": 3.39,
+        "session": 143
+      },
+      {
+        "date": "2023-02-02",
+        "spread": -69,
+        "twoYear": 4.09,
+        "tenYear": 3.4,
+        "session": 144
+      },
+      {
+        "date": "2023-02-03",
+        "spread": -77,
+        "twoYear": 4.3,
+        "tenYear": 3.53,
+        "session": 145
+      },
+      {
+        "date": "2023-02-06",
+        "spread": -81,
+        "twoYear": 4.44,
+        "tenYear": 3.63,
+        "session": 146
+      },
+      {
+        "date": "2023-02-07",
+        "spread": -80,
+        "twoYear": 4.47,
+        "tenYear": 3.67,
+        "session": 147
+      },
+      {
+        "date": "2023-02-08",
+        "spread": -82,
+        "twoYear": 4.45,
+        "tenYear": 3.63,
+        "session": 148
+      },
+      {
+        "date": "2023-02-09",
+        "spread": -81,
+        "twoYear": 4.48,
+        "tenYear": 3.67,
+        "session": 149
+      },
+      {
+        "date": "2023-02-10",
+        "spread": -76,
+        "twoYear": 4.5,
+        "tenYear": 3.74,
+        "session": 150
+      },
+      {
+        "date": "2023-02-13",
+        "spread": -80,
+        "twoYear": 4.52,
+        "tenYear": 3.72,
+        "session": 151
+      },
+      {
+        "date": "2023-02-14",
+        "spread": -83,
+        "twoYear": 4.6,
+        "tenYear": 3.77,
+        "session": 152
+      },
+      {
+        "date": "2023-02-15",
+        "spread": -81,
+        "twoYear": 4.62,
+        "tenYear": 3.81,
+        "session": 153
+      },
+      {
+        "date": "2023-02-16",
+        "spread": -76,
+        "twoYear": 4.62,
+        "tenYear": 3.86,
+        "session": 154
+      },
+      {
+        "date": "2023-02-17",
+        "spread": -78,
+        "twoYear": 4.6,
+        "tenYear": 3.82,
+        "session": 155
+      },
+      {
+        "date": "2023-02-21",
+        "spread": -72,
+        "twoYear": 4.67,
+        "tenYear": 3.95,
+        "session": 156
+      },
+      {
+        "date": "2023-02-22",
+        "spread": -73,
+        "twoYear": 4.66,
+        "tenYear": 3.93,
+        "session": 157
+      },
+      {
+        "date": "2023-02-23",
+        "spread": -78,
+        "twoYear": 4.66,
+        "tenYear": 3.88,
+        "session": 158
+      },
+      {
+        "date": "2023-02-24",
+        "spread": -83,
+        "twoYear": 4.78,
+        "tenYear": 3.95,
+        "session": 159
+      },
+      {
+        "date": "2023-02-27",
+        "spread": -86,
+        "twoYear": 4.78,
+        "tenYear": 3.92,
+        "session": 160
+      },
+      {
+        "date": "2023-02-28",
+        "spread": -89,
+        "twoYear": 4.81,
+        "tenYear": 3.92,
+        "session": 161
+      },
+      {
+        "date": "2023-03-01",
+        "spread": -88,
+        "twoYear": 4.89,
+        "tenYear": 4.01,
+        "session": 162
+      },
+      {
+        "date": "2023-03-02",
+        "spread": -81,
+        "twoYear": 4.89,
+        "tenYear": 4.08,
+        "session": 163
+      },
+      {
+        "date": "2023-03-03",
+        "spread": -89,
+        "twoYear": 4.86,
+        "tenYear": 3.97,
+        "session": 164
+      },
+      {
+        "date": "2023-03-06",
+        "spread": -91,
+        "twoYear": 4.89,
+        "tenYear": 3.98,
+        "session": 165
+      },
+      {
+        "date": "2023-03-07",
+        "spread": -103,
+        "twoYear": 5.0,
+        "tenYear": 3.97,
+        "session": 166
+      },
+      {
+        "date": "2023-03-08",
+        "spread": -107,
+        "twoYear": 5.05,
+        "tenYear": 3.98,
+        "session": 167
+      },
+      {
+        "date": "2023-03-09",
+        "spread": -97,
+        "twoYear": 4.9,
+        "tenYear": 3.93,
+        "session": 168
+      },
+      {
+        "date": "2023-03-10",
+        "spread": -90,
+        "twoYear": 4.6,
+        "tenYear": 3.7,
+        "session": 169
+      },
+      {
+        "date": "2023-03-13",
+        "spread": -48,
+        "twoYear": 4.03,
+        "tenYear": 3.55,
+        "session": 170
+      },
+      {
+        "date": "2023-03-14",
+        "spread": -56,
+        "twoYear": 4.2,
+        "tenYear": 3.64,
+        "session": 171
+      },
+      {
+        "date": "2023-03-15",
+        "spread": -42,
+        "twoYear": 3.93,
+        "tenYear": 3.51,
+        "session": 172
+      },
+      {
+        "date": "2023-03-16",
+        "spread": -58,
+        "twoYear": 4.14,
+        "tenYear": 3.56,
+        "session": 173
+      },
+      {
+        "date": "2023-03-17",
+        "spread": -42,
+        "twoYear": 3.81,
+        "tenYear": 3.39,
+        "session": 174
+      },
+      {
+        "date": "2023-03-20",
+        "spread": -45,
+        "twoYear": 3.92,
+        "tenYear": 3.47,
+        "session": 175
+      },
+      {
+        "date": "2023-03-21",
+        "spread": -58,
+        "twoYear": 4.17,
+        "tenYear": 3.59,
+        "session": 176
+      },
+      {
+        "date": "2023-03-22",
+        "spread": -48,
+        "twoYear": 3.96,
+        "tenYear": 3.48,
+        "session": 177
+      },
+      {
+        "date": "2023-03-23",
+        "spread": -38,
+        "twoYear": 3.76,
+        "tenYear": 3.38,
+        "session": 178
+      },
+      {
+        "date": "2023-03-24",
+        "spread": -38,
+        "twoYear": 3.76,
+        "tenYear": 3.38,
+        "session": 179
+      },
+      {
+        "date": "2023-03-27",
+        "spread": -41,
+        "twoYear": 3.94,
+        "tenYear": 3.53,
+        "session": 180
+      },
+      {
+        "date": "2023-03-28",
+        "spread": -47,
+        "twoYear": 4.02,
+        "tenYear": 3.55,
+        "session": 181
+      },
+      {
+        "date": "2023-03-29",
+        "spread": -51,
+        "twoYear": 4.08,
+        "tenYear": 3.57,
+        "session": 182
+      },
+      {
+        "date": "2023-03-30",
+        "spread": -55,
+        "twoYear": 4.1,
+        "tenYear": 3.55,
+        "session": 183
+      },
+      {
+        "date": "2023-03-31",
+        "spread": -58,
+        "twoYear": 4.06,
+        "tenYear": 3.48,
+        "session": 184
+      },
+      {
+        "date": "2023-04-03",
+        "spread": -54,
+        "twoYear": 3.97,
+        "tenYear": 3.43,
+        "session": 185
+      },
+      {
+        "date": "2023-04-04",
+        "spread": -49,
+        "twoYear": 3.84,
+        "tenYear": 3.35,
+        "session": 186
+      },
+      {
+        "date": "2023-04-05",
+        "spread": -49,
+        "twoYear": 3.79,
+        "tenYear": 3.3,
+        "session": 187
+      },
+      {
+        "date": "2023-04-06",
+        "spread": -52,
+        "twoYear": 3.82,
+        "tenYear": 3.3,
+        "session": 188
+      },
+      {
+        "date": "2023-04-07",
+        "spread": -58,
+        "twoYear": 3.97,
+        "tenYear": 3.39,
+        "session": 189
+      },
+      {
+        "date": "2023-04-10",
+        "spread": -59,
+        "twoYear": 4.0,
+        "tenYear": 3.41,
+        "session": 190
+      },
+      {
+        "date": "2023-04-11",
+        "spread": -60,
+        "twoYear": 4.03,
+        "tenYear": 3.43,
+        "session": 191
+      },
+      {
+        "date": "2023-04-12",
+        "spread": -54,
+        "twoYear": 3.95,
+        "tenYear": 3.41,
+        "session": 192
+      },
+      {
+        "date": "2023-04-13",
+        "spread": -51,
+        "twoYear": 3.96,
+        "tenYear": 3.45,
+        "session": 193
+      },
+      {
+        "date": "2023-04-14",
+        "spread": -56,
+        "twoYear": 4.08,
+        "tenYear": 3.52,
+        "session": 194
+      },
+      {
+        "date": "2023-04-17",
+        "spread": -58,
+        "twoYear": 4.18,
+        "tenYear": 3.6,
+        "session": 195
+      },
+      {
+        "date": "2023-04-18",
+        "spread": -61,
+        "twoYear": 4.19,
+        "tenYear": 3.58,
+        "session": 196
+      },
+      {
+        "date": "2023-04-19",
+        "spread": -64,
+        "twoYear": 4.24,
+        "tenYear": 3.6,
+        "session": 197
+      },
+      {
+        "date": "2023-04-20",
+        "spread": -60,
+        "twoYear": 4.14,
+        "tenYear": 3.54,
+        "session": 198
+      },
+      {
+        "date": "2023-04-21",
+        "spread": -60,
+        "twoYear": 4.17,
+        "tenYear": 3.57,
+        "session": 199
+      },
+      {
+        "date": "2023-04-24",
+        "spread": -60,
+        "twoYear": 4.12,
+        "tenYear": 3.52,
+        "session": 200
+      },
+      {
+        "date": "2023-04-25",
+        "spread": -46,
+        "twoYear": 3.86,
+        "tenYear": 3.4,
+        "session": 201
+      },
+      {
+        "date": "2023-04-26",
+        "spread": -47,
+        "twoYear": 3.9,
+        "tenYear": 3.43,
+        "session": 202
+      },
+      {
+        "date": "2023-04-27",
+        "spread": -54,
+        "twoYear": 4.07,
+        "tenYear": 3.53,
+        "session": 203
+      },
+      {
+        "date": "2023-04-28",
+        "spread": -60,
+        "twoYear": 4.04,
+        "tenYear": 3.44,
+        "session": 204
+      },
+      {
+        "date": "2023-05-01",
+        "spread": -55,
+        "twoYear": 4.14,
+        "tenYear": 3.59,
+        "session": 205
+      },
+      {
+        "date": "2023-05-02",
+        "spread": -53,
+        "twoYear": 3.97,
+        "tenYear": 3.44,
+        "session": 206
+      },
+      {
+        "date": "2023-05-03",
+        "spread": -51,
+        "twoYear": 3.89,
+        "tenYear": 3.38,
+        "session": 207
+      },
+      {
+        "date": "2023-05-04",
+        "spread": -38,
+        "twoYear": 3.75,
+        "tenYear": 3.37,
+        "session": 208
+      },
+      {
+        "date": "2023-05-05",
+        "spread": -48,
+        "twoYear": 3.92,
+        "tenYear": 3.44,
+        "session": 209
+      },
+      {
+        "date": "2023-05-08",
+        "spread": -48,
+        "twoYear": 4.0,
+        "tenYear": 3.52,
+        "session": 210
+      },
+      {
+        "date": "2023-05-09",
+        "spread": -48,
+        "twoYear": 4.01,
+        "tenYear": 3.53,
+        "session": 211
+      },
+      {
+        "date": "2023-05-10",
+        "spread": -47,
+        "twoYear": 3.9,
+        "tenYear": 3.43,
+        "session": 212
+      },
+      {
+        "date": "2023-05-11",
+        "spread": -50,
+        "twoYear": 3.89,
+        "tenYear": 3.39,
+        "session": 213
+      },
+      {
+        "date": "2023-05-12",
+        "spread": -52,
+        "twoYear": 3.98,
+        "tenYear": 3.46,
+        "session": 214
+      },
+      {
+        "date": "2023-05-15",
+        "spread": -49,
+        "twoYear": 3.99,
+        "tenYear": 3.5,
+        "session": 215
+      },
+      {
+        "date": "2023-05-16",
+        "spread": -52,
+        "twoYear": 4.06,
+        "tenYear": 3.54,
+        "session": 216
+      },
+      {
+        "date": "2023-05-17",
+        "spread": -55,
+        "twoYear": 4.12,
+        "tenYear": 3.57,
+        "session": 217
+      },
+      {
+        "date": "2023-05-18",
+        "spread": -59,
+        "twoYear": 4.24,
+        "tenYear": 3.65,
+        "session": 218
+      },
+      {
+        "date": "2023-05-19",
+        "spread": -58,
+        "twoYear": 4.28,
+        "tenYear": 3.7,
+        "session": 219
+      },
+      {
+        "date": "2023-05-22",
+        "spread": -57,
+        "twoYear": 4.29,
+        "tenYear": 3.72,
+        "session": 220
+      },
+      {
+        "date": "2023-05-23",
+        "spread": -56,
+        "twoYear": 4.26,
+        "tenYear": 3.7,
+        "session": 221
+      },
+      {
+        "date": "2023-05-24",
+        "spread": -58,
+        "twoYear": 4.31,
+        "tenYear": 3.73,
+        "session": 222
+      },
+      {
+        "date": "2023-05-25",
+        "spread": -67,
+        "twoYear": 4.5,
+        "tenYear": 3.83,
+        "session": 223
+      },
+      {
+        "date": "2023-05-26",
+        "spread": -74,
+        "twoYear": 4.54,
+        "tenYear": 3.8,
+        "session": 224
+      },
+      {
+        "date": "2023-05-30",
+        "spread": -77,
+        "twoYear": 4.46,
+        "tenYear": 3.69,
+        "session": 225
+      },
+      {
+        "date": "2023-05-31",
+        "spread": -76,
+        "twoYear": 4.4,
+        "tenYear": 3.64,
+        "session": 226
+      },
+      {
+        "date": "2023-06-01",
+        "spread": -72,
+        "twoYear": 4.33,
+        "tenYear": 3.61,
+        "session": 227
+      },
+      {
+        "date": "2023-06-02",
+        "spread": -81,
+        "twoYear": 4.5,
+        "tenYear": 3.69,
+        "session": 228
+      },
+      {
+        "date": "2023-06-05",
+        "spread": -77,
+        "twoYear": 4.46,
+        "tenYear": 3.69,
+        "session": 229
+      },
+      {
+        "date": "2023-06-06",
+        "spread": -81,
+        "twoYear": 4.51,
+        "tenYear": 3.7,
+        "session": 230
+      },
+      {
+        "date": "2023-06-07",
+        "spread": -77,
+        "twoYear": 4.56,
+        "tenYear": 3.79,
+        "session": 231
+      },
+      {
+        "date": "2023-06-08",
+        "spread": -79,
+        "twoYear": 4.52,
+        "tenYear": 3.73,
+        "session": 232
+      },
+      {
+        "date": "2023-06-09",
+        "spread": -84,
+        "twoYear": 4.59,
+        "tenYear": 3.75,
+        "session": 233
+      },
+      {
+        "date": "2023-06-12",
+        "spread": -82,
+        "twoYear": 4.55,
+        "tenYear": 3.73,
+        "session": 234
+      },
+      {
+        "date": "2023-06-13",
+        "spread": -83,
+        "twoYear": 4.67,
+        "tenYear": 3.84,
+        "session": 235
+      },
+      {
+        "date": "2023-06-14",
+        "spread": -91,
+        "twoYear": 4.74,
+        "tenYear": 3.83,
+        "session": 236
+      },
+      {
+        "date": "2023-06-15",
+        "spread": -90,
+        "twoYear": 4.62,
+        "tenYear": 3.72,
+        "session": 237
+      },
+      {
+        "date": "2023-06-16",
+        "spread": -93,
+        "twoYear": 4.7,
+        "tenYear": 3.77,
+        "session": 238
+      },
+      {
+        "date": "2023-06-20",
+        "spread": -94,
+        "twoYear": 4.68,
+        "tenYear": 3.74,
+        "session": 239
+      },
+      {
+        "date": "2023-06-21",
+        "spread": -96,
+        "twoYear": 4.68,
+        "tenYear": 3.72,
+        "session": 240
+      },
+      {
+        "date": "2023-06-22",
+        "spread": -97,
+        "twoYear": 4.77,
+        "tenYear": 3.8,
+        "session": 241
+      },
+      {
+        "date": "2023-06-23",
+        "spread": -97,
+        "twoYear": 4.71,
+        "tenYear": 3.74,
+        "session": 242
+      },
+      {
+        "date": "2023-06-26",
+        "spread": -93,
+        "twoYear": 4.65,
+        "tenYear": 3.72,
+        "session": 243
+      },
+      {
+        "date": "2023-06-27",
+        "spread": -97,
+        "twoYear": 4.74,
+        "tenYear": 3.77,
+        "session": 244
+      },
+      {
+        "date": "2023-06-28",
+        "spread": -100,
+        "twoYear": 4.71,
+        "tenYear": 3.71,
+        "session": 245
+      },
+      {
+        "date": "2023-06-29",
+        "spread": -102,
+        "twoYear": 4.87,
+        "tenYear": 3.85,
+        "session": 246
+      },
+      {
+        "date": "2023-06-30",
+        "spread": -106,
+        "twoYear": 4.87,
+        "tenYear": 3.81,
+        "session": 247
+      },
+      {
+        "date": "2023-07-03",
+        "spread": -108,
+        "twoYear": 4.94,
+        "tenYear": 3.86,
+        "session": 248
+      },
+      {
+        "date": "2023-07-05",
+        "spread": -99,
+        "twoYear": 4.94,
+        "tenYear": 3.95,
+        "session": 249
+      },
+      {
+        "date": "2023-07-06",
+        "spread": -94,
+        "twoYear": 4.99,
+        "tenYear": 4.05,
+        "session": 250
+      },
+      {
+        "date": "2023-07-07",
+        "spread": -88,
+        "twoYear": 4.94,
+        "tenYear": 4.06,
+        "session": 251
+      },
+      {
+        "date": "2023-07-10",
+        "spread": -84,
+        "twoYear": 4.85,
+        "tenYear": 4.01,
+        "session": 252
+      },
+      {
+        "date": "2023-07-11",
+        "spread": -89,
+        "twoYear": 4.88,
+        "tenYear": 3.99,
+        "session": 253
+      },
+      {
+        "date": "2023-07-12",
+        "spread": -86,
+        "twoYear": 4.72,
+        "tenYear": 3.86,
+        "session": 254
+      },
+      {
+        "date": "2023-07-13",
+        "spread": -83,
+        "twoYear": 4.59,
+        "tenYear": 3.76,
+        "session": 255
+      },
+      {
+        "date": "2023-07-14",
+        "spread": -91,
+        "twoYear": 4.74,
+        "tenYear": 3.83,
+        "session": 256
+      },
+      {
+        "date": "2023-07-17",
+        "spread": -93,
+        "twoYear": 4.74,
+        "tenYear": 3.81,
+        "session": 257
+      },
+      {
+        "date": "2023-07-18",
+        "spread": -94,
+        "twoYear": 4.74,
+        "tenYear": 3.8,
+        "session": 258
+      },
+      {
+        "date": "2023-07-19",
+        "spread": -99,
+        "twoYear": 4.74,
+        "tenYear": 3.75,
+        "session": 259
+      },
+      {
+        "date": "2023-07-20",
+        "spread": -95,
+        "twoYear": 4.8,
+        "tenYear": 3.85,
+        "session": 260
+      },
+      {
+        "date": "2023-07-21",
+        "spread": -98,
+        "twoYear": 4.82,
+        "tenYear": 3.84,
+        "session": 261
+      },
+      {
+        "date": "2023-07-24",
+        "spread": -95,
+        "twoYear": 4.81,
+        "tenYear": 3.86,
+        "session": 262
+      },
+      {
+        "date": "2023-07-25",
+        "spread": -94,
+        "twoYear": 4.85,
+        "tenYear": 3.91,
+        "session": 263
+      },
+      {
+        "date": "2023-07-26",
+        "spread": -96,
+        "twoYear": 4.82,
+        "tenYear": 3.86,
+        "session": 264
+      },
+      {
+        "date": "2023-07-27",
+        "spread": -90,
+        "twoYear": 4.91,
+        "tenYear": 4.01,
+        "session": 265
+      },
+      {
+        "date": "2023-07-28",
+        "spread": -91,
+        "twoYear": 4.87,
+        "tenYear": 3.96,
+        "session": 266
+      },
+      {
+        "date": "2023-07-31",
+        "spread": -91,
+        "twoYear": 4.88,
+        "tenYear": 3.97,
+        "session": 267
+      },
+      {
+        "date": "2023-08-01",
+        "spread": -87,
+        "twoYear": 4.92,
+        "tenYear": 4.05,
+        "session": 268
+      },
+      {
+        "date": "2023-08-02",
+        "spread": -80,
+        "twoYear": 4.88,
+        "tenYear": 4.08,
+        "session": 269
+      },
+      {
+        "date": "2023-08-03",
+        "spread": -70,
+        "twoYear": 4.9,
+        "tenYear": 4.2,
+        "session": 270
+      },
+      {
+        "date": "2023-08-04",
+        "spread": -73,
+        "twoYear": 4.78,
+        "tenYear": 4.05,
+        "session": 271
+      },
+      {
+        "date": "2023-08-07",
+        "spread": -67,
+        "twoYear": 4.76,
+        "tenYear": 4.09,
+        "session": 272
+      },
+      {
+        "date": "2023-08-08",
+        "spread": -72,
+        "twoYear": 4.74,
+        "tenYear": 4.02,
+        "session": 273
+      },
+      {
+        "date": "2023-08-09",
+        "spread": -79,
+        "twoYear": 4.79,
+        "tenYear": 4.0,
+        "session": 274
+      },
+      {
+        "date": "2023-08-10",
+        "spread": -73,
+        "twoYear": 4.82,
+        "tenYear": 4.09,
+        "session": 275
+      },
+      {
+        "date": "2023-08-11",
+        "spread": -73,
+        "twoYear": 4.89,
+        "tenYear": 4.16,
+        "session": 276
+      },
+      {
+        "date": "2023-08-14",
+        "spread": -77,
+        "twoYear": 4.96,
+        "tenYear": 4.19,
+        "session": 277
+      },
+      {
+        "date": "2023-08-15",
+        "spread": -71,
+        "twoYear": 4.92,
+        "tenYear": 4.21,
+        "session": 278
+      },
+      {
+        "date": "2023-08-16",
+        "spread": -69,
+        "twoYear": 4.97,
+        "tenYear": 4.28,
+        "session": 279
+      },
+      {
+        "date": "2023-08-17",
+        "spread": -64,
+        "twoYear": 4.94,
+        "tenYear": 4.3,
+        "session": 280
+      },
+      {
+        "date": "2023-08-18",
+        "spread": -66,
+        "twoYear": 4.92,
+        "tenYear": 4.26,
+        "session": 281
+      },
+      {
+        "date": "2023-08-21",
+        "spread": -63,
+        "twoYear": 4.97,
+        "tenYear": 4.34,
+        "session": 282
+      },
+      {
+        "date": "2023-08-22",
+        "spread": -68,
+        "twoYear": 5.02,
+        "tenYear": 4.34,
+        "session": 283
+      },
+      {
+        "date": "2023-08-23",
+        "spread": -76,
+        "twoYear": 4.95,
+        "tenYear": 4.19,
+        "session": 284
+      },
+      {
+        "date": "2023-08-24",
+        "spread": -75,
+        "twoYear": 4.98,
+        "tenYear": 4.23,
+        "session": 285
+      },
+      {
+        "date": "2023-08-25",
+        "spread": -78,
+        "twoYear": 5.03,
+        "tenYear": 4.25,
+        "session": 286
+      },
+      {
+        "date": "2023-08-28",
+        "spread": -78,
+        "twoYear": 4.98,
+        "tenYear": 4.2,
+        "session": 287
+      },
+      {
+        "date": "2023-08-29",
+        "spread": -75,
+        "twoYear": 4.87,
+        "tenYear": 4.12,
+        "session": 288
+      },
+      {
+        "date": "2023-08-30",
+        "spread": -78,
+        "twoYear": 4.9,
+        "tenYear": 4.12,
+        "session": 289
+      },
+      {
+        "date": "2023-08-31",
+        "spread": -76,
+        "twoYear": 4.85,
+        "tenYear": 4.09,
+        "session": 290
+      },
+      {
+        "date": "2023-09-01",
+        "spread": -69,
+        "twoYear": 4.87,
+        "tenYear": 4.18,
+        "session": 291
+      },
+      {
+        "date": "2023-09-05",
+        "spread": -67,
+        "twoYear": 4.94,
+        "tenYear": 4.27,
+        "session": 292
+      },
+      {
+        "date": "2023-09-06",
+        "spread": -71,
+        "twoYear": 5.01,
+        "tenYear": 4.3,
+        "session": 293
+      },
+      {
+        "date": "2023-09-07",
+        "spread": -67,
+        "twoYear": 4.94,
+        "tenYear": 4.27,
+        "session": 294
+      },
+      {
+        "date": "2023-09-08",
+        "spread": -72,
+        "twoYear": 4.98,
+        "tenYear": 4.26,
+        "session": 295
+      },
+      {
+        "date": "2023-09-11",
+        "spread": -68,
+        "twoYear": 4.97,
+        "tenYear": 4.29,
+        "session": 296
+      },
+      {
+        "date": "2023-09-12",
+        "spread": -71,
+        "twoYear": 4.98,
+        "tenYear": 4.27,
+        "session": 297
+      },
+      {
+        "date": "2023-09-13",
+        "spread": -71,
+        "twoYear": 4.96,
+        "tenYear": 4.25,
+        "session": 298
+      },
+      {
+        "date": "2023-09-14",
+        "spread": -71,
+        "twoYear": 5.0,
+        "tenYear": 4.29,
+        "session": 299
+      },
+      {
+        "date": "2023-09-15",
+        "spread": -69,
+        "twoYear": 5.02,
+        "tenYear": 4.33,
+        "session": 300
+      },
+      {
+        "date": "2023-09-18",
+        "spread": -73,
+        "twoYear": 5.05,
+        "tenYear": 4.32,
+        "session": 301
+      },
+      {
+        "date": "2023-09-19",
+        "spread": -71,
+        "twoYear": 5.08,
+        "tenYear": 4.37,
+        "session": 302
+      },
+      {
+        "date": "2023-09-20",
+        "spread": -77,
+        "twoYear": 5.12,
+        "tenYear": 4.35,
+        "session": 303
+      },
+      {
+        "date": "2023-09-21",
+        "spread": -63,
+        "twoYear": 5.12,
+        "tenYear": 4.49,
+        "session": 304
+      },
+      {
+        "date": "2023-09-22",
+        "spread": -66,
+        "twoYear": 5.1,
+        "tenYear": 4.44,
+        "session": 305
+      },
+      {
+        "date": "2023-09-25",
+        "spread": -54,
+        "twoYear": 5.09,
+        "tenYear": 4.55,
+        "session": 306
+      },
+      {
+        "date": "2023-09-26",
+        "spread": -48,
+        "twoYear": 5.04,
+        "tenYear": 4.56,
+        "session": 307
+      },
+      {
+        "date": "2023-09-27",
+        "spread": -49,
+        "twoYear": 5.1,
+        "tenYear": 4.61,
+        "session": 308
+      },
+      {
+        "date": "2023-09-28",
+        "spread": -45,
+        "twoYear": 5.04,
+        "tenYear": 4.59,
+        "session": 309
+      },
+      {
+        "date": "2023-09-29",
+        "spread": -44,
+        "twoYear": 5.03,
+        "tenYear": 4.59,
+        "session": 310
+      },
+      {
+        "date": "2023-10-02",
+        "spread": -43,
+        "twoYear": 5.12,
+        "tenYear": 4.69,
+        "session": 311
+      },
+      {
+        "date": "2023-10-03",
+        "spread": -34,
+        "twoYear": 5.15,
+        "tenYear": 4.81,
+        "session": 312
+      },
+      {
+        "date": "2023-10-04",
+        "spread": -32,
+        "twoYear": 5.05,
+        "tenYear": 4.73,
+        "session": 313
+      },
+      {
+        "date": "2023-10-05",
+        "spread": -31,
+        "twoYear": 5.03,
+        "tenYear": 4.72,
+        "session": 314
+      },
+      {
+        "date": "2023-10-06",
+        "spread": -30,
+        "twoYear": 5.08,
+        "tenYear": 4.78,
+        "session": 315
+      },
+      {
+        "date": "2023-10-10",
+        "spread": -30,
+        "twoYear": 4.96,
+        "tenYear": 4.66,
+        "session": 316
+      },
+      {
+        "date": "2023-10-11",
+        "spread": -41,
+        "twoYear": 4.99,
+        "tenYear": 4.58,
+        "session": 317
+      },
+      {
+        "date": "2023-10-12",
+        "spread": -36,
+        "twoYear": 5.06,
+        "tenYear": 4.7,
+        "session": 318
+      },
+      {
+        "date": "2023-10-13",
+        "spread": -41,
+        "twoYear": 5.04,
+        "tenYear": 4.63,
+        "session": 319
+      },
+      {
+        "date": "2023-10-16",
+        "spread": -38,
+        "twoYear": 5.09,
+        "tenYear": 4.71,
+        "session": 320
+      },
+      {
+        "date": "2023-10-17",
+        "spread": -36,
+        "twoYear": 5.19,
+        "tenYear": 4.83,
+        "session": 321
+      },
+      {
+        "date": "2023-10-18",
+        "spread": -28,
+        "twoYear": 5.19,
+        "tenYear": 4.91,
+        "session": 322
+      },
+      {
+        "date": "2023-10-19",
+        "spread": -16,
+        "twoYear": 5.14,
+        "tenYear": 4.98,
+        "session": 323
+      },
+      {
+        "date": "2023-10-20",
+        "spread": -14,
+        "twoYear": 5.07,
+        "tenYear": 4.93,
+        "session": 324
+      },
+      {
+        "date": "2023-10-23",
+        "spread": -19,
+        "twoYear": 5.05,
+        "tenYear": 4.86,
+        "session": 325
+      },
+      {
+        "date": "2023-10-24",
+        "spread": -19,
+        "twoYear": 5.02,
+        "tenYear": 4.83,
+        "session": 326
+      },
+      {
+        "date": "2023-10-25",
+        "spread": -13,
+        "twoYear": 5.08,
+        "tenYear": 4.95,
+        "session": 327
+      },
+      {
+        "date": "2023-10-26",
+        "spread": -16,
+        "twoYear": 5.02,
+        "tenYear": 4.86,
+        "session": 328
+      },
+      {
+        "date": "2023-10-27",
+        "spread": -15,
+        "twoYear": 4.99,
+        "tenYear": 4.84,
+        "session": 329
+      },
+      {
+        "date": "2023-10-30",
+        "spread": -15,
+        "twoYear": 5.03,
+        "tenYear": 4.88,
+        "session": 330
+      },
+      {
+        "date": "2023-10-31",
+        "spread": -19,
+        "twoYear": 5.07,
+        "tenYear": 4.88,
+        "session": 331
+      },
+      {
+        "date": "2023-11-01",
+        "spread": -18,
+        "twoYear": 4.95,
+        "tenYear": 4.77,
+        "session": 332
+      },
+      {
+        "date": "2023-11-02",
+        "spread": -31,
+        "twoYear": 4.98,
+        "tenYear": 4.67,
+        "session": 333
+      },
+      {
+        "date": "2023-11-03",
+        "spread": -26,
+        "twoYear": 4.83,
+        "tenYear": 4.57,
+        "session": 334
+      },
+      {
+        "date": "2023-11-06",
+        "spread": -26,
+        "twoYear": 4.93,
+        "tenYear": 4.67,
+        "session": 335
+      },
+      {
+        "date": "2023-11-07",
+        "spread": -33,
+        "twoYear": 4.91,
+        "tenYear": 4.58,
+        "session": 336
+      },
+      {
+        "date": "2023-11-08",
+        "spread": -44,
+        "twoYear": 4.93,
+        "tenYear": 4.49,
+        "session": 337
+      },
+      {
+        "date": "2023-11-09",
+        "spread": -41,
+        "twoYear": 5.03,
+        "tenYear": 4.62,
+        "session": 338
+      },
+      {
+        "date": "2023-11-10",
+        "spread": -43,
+        "twoYear": 5.04,
+        "tenYear": 4.61,
+        "session": 339
+      },
+      {
+        "date": "2023-11-13",
+        "spread": -39,
+        "twoYear": 5.02,
+        "tenYear": 4.63,
+        "session": 340
+      },
+      {
+        "date": "2023-11-14",
+        "spread": -36,
+        "twoYear": 4.8,
+        "tenYear": 4.44,
+        "session": 341
+      },
+      {
+        "date": "2023-11-15",
+        "spread": -37,
+        "twoYear": 4.9,
+        "tenYear": 4.53,
+        "session": 342
+      },
+      {
+        "date": "2023-11-16",
+        "spread": -38,
+        "twoYear": 4.83,
+        "tenYear": 4.45,
+        "session": 343
+      },
+      {
+        "date": "2023-11-17",
+        "spread": -44,
+        "twoYear": 4.88,
+        "tenYear": 4.44,
+        "session": 344
+      },
+      {
+        "date": "2023-11-20",
+        "spread": -47,
+        "twoYear": 4.89,
+        "tenYear": 4.42,
+        "session": 345
+      },
+      {
+        "date": "2023-11-21",
+        "spread": -45,
+        "twoYear": 4.86,
+        "tenYear": 4.41,
+        "session": 346
+      },
+      {
+        "date": "2023-11-22",
+        "spread": -47,
+        "twoYear": 4.89,
+        "tenYear": 4.42,
+        "session": 347
+      },
+      {
+        "date": "2023-11-24",
+        "spread": -45,
+        "twoYear": 4.92,
+        "tenYear": 4.47,
+        "session": 348
+      },
+      {
+        "date": "2023-11-27",
+        "spread": -45,
+        "twoYear": 4.84,
+        "tenYear": 4.39,
+        "session": 349
+      },
+      {
+        "date": "2023-11-28",
+        "spread": -39,
+        "twoYear": 4.73,
+        "tenYear": 4.34,
+        "session": 350
+      },
+      {
+        "date": "2023-11-29",
+        "spread": -37,
+        "twoYear": 4.64,
+        "tenYear": 4.27,
+        "session": 351
+      },
+      {
+        "date": "2023-11-30",
+        "spread": -36,
+        "twoYear": 4.73,
+        "tenYear": 4.37,
+        "session": 352
+      },
+      {
+        "date": "2023-12-01",
+        "spread": -34,
+        "twoYear": 4.56,
+        "tenYear": 4.22,
+        "session": 353
+      },
+      {
+        "date": "2023-12-04",
+        "spread": -36,
+        "twoYear": 4.64,
+        "tenYear": 4.28,
+        "session": 354
+      },
+      {
+        "date": "2023-12-05",
+        "spread": -39,
+        "twoYear": 4.57,
+        "tenYear": 4.18,
+        "session": 355
+      },
+      {
+        "date": "2023-12-06",
+        "spread": -48,
+        "twoYear": 4.6,
+        "tenYear": 4.12,
+        "session": 356
+      },
+      {
+        "date": "2023-12-07",
+        "spread": -44,
+        "twoYear": 4.58,
+        "tenYear": 4.14,
+        "session": 357
+      },
+      {
+        "date": "2023-12-08",
+        "spread": -48,
+        "twoYear": 4.71,
+        "tenYear": 4.23,
+        "session": 358
+      },
+      {
+        "date": "2023-12-11",
+        "spread": -48,
+        "twoYear": 4.71,
+        "tenYear": 4.23,
+        "session": 359
+      },
+      {
+        "date": "2023-12-12",
+        "spread": -53,
+        "twoYear": 4.73,
+        "tenYear": 4.2,
+        "session": 360
+      },
+      {
+        "date": "2023-12-13",
+        "spread": -42,
+        "twoYear": 4.46,
+        "tenYear": 4.04,
+        "session": 361
+      },
+      {
+        "date": "2023-12-14",
+        "spread": -45,
+        "twoYear": 4.37,
+        "tenYear": 3.92,
+        "session": 362
+      },
+      {
+        "date": "2023-12-15",
+        "spread": -53,
+        "twoYear": 4.44,
+        "tenYear": 3.91,
+        "session": 363
+      },
+      {
+        "date": "2023-12-18",
+        "spread": -48,
+        "twoYear": 4.43,
+        "tenYear": 3.95,
+        "session": 364
+      },
+      {
+        "date": "2023-12-19",
+        "spread": -48,
+        "twoYear": 4.41,
+        "tenYear": 3.93,
+        "session": 365
+      },
+      {
+        "date": "2023-12-20",
+        "spread": -48,
+        "twoYear": 4.34,
+        "tenYear": 3.86,
+        "session": 366
+      },
+      {
+        "date": "2023-12-21",
+        "spread": -44,
+        "twoYear": 4.33,
+        "tenYear": 3.89,
+        "session": 367
+      },
+      {
+        "date": "2023-12-22",
+        "spread": -41,
+        "twoYear": 4.31,
+        "tenYear": 3.9,
+        "session": 368
+      },
+      {
+        "date": "2023-12-26",
+        "spread": -37,
+        "twoYear": 4.26,
+        "tenYear": 3.89,
+        "session": 369
+      },
+      {
+        "date": "2023-12-27",
+        "spread": -41,
+        "twoYear": 4.2,
+        "tenYear": 3.79,
+        "session": 370
+      },
+      {
+        "date": "2023-12-28",
+        "spread": -42,
+        "twoYear": 4.26,
+        "tenYear": 3.84,
+        "session": 371
+      },
+      {
+        "date": "2023-12-29",
+        "spread": -35,
+        "twoYear": 4.23,
+        "tenYear": 3.88,
+        "session": 372
+      },
+      {
+        "date": "2024-01-02",
+        "spread": -38,
+        "twoYear": 4.33,
+        "tenYear": 3.95,
+        "session": 373
+      },
+      {
+        "date": "2024-01-03",
+        "spread": -42,
+        "twoYear": 4.33,
+        "tenYear": 3.91,
+        "session": 374
+      },
+      {
+        "date": "2024-01-04",
+        "spread": -39,
+        "twoYear": 4.38,
+        "tenYear": 3.99,
+        "session": 375
+      },
+      {
+        "date": "2024-01-05",
+        "spread": -35,
+        "twoYear": 4.4,
+        "tenYear": 4.05,
+        "session": 376
+      },
+      {
+        "date": "2024-01-08",
+        "spread": -35,
+        "twoYear": 4.36,
+        "tenYear": 4.01,
+        "session": 377
+      },
+      {
+        "date": "2024-01-09",
+        "spread": -34,
+        "twoYear": 4.36,
+        "tenYear": 4.02,
+        "session": 378
+      },
+      {
+        "date": "2024-01-10",
+        "spread": -33,
+        "twoYear": 4.37,
+        "tenYear": 4.04,
+        "session": 379
+      },
+      {
+        "date": "2024-01-11",
+        "spread": -28,
+        "twoYear": 4.26,
+        "tenYear": 3.98,
+        "session": 380
+      },
+      {
+        "date": "2024-01-12",
+        "spread": -18,
+        "twoYear": 4.14,
+        "tenYear": 3.96,
+        "session": 381
+      },
+      {
+        "date": "2024-01-16",
+        "spread": -15,
+        "twoYear": 4.22,
+        "tenYear": 4.07,
+        "session": 382
+      },
+      {
+        "date": "2024-01-17",
+        "spread": -24,
+        "twoYear": 4.34,
+        "tenYear": 4.1,
+        "session": 383
+      },
+      {
+        "date": "2024-01-18",
+        "spread": -20,
+        "twoYear": 4.34,
+        "tenYear": 4.14,
+        "session": 384
+      },
+      {
+        "date": "2024-01-19",
+        "spread": -24,
+        "twoYear": 4.39,
+        "tenYear": 4.15,
+        "session": 385
+      },
+      {
+        "date": "2024-01-22",
+        "spread": -26,
+        "twoYear": 4.37,
+        "tenYear": 4.11,
+        "session": 386
+      },
+      {
+        "date": "2024-01-23",
+        "spread": -17,
+        "twoYear": 4.31,
+        "tenYear": 4.14,
+        "session": 387
+      },
+      {
+        "date": "2024-01-24",
+        "spread": -16,
+        "twoYear": 4.34,
+        "tenYear": 4.18,
+        "session": 388
+      },
+      {
+        "date": "2024-01-25",
+        "spread": -14,
+        "twoYear": 4.28,
+        "tenYear": 4.14,
+        "session": 389
+      },
+      {
+        "date": "2024-01-26",
+        "spread": -19,
+        "twoYear": 4.34,
+        "tenYear": 4.15,
+        "session": 390
+      },
+      {
+        "date": "2024-01-29",
+        "spread": -21,
+        "twoYear": 4.29,
+        "tenYear": 4.08,
+        "session": 391
+      },
+      {
+        "date": "2024-01-30",
+        "spread": -30,
+        "twoYear": 4.36,
+        "tenYear": 4.06,
+        "session": 392
+      },
+      {
+        "date": "2024-01-31",
+        "spread": -28,
+        "twoYear": 4.27,
+        "tenYear": 3.99,
+        "session": 393
+      },
+      {
+        "date": "2024-02-01",
+        "spread": -33,
+        "twoYear": 4.2,
+        "tenYear": 3.87,
+        "session": 394
+      },
+      {
+        "date": "2024-02-02",
+        "spread": -33,
+        "twoYear": 4.36,
+        "tenYear": 4.03,
+        "session": 395
+      },
+      {
+        "date": "2024-02-05",
+        "spread": -29,
+        "twoYear": 4.46,
+        "tenYear": 4.17,
+        "session": 396
+      },
+      {
+        "date": "2024-02-06",
+        "spread": -30,
+        "twoYear": 4.39,
+        "tenYear": 4.09,
+        "session": 397
+      },
+      {
+        "date": "2024-02-07",
+        "spread": -32,
+        "twoYear": 4.41,
+        "tenYear": 4.09,
+        "session": 398
+      },
+      {
+        "date": "2024-02-08",
+        "spread": -31,
+        "twoYear": 4.46,
+        "tenYear": 4.15,
+        "session": 399
+      },
+      {
+        "date": "2024-02-09",
+        "spread": -31,
+        "twoYear": 4.48,
+        "tenYear": 4.17,
+        "session": 400
+      },
+      {
+        "date": "2024-02-12",
+        "spread": -29,
+        "twoYear": 4.46,
+        "tenYear": 4.17,
+        "session": 401
+      },
+      {
+        "date": "2024-02-13",
+        "spread": -33,
+        "twoYear": 4.64,
+        "tenYear": 4.31,
+        "session": 402
+      },
+      {
+        "date": "2024-02-14",
+        "spread": -29,
+        "twoYear": 4.56,
+        "tenYear": 4.27,
+        "session": 403
+      },
+      {
+        "date": "2024-02-15",
+        "spread": -32,
+        "twoYear": 4.56,
+        "tenYear": 4.24,
+        "session": 404
+      },
+      {
+        "date": "2024-02-16",
+        "spread": -34,
+        "twoYear": 4.64,
+        "tenYear": 4.3,
+        "session": 405
+      },
+      {
+        "date": "2024-02-20",
+        "spread": -32,
+        "twoYear": 4.59,
+        "tenYear": 4.27,
+        "session": 406
+      },
+      {
+        "date": "2024-02-21",
+        "spread": -32,
+        "twoYear": 4.64,
+        "tenYear": 4.32,
+        "session": 407
+      },
+      {
+        "date": "2024-02-22",
+        "spread": -36,
+        "twoYear": 4.69,
+        "tenYear": 4.33,
+        "session": 408
+      },
+      {
+        "date": "2024-02-23",
+        "spread": -41,
+        "twoYear": 4.67,
+        "tenYear": 4.26,
+        "session": 409
+      },
+      {
+        "date": "2024-02-26",
+        "spread": -41,
+        "twoYear": 4.69,
+        "tenYear": 4.28,
+        "session": 410
+      },
+      {
+        "date": "2024-02-27",
+        "spread": -39,
+        "twoYear": 4.7,
+        "tenYear": 4.31,
+        "session": 411
+      },
+      {
+        "date": "2024-02-28",
+        "spread": -37,
+        "twoYear": 4.64,
+        "tenYear": 4.27,
+        "session": 412
+      },
+      {
+        "date": "2024-02-29",
+        "spread": -39,
+        "twoYear": 4.64,
+        "tenYear": 4.25,
+        "session": 413
+      },
+      {
+        "date": "2024-03-01",
+        "spread": -35,
+        "twoYear": 4.54,
+        "tenYear": 4.19,
+        "session": 414
+      },
+      {
+        "date": "2024-03-04",
+        "spread": -39,
+        "twoYear": 4.61,
+        "tenYear": 4.22,
+        "session": 415
+      },
+      {
+        "date": "2024-03-05",
+        "spread": -41,
+        "twoYear": 4.54,
+        "tenYear": 4.13,
+        "session": 416
+      },
+      {
+        "date": "2024-03-06",
+        "spread": -44,
+        "twoYear": 4.55,
+        "tenYear": 4.11,
+        "session": 417
+      },
+      {
+        "date": "2024-03-07",
+        "spread": -41,
+        "twoYear": 4.5,
+        "tenYear": 4.09,
+        "session": 418
+      },
+      {
+        "date": "2024-03-08",
+        "spread": -39,
+        "twoYear": 4.48,
+        "tenYear": 4.09,
+        "session": 419
+      },
+      {
+        "date": "2024-03-11",
+        "spread": -41,
+        "twoYear": 4.51,
+        "tenYear": 4.1,
+        "session": 420
+      },
+      {
+        "date": "2024-03-12",
+        "spread": -42,
+        "twoYear": 4.58,
+        "tenYear": 4.16,
+        "session": 421
+      },
+      {
+        "date": "2024-03-13",
+        "spread": -42,
+        "twoYear": 4.61,
+        "tenYear": 4.19,
+        "session": 422
+      },
+      {
+        "date": "2024-03-14",
+        "spread": -39,
+        "twoYear": 4.68,
+        "tenYear": 4.29,
+        "session": 423
+      },
+      {
+        "date": "2024-03-15",
+        "spread": -41,
+        "twoYear": 4.72,
+        "tenYear": 4.31,
+        "session": 424
+      },
+      {
+        "date": "2024-03-18",
+        "spread": -39,
+        "twoYear": 4.73,
+        "tenYear": 4.34,
+        "session": 425
+      },
+      {
+        "date": "2024-03-19",
+        "spread": -38,
+        "twoYear": 4.68,
+        "tenYear": 4.3,
+        "session": 426
+      },
+      {
+        "date": "2024-03-20",
+        "spread": -32,
+        "twoYear": 4.59,
+        "tenYear": 4.27,
+        "session": 427
+      },
+      {
+        "date": "2024-03-21",
+        "spread": -35,
+        "twoYear": 4.62,
+        "tenYear": 4.27,
+        "session": 428
+      },
+      {
+        "date": "2024-03-22",
+        "spread": -37,
+        "twoYear": 4.59,
+        "tenYear": 4.22,
+        "session": 429
+      },
+      {
+        "date": "2024-03-25",
+        "spread": -29,
+        "twoYear": 4.54,
+        "tenYear": 4.25,
+        "session": 430
+      },
+      {
+        "date": "2024-03-26",
+        "spread": -32,
+        "twoYear": 4.56,
+        "tenYear": 4.24,
+        "session": 431
+      },
+      {
+        "date": "2024-03-27",
+        "spread": -34,
+        "twoYear": 4.54,
+        "tenYear": 4.2,
+        "session": 432
+      },
+      {
+        "date": "2024-03-28",
+        "spread": -39,
+        "twoYear": 4.59,
+        "tenYear": 4.2,
+        "session": 433
+      },
+      {
+        "date": "2024-04-01",
+        "spread": -39,
+        "twoYear": 4.72,
+        "tenYear": 4.33,
+        "session": 434
+      },
+      {
+        "date": "2024-04-02",
+        "spread": -34,
+        "twoYear": 4.7,
+        "tenYear": 4.36,
+        "session": 435
+      },
+      {
+        "date": "2024-04-03",
+        "spread": -32,
+        "twoYear": 4.68,
+        "tenYear": 4.36,
+        "session": 436
+      },
+      {
+        "date": "2024-04-04",
+        "spread": -34,
+        "twoYear": 4.65,
+        "tenYear": 4.31,
+        "session": 437
+      },
+      {
+        "date": "2024-04-05",
+        "spread": -34,
+        "twoYear": 4.73,
+        "tenYear": 4.39,
+        "session": 438
+      },
+      {
+        "date": "2024-04-08",
+        "spread": -36,
+        "twoYear": 4.78,
+        "tenYear": 4.42,
+        "session": 439
+      },
+      {
+        "date": "2024-04-09",
+        "spread": -38,
+        "twoYear": 4.74,
+        "tenYear": 4.36,
+        "session": 440
+      },
+      {
+        "date": "2024-04-10",
+        "spread": -42,
+        "twoYear": 4.97,
+        "tenYear": 4.55,
+        "session": 441
+      },
+      {
+        "date": "2024-04-11",
+        "spread": -37,
+        "twoYear": 4.93,
+        "tenYear": 4.56,
+        "session": 442
+      },
+      {
+        "date": "2024-04-12",
+        "spread": -38,
+        "twoYear": 4.88,
+        "tenYear": 4.5,
+        "session": 443
+      },
+      {
+        "date": "2024-04-15",
+        "spread": -30,
+        "twoYear": 4.93,
+        "tenYear": 4.63,
+        "session": 444
+      },
+      {
+        "date": "2024-04-16",
+        "spread": -30,
+        "twoYear": 4.97,
+        "tenYear": 4.67,
+        "session": 445
+      },
+      {
+        "date": "2024-04-17",
+        "spread": -34,
+        "twoYear": 4.93,
+        "tenYear": 4.59,
+        "session": 446
+      },
+      {
+        "date": "2024-04-18",
+        "spread": -34,
+        "twoYear": 4.98,
+        "tenYear": 4.64,
+        "session": 447
+      },
+      {
+        "date": "2024-04-19",
+        "spread": -35,
+        "twoYear": 4.97,
+        "tenYear": 4.62,
+        "session": 448
+      },
+      {
+        "date": "2024-04-22",
+        "spread": -35,
+        "twoYear": 4.97,
+        "tenYear": 4.62,
+        "session": 449
+      },
+      {
+        "date": "2024-04-23",
+        "spread": -25,
+        "twoYear": 4.86,
+        "tenYear": 4.61,
+        "session": 450
+      },
+      {
+        "date": "2024-04-24",
+        "spread": -24,
+        "twoYear": 4.89,
+        "tenYear": 4.65,
+        "session": 451
+      },
+      {
+        "date": "2024-04-25",
+        "spread": -26,
+        "twoYear": 4.96,
+        "tenYear": 4.7,
+        "session": 452
+      },
+      {
+        "date": "2024-04-26",
+        "spread": -29,
+        "twoYear": 4.96,
+        "tenYear": 4.67,
+        "session": 453
+      },
+      {
+        "date": "2024-04-29",
+        "spread": -34,
+        "twoYear": 4.97,
+        "tenYear": 4.63,
+        "session": 454
+      },
+      {
+        "date": "2024-04-30",
+        "spread": -35,
+        "twoYear": 5.04,
+        "tenYear": 4.69,
+        "session": 455
+      },
+      {
+        "date": "2024-05-01",
+        "spread": -33,
+        "twoYear": 4.96,
+        "tenYear": 4.63,
+        "session": 456
+      },
+      {
+        "date": "2024-05-02",
+        "spread": -29,
+        "twoYear": 4.87,
+        "tenYear": 4.58,
+        "session": 457
+      },
+      {
+        "date": "2024-05-03",
+        "spread": -31,
+        "twoYear": 4.81,
+        "tenYear": 4.5,
+        "session": 458
+      },
+      {
+        "date": "2024-05-06",
+        "spread": -33,
+        "twoYear": 4.82,
+        "tenYear": 4.49,
+        "session": 459
+      },
+      {
+        "date": "2024-05-07",
+        "spread": -35,
+        "twoYear": 4.82,
+        "tenYear": 4.47,
+        "session": 460
+      },
+      {
+        "date": "2024-05-08",
+        "spread": -36,
+        "twoYear": 4.84,
+        "tenYear": 4.48,
+        "session": 461
+      },
+      {
+        "date": "2024-05-09",
+        "spread": -35,
+        "twoYear": 4.8,
+        "tenYear": 4.45,
+        "session": 462
+      },
+      {
+        "date": "2024-05-10",
+        "spread": -37,
+        "twoYear": 4.87,
+        "tenYear": 4.5,
+        "session": 463
+      },
+      {
+        "date": "2024-05-13",
+        "spread": -37,
+        "twoYear": 4.85,
+        "tenYear": 4.48,
+        "session": 464
+      },
+      {
+        "date": "2024-05-14",
+        "spread": -36,
+        "twoYear": 4.81,
+        "tenYear": 4.45,
+        "session": 465
+      },
+      {
+        "date": "2024-05-15",
+        "spread": -37,
+        "twoYear": 4.73,
+        "tenYear": 4.36,
+        "session": 466
+      },
+      {
+        "date": "2024-05-16",
+        "spread": -40,
+        "twoYear": 4.78,
+        "tenYear": 4.38,
+        "session": 467
+      },
+      {
+        "date": "2024-05-17",
+        "spread": -41,
+        "twoYear": 4.83,
+        "tenYear": 4.42,
+        "session": 468
+      },
+      {
+        "date": "2024-05-20",
+        "spread": -38,
+        "twoYear": 4.82,
+        "tenYear": 4.44,
+        "session": 469
+      },
+      {
+        "date": "2024-05-21",
+        "spread": -41,
+        "twoYear": 4.82,
+        "tenYear": 4.41,
+        "session": 470
+      },
+      {
+        "date": "2024-05-22",
+        "spread": -43,
+        "twoYear": 4.86,
+        "tenYear": 4.43,
+        "session": 471
+      },
+      {
+        "date": "2024-05-23",
+        "spread": -44,
+        "twoYear": 4.91,
+        "tenYear": 4.47,
+        "session": 472
+      },
+      {
+        "date": "2024-05-24",
+        "spread": -47,
+        "twoYear": 4.93,
+        "tenYear": 4.46,
+        "session": 473
+      },
+      {
+        "date": "2024-05-28",
+        "spread": -40,
+        "twoYear": 4.94,
+        "tenYear": 4.54,
+        "session": 474
+      },
+      {
+        "date": "2024-05-29",
+        "spread": -35,
+        "twoYear": 4.96,
+        "tenYear": 4.61,
+        "session": 475
+      },
+      {
+        "date": "2024-05-30",
+        "spread": -37,
+        "twoYear": 4.92,
+        "tenYear": 4.55,
+        "session": 476
+      },
+      {
+        "date": "2024-05-31",
+        "spread": -38,
+        "twoYear": 4.89,
+        "tenYear": 4.51,
+        "session": 477
+      },
+      {
+        "date": "2024-06-03",
+        "spread": -41,
+        "twoYear": 4.82,
+        "tenYear": 4.41,
+        "session": 478
+      },
+      {
+        "date": "2024-06-04",
+        "spread": -44,
+        "twoYear": 4.77,
+        "tenYear": 4.33,
+        "session": 479
+      },
+      {
+        "date": "2024-06-05",
+        "spread": -43,
+        "twoYear": 4.72,
+        "tenYear": 4.29,
+        "session": 480
+      },
+      {
+        "date": "2024-06-06",
+        "spread": -44,
+        "twoYear": 4.72,
+        "tenYear": 4.28,
+        "session": 481
+      },
+      {
+        "date": "2024-06-07",
+        "spread": -44,
+        "twoYear": 4.87,
+        "tenYear": 4.43,
+        "session": 482
+      },
+      {
+        "date": "2024-06-10",
+        "spread": -40,
+        "twoYear": 4.87,
+        "tenYear": 4.47,
+        "session": 483
+      },
+      {
+        "date": "2024-06-11",
+        "spread": -42,
+        "twoYear": 4.81,
+        "tenYear": 4.39,
+        "session": 484
+      },
+      {
+        "date": "2024-06-12",
+        "spread": -44,
+        "twoYear": 4.75,
+        "tenYear": 4.31,
+        "session": 485
+      },
+      {
+        "date": "2024-06-13",
+        "spread": -44,
+        "twoYear": 4.68,
+        "tenYear": 4.24,
+        "session": 486
+      },
+      {
+        "date": "2024-06-14",
+        "spread": -47,
+        "twoYear": 4.67,
+        "tenYear": 4.2,
+        "session": 487
+      },
+      {
+        "date": "2024-06-17",
+        "spread": -47,
+        "twoYear": 4.75,
+        "tenYear": 4.28,
+        "session": 488
+      },
+      {
+        "date": "2024-06-18",
+        "spread": -47,
+        "twoYear": 4.69,
+        "tenYear": 4.22,
+        "session": 489
+      },
+      {
+        "date": "2024-06-20",
+        "spread": -45,
+        "twoYear": 4.7,
+        "tenYear": 4.25,
+        "session": 490
+      },
+      {
+        "date": "2024-06-21",
+        "spread": -45,
+        "twoYear": 4.7,
+        "tenYear": 4.25,
+        "session": 491
+      },
+      {
+        "date": "2024-06-24",
+        "spread": -46,
+        "twoYear": 4.71,
+        "tenYear": 4.25,
+        "session": 492
+      },
+      {
+        "date": "2024-06-25",
+        "spread": -42,
+        "twoYear": 4.65,
+        "tenYear": 4.23,
+        "session": 493
+      },
+      {
+        "date": "2024-06-26",
+        "spread": -39,
+        "twoYear": 4.71,
+        "tenYear": 4.32,
+        "session": 494
+      },
+      {
+        "date": "2024-06-27",
+        "spread": -41,
+        "twoYear": 4.7,
+        "tenYear": 4.29,
+        "session": 495
+      },
+      {
+        "date": "2024-06-28",
+        "spread": -35,
+        "twoYear": 4.71,
+        "tenYear": 4.36,
+        "session": 496
+      },
+      {
+        "date": "2024-07-01",
+        "spread": -29,
+        "twoYear": 4.77,
+        "tenYear": 4.48,
+        "session": 497
+      },
+      {
+        "date": "2024-07-02",
+        "spread": -31,
+        "twoYear": 4.74,
+        "tenYear": 4.43,
+        "session": 498
+      },
+      {
+        "date": "2024-07-03",
+        "spread": -35,
+        "twoYear": 4.71,
+        "tenYear": 4.36,
+        "session": 499
+      },
+      {
+        "date": "2024-07-05",
+        "spread": -32,
+        "twoYear": 4.6,
+        "tenYear": 4.28,
+        "session": 500
+      },
+      {
+        "date": "2024-07-08",
+        "spread": -34,
+        "twoYear": 4.62,
+        "tenYear": 4.28,
+        "session": 501
+      },
+      {
+        "date": "2024-07-09",
+        "spread": -32,
+        "twoYear": 4.62,
+        "tenYear": 4.3,
+        "session": 502
+      },
+      {
+        "date": "2024-07-10",
+        "spread": -34,
+        "twoYear": 4.62,
+        "tenYear": 4.28,
+        "session": 503
+      },
+      {
+        "date": "2024-07-11",
+        "spread": -30,
+        "twoYear": 4.5,
+        "tenYear": 4.2,
+        "session": 504
+      },
+      {
+        "date": "2024-07-12",
+        "spread": -27,
+        "twoYear": 4.45,
+        "tenYear": 4.18,
+        "session": 505
+      },
+      {
+        "date": "2024-07-15",
+        "spread": -21,
+        "twoYear": 4.44,
+        "tenYear": 4.23,
+        "session": 506
+      },
+      {
+        "date": "2024-07-16",
+        "spread": -26,
+        "twoYear": 4.43,
+        "tenYear": 4.17,
+        "session": 507
+      },
+      {
+        "date": "2024-07-17",
+        "spread": -26,
+        "twoYear": 4.42,
+        "tenYear": 4.16,
+        "session": 508
+      },
+      {
+        "date": "2024-07-18",
+        "spread": -26,
+        "twoYear": 4.46,
+        "tenYear": 4.2,
+        "session": 509
+      },
+      {
+        "date": "2024-07-19",
+        "spread": -24,
+        "twoYear": 4.49,
+        "tenYear": 4.25,
+        "session": 510
+      },
+      {
+        "date": "2024-07-22",
+        "spread": -24,
+        "twoYear": 4.5,
+        "tenYear": 4.26,
+        "session": 511
+      },
+      {
+        "date": "2024-07-23",
+        "spread": -15,
+        "twoYear": 4.4,
+        "tenYear": 4.25,
+        "session": 512
+      },
+      {
+        "date": "2024-07-24",
+        "spread": -9,
+        "twoYear": 4.37,
+        "tenYear": 4.28,
+        "session": 513
+      },
+      {
+        "date": "2024-07-25",
+        "spread": -14,
+        "twoYear": 4.41,
+        "tenYear": 4.27,
+        "session": 514
+      },
+      {
+        "date": "2024-07-26",
+        "spread": -16,
+        "twoYear": 4.36,
+        "tenYear": 4.2,
+        "session": 515
+      },
+      {
+        "date": "2024-07-29",
+        "spread": -19,
+        "twoYear": 4.36,
+        "tenYear": 4.17,
+        "session": 516
+      },
+      {
+        "date": "2024-07-30",
+        "spread": -20,
+        "twoYear": 4.35,
+        "tenYear": 4.15,
+        "session": 517
+      },
+      {
+        "date": "2024-07-31",
+        "spread": -20,
+        "twoYear": 4.29,
+        "tenYear": 4.09,
+        "session": 518
+      },
+      {
+        "date": "2024-08-01",
+        "spread": -17,
+        "twoYear": 4.16,
+        "tenYear": 3.99,
+        "session": 519
+      },
+      {
+        "date": "2024-08-02",
+        "spread": -8,
+        "twoYear": 3.88,
+        "tenYear": 3.8,
+        "session": 520
+      },
+      {
+        "date": "2024-08-05",
+        "spread": -11,
+        "twoYear": 3.89,
+        "tenYear": 3.78,
+        "session": 521
+      },
+      {
+        "date": "2024-08-06",
+        "spread": -9,
+        "twoYear": 3.99,
+        "tenYear": 3.9,
+        "session": 522
+      },
+      {
+        "date": "2024-08-07",
+        "spread": -4,
+        "twoYear": 4.0,
+        "tenYear": 3.96,
+        "session": 523
+      },
+      {
+        "date": "2024-08-08",
+        "spread": -5,
+        "twoYear": 4.04,
+        "tenYear": 3.99,
+        "session": 524
+      },
+      {
+        "date": "2024-08-09",
+        "spread": -11,
+        "twoYear": 4.05,
+        "tenYear": 3.94,
+        "session": 525
+      },
+      {
+        "date": "2024-08-12",
+        "spread": -11,
+        "twoYear": 4.01,
+        "tenYear": 3.9,
+        "session": 526
+      },
+      {
+        "date": "2024-08-13",
+        "spread": -8,
+        "twoYear": 3.93,
+        "tenYear": 3.85,
+        "session": 527
+      },
+      {
+        "date": "2024-08-14",
+        "spread": -11,
+        "twoYear": 3.94,
+        "tenYear": 3.83,
+        "session": 528
+      },
+      {
+        "date": "2024-08-15",
+        "spread": -16,
+        "twoYear": 4.08,
+        "tenYear": 3.92,
+        "session": 529
+      },
+      {
+        "date": "2024-08-16",
+        "spread": -17,
+        "twoYear": 4.06,
+        "tenYear": 3.89,
+        "session": 530
+      },
+      {
+        "date": "2024-08-19",
+        "spread": -20,
+        "twoYear": 4.06,
+        "tenYear": 3.86,
+        "session": 531
+      },
+      {
+        "date": "2024-08-20",
+        "spread": -17,
+        "twoYear": 3.99,
+        "tenYear": 3.82,
+        "session": 532
+      },
+      {
+        "date": "2024-08-21",
+        "spread": -13,
+        "twoYear": 3.92,
+        "tenYear": 3.79,
+        "session": 533
+      },
+      {
+        "date": "2024-08-22",
+        "spread": -13,
+        "twoYear": 3.99,
+        "tenYear": 3.86,
+        "session": 534
+      },
+      {
+        "date": "2024-08-23",
+        "spread": -9,
+        "twoYear": 3.9,
+        "tenYear": 3.81,
+        "session": 535
+      },
+      {
+        "date": "2024-08-26",
+        "spread": -9,
+        "twoYear": 3.91,
+        "tenYear": 3.82,
+        "session": 536
+      },
+      {
+        "date": "2024-08-27",
+        "spread": 0,
+        "twoYear": 3.83,
+        "tenYear": 3.83,
+        "session": 537
+      }
+    ]
+  },
+  "latest": {
+    "date": "2026-11-27",
+    "twoYear": 4.69,
+    "tenYear": 4.94,
+    "spread": 25,
+    "status": "Noninverted",
+    "consecutivePairedQuotes": 555,
+    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+  },
+  "quoteFileSha256": "f104df09ce825c2b1ef9d46ab8b0b6f761fc611e9bd96a01093ba0f4b4842e85"
+}

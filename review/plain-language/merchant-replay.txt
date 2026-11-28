@@ -1,0 +1,3 @@
+Published cases, arithmetic, endpoints and study totals verified.
+Original holdout verified, including selection at day 30 and later outcomes.
+Original training replay matched both estimates and all 1,389 full-probability paths.

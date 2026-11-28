@@ -1,0 +1,858 @@
+{
+  "schema": 1,
+  "software": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.9.1"
+  },
+  "methods": {
+    "benchmark": "Inning (later) or batting/fielding side (challenge), shrunk by 20 to the smoothed cohort rate.",
+    "display": "Case-context frequency, shrunk by 20 to the corresponding benchmark.",
+    "state_model": "L2 logistic, C=0.2, fixed pre-call state features; no tuning on later games.",
+    "uncertainty": "Two-sided 95% percentile bootstrap with whole games as clusters. Brier differences are paired on the same test games. Descriptive of these 2026 games."
+  },
+  "case": {
+    "game_pk": 824695,
+    "game_date": "2026-04-10",
+    "at_bat_number": 49,
+    "pitch_number": 4,
+    "value_runs": 0.12
+  },
+  "seed": 101426,
+  "cluster_replicates": 1000,
+  "pseudo_rows": 20,
+  "data_sha256": {
+    "takes": "89ce1fe59f64c08360d43815bf2114d5e351bb8aba99a422a61e18d39eae4bc7",
+    "landmarks": "623bcf409ab31add9d84f5a2122aeba701a8312bbedcba3a23c4b1e436989f2a"
+  },
+  "questions": {
+    "challenge": {
+      "label": "How likely am I to win this challenge?",
+      "estimand": "Official overturn among chosen challenges with one remaining.",
+      "case": {
+        "method": "display",
+        "probability": 0.42314713263314435,
+        "interval": [
+          0.29826642474891546,
+          0.5593094452945526
+        ],
+        "benchmark_probability": 0.5213399014778325,
+        "state_model_probability": 0.6912311963324931,
+        "context_n": 33,
+        "context_games": 33,
+        "context_successes": 12,
+        "context_rate": 0.36363636363636365,
+        "context": {
+          "side": "batting",
+          "two_strikes": 1
+        },
+        "parent_n": 105,
+        "parent_successes": 53,
+        "train_rows": 202,
+        "train_games": 107
+      },
+      "early_validation": {
+        "rows": 724,
+        "games": 432,
+        "events": 372,
+        "observed": 0.5138121546961326,
+        "observed_interval": [
+          0.47776068746677963,
+          0.5486519446275543
+        ],
+        "models": {
+          "benchmark": {
+            "mean_predicted": 0.6100635795270963,
+            "brier": 0.2554610496591369,
+            "calibration_gap": 0.09625142483096377
+          },
+          "display": {
+            "mean_predicted": 0.6120444404496708,
+            "brier": 0.2565566403533326,
+            "calibration_gap": 0.09823228575353811
+          },
+          "state_model": {
+            "mean_predicted": 0.6092168200663839,
+            "brier": 0.25870006828937325,
+            "calibration_gap": 0.09540466537025136
+          }
+        },
+        "benchmark_brier": 0.2554610496591369,
+        "model_brier": 0.2565566403533326,
+        "brier_improvement": -0.0010955906941956806,
+        "improvement_interval": [
+          -0.004323245539812339,
+          0.0020849435060834535
+        ],
+        "state_improvement_interval": [
+          -0.01001102251604999,
+          0.0032712385884245284
+        ],
+        "display_calibration_interval": [
+          0.06385768011558224,
+          0.13354528166976617
+        ],
+        "case_context": {
+          "rows": 120,
+          "games": 113,
+          "events": 48,
+          "observed": 0.4,
+          "observed_interval": [
+            0.3161845730027548,
+            0.48333333333333334
+          ],
+          "models": {
+            "benchmark": {
+              "mean_predicted": 0.5213399014778324,
+              "brier": 0.2547233716906501,
+              "calibration_gap": 0.12133990147783251
+            },
+            "display": {
+              "mean_predicted": 0.4231471326331444,
+              "brier": 0.24053578974913628,
+              "calibration_gap": 0.02314713263314436
+            },
+            "state_model": {
+              "mean_predicted": 0.5421931875279055,
+              "brier": 0.2645610639112425,
+              "calibration_gap": 0.14219318752790547
+            }
+          },
+          "benchmark_brier": 0.2547233716906501,
+          "model_brier": 0.24053578974913628,
+          "brier_improvement": 0.014187581941513844,
+          "improvement_interval": [
+            -0.0021778795326007423,
+            0.030647719639032688
+          ],
+          "state_improvement_interval": [
+            -0.026839186616121884,
+            0.0072855840397202136
+          ],
+          "display_calibration_interval": [
+            -0.06018620070018829,
+            0.10696255963039024
+          ]
+        },
+        "late_and_case_side": {
+          "rows": 244,
+          "games": 209,
+          "events": 102,
+          "observed": 0.4180327868852459,
+          "observed_interval": [
+            0.3577016496306042,
+            0.4769874476987448
+          ],
+          "models": {
+            "benchmark": {
+              "mean_predicted": 0.5213399014778324,
+              "brier": 0.2539537358996463,
+              "calibration_gap": 0.10330711459258661
+            },
+            "display": {
+              "mean_predicted": 0.5166761769572552,
+              "brier": 0.25277095897469837,
+              "calibration_gap": 0.09864339007200919
+            },
+            "state_model": {
+              "mean_predicted": 0.5660284132101133,
+              "brier": 0.2696413460806497,
+              "calibration_gap": 0.14799562632486749
+            }
+          },
+          "benchmark_brier": 0.2539537358996463,
+          "model_brier": 0.25277095897469837,
+          "brier_improvement": 0.001182776924947948,
+          "improvement_interval": [
+            -0.006916681190461689,
+            0.009026392257213878
+          ],
+          "state_improvement_interval": [
+            -0.027344544355062693,
+            -0.003961410099499352
+          ],
+          "display_calibration_interval": [
+            0.04078672983515393,
+            0.1599222040331268
+          ]
+        },
+        "display_calibration_bins": [
+          {
+            "bin": "(0.4, 0.6]",
+            "rows": 369,
+            "games": 295,
+            "predicted": 0.5148113895849394,
+            "observed": 0.44986449864498645
+          },
+          {
+            "bin": "(0.6, 0.8]",
+            "rows": 355,
+            "games": 263,
+            "predicted": 0.7131120341654057,
+            "observed": 0.5802816901408451
+          }
+        ]
+      },
+      "late_validation": {
+        "rows": 941,
+        "games": 530,
+        "events": 496,
+        "observed": 0.5270988310308182,
+        "observed_interval": [
+          0.49615548440849644,
+          0.557696819603754
+        ],
+        "models": {
+          "benchmark": {
+            "mean_predicted": 0.5276416160242057,
+            "brier": 0.24528270315194595,
+            "calibration_gap": 0.0005427849933874043
+          },
+          "display": {
+            "mean_predicted": 0.5282360726056166,
+            "brier": 0.2438423552400621,
+            "calibration_gap": 0.0011372415747982999
+          },
+          "state_model": {
+            "mean_predicted": 0.5319933262626354,
+            "brier": 0.24001714386568807,
+            "calibration_gap": 0.004894495231817202
+          }
+        },
+        "benchmark_brier": 0.24528270315194595,
+        "model_brier": 0.2438423552400621,
+        "brier_improvement": 0.0014403479118838547,
+        "improvement_interval": [
+          -0.0009190323646006408,
+          0.003829834090434078
+        ],
+        "state_improvement_interval": [
+          -0.0012404131442083645,
+          0.010676270017932208
+        ],
+        "display_calibration_interval": [
+          -0.029237221807643165,
+          0.032663144004452305
+        ],
+        "case_context": {
+          "rows": 148,
+          "games": 140,
+          "events": 57,
+          "observed": 0.38513513513513514,
+          "observed_interval": [
+            0.30344827586206896,
+            0.4626642437797036
+          ],
+          "models": {
+            "benchmark": {
+              "mean_predicted": 0.4707893823471712,
+              "brier": 0.244142712885037,
+              "calibration_gap": 0.08565424721203611
+            },
+            "display": {
+              "mean_predicted": 0.3969809437022805,
+              "brier": 0.23694638600018586,
+              "calibration_gap": 0.011845808567145295
+            },
+            "state_model": {
+              "mean_predicted": 0.4198487016034609,
+              "brier": 0.25140598450690865,
+              "calibration_gap": 0.034713566468325734
+            }
+          },
+          "benchmark_brier": 0.244142712885037,
+          "model_brier": 0.23694638600018586,
+          "brier_improvement": 0.00719632688485114,
+          "improvement_interval": [
+            -0.004248278032319899,
+            0.01925468596635095
+          ],
+          "state_improvement_interval": [
+            -0.024230973743779128,
+            0.00903676978232978
+          ],
+          "display_calibration_interval": [
+            -0.06568330007742242,
+            0.09353266784021226
+          ]
+        },
+        "late_and_case_side": {
+          "rows": 277,
+          "games": 232,
+          "events": 110,
+          "observed": 0.3971119133574007,
+          "observed_interval": [
+            0.3443193581780538,
+            0.4548853430506478
+          ],
+          "models": {
+            "benchmark": {
+              "mean_predicted": 0.4707893823471712,
+              "brier": 0.24484241106376364,
+              "calibration_gap": 0.07367746898977054
+            },
+            "display": {
+              "mean_predicted": 0.47148875314287775,
+              "brier": 0.2475520638153248,
+              "calibration_gap": 0.07437683978547693
+            },
+            "state_model": {
+              "mean_predicted": 0.4652705804487574,
+              "brier": 0.24692984108187763,
+              "calibration_gap": 0.06815866709135676
+            }
+          },
+          "benchmark_brier": 0.24484241106376364,
+          "model_brier": 0.2475520638153248,
+          "brier_improvement": -0.0027096527515611535,
+          "improvement_interval": [
+            -0.008682959810069495,
+            0.003828363237060783
+          ],
+          "state_improvement_interval": [
+            -0.013270980712409494,
+            0.009618640502967167
+          ],
+          "display_calibration_interval": [
+            0.019171897339204713,
+            0.12641727935263863
+          ]
+        },
+        "display_calibration_bins": [
+          {
+            "bin": "(0.2, 0.4]",
+            "rows": 148,
+            "games": 140,
+            "predicted": 0.3969809437022805,
+            "observed": 0.38513513513513514
+          },
+          {
+            "bin": "(0.4, 0.6]",
+            "rows": 793,
+            "games": 465,
+            "predicted": 0.5527326162092657,
+            "observed": 0.5535939470365699
+          }
+        ]
+      },
+      "vintages": {
+        "april": {
+          "train_first": "2026-03-26",
+          "train_last": "2026-04-09",
+          "test_first": "2026-04-11",
+          "test_last": "2026-05-31",
+          "source_train": {
+            "rows": 202,
+            "games": 107
+          },
+          "source_test": {
+            "rows": 724,
+            "games": 432
+          }
+        },
+        "august": {
+          "train_first": "2026-03-26",
+          "train_last": "2026-07-31",
+          "test_first": "2026-08-01",
+          "test_last": "2026-09-27",
+          "source_train": {
+            "rows": 1790,
+            "games": 1042
+          },
+          "source_test": {
+            "rows": 941,
+            "games": 530
+          }
+        }
+      }
+    },
+    "later": {
+      "label": "How likely is a better opportunity to come?",
+      "estimand": "Higher-value, adjudicated or tracking-inferred opportunity before team inventory exhaustion or regulation ends, among actual passes.",
+      "case": {
+        "method": "display",
+        "probability": 0.3932695092167417,
+        "interval": [
+          0.27539992355049014,
+          0.5112873424157477
+        ],
+        "benchmark_probability": 0.36524223629133246,
+        "state_model_probability": 0.42716160203374093,
+        "context_n": 113,
+        "context_games": 60,
+        "context_successes": 45,
+        "context_rate": 0.39823008849557523,
+        "context": {
+          "inning": 7,
+          "side": "batting",
+          "value_bin": 1
+        },
+        "parent_n": 1242,
+        "parent_successes": 453,
+        "train_rows": 7682,
+        "train_games": 162,
+        "sensitivity": {
+          "target_narrow": {
+            "case_probability": 0.3777273713662104,
+            "train_rows": 7682,
+            "test_rows": 26267,
+            "test_observed": 0.355008185175315,
+            "test_predicted": 0.4018706356805279,
+            "test_brier": 0.18693559987638292
+          },
+          "target_wide": {
+            "case_probability": 0.40273017662358906,
+            "train_rows": 7682,
+            "test_rows": 26267,
+            "test_observed": 0.3854265808809533,
+            "test_predicted": 0.4287967958851873,
+            "test_brier": 0.1878727459155361
+          },
+          "target_strict025": {
+            "case_probability": 0.34499661263746617,
+            "train_rows": 7682,
+            "test_rows": 26267,
+            "test_observed": 0.3334983058590627,
+            "test_predicted": 0.38672928230922143,
+            "test_brier": 0.18754106703553464
+          },
+          "target_permissive025": {
+            "case_probability": 0.4059920778393253,
+            "train_rows": 7682,
+            "test_rows": 26267,
+            "test_observed": 0.40849735409449117,
+            "test_predicted": 0.4489298518133685,
+            "test_brier": 0.18819018708278576
+          }
+        },
+        "missingness_bounds": {
+          "target_lower": {
+            "case_probability": 0.3932255309038894,
+            "test_observed": 0.36859938325655767
+          },
+          "target_upper": {
+            "case_probability": 0.39334583251075156,
+            "test_observed": 0.36859938325655767
+          }
+        }
+      },
+      "early_validation": {
+        "rows": 26267,
+        "games": 607,
+        "events": 9682,
+        "observed": 0.36859938325655767,
+        "observed_interval": [
+          0.34888484243555934,
+          0.3896785948716529
+        ],
+        "models": {
+          "benchmark": {
+            "mean_predicted": 0.39244131464784027,
+            "brier": 0.20746946833476307,
+            "calibration_gap": 0.02384193139128264
+          },
+          "display": {
+            "mean_predicted": 0.41375101467360226,
+            "brier": 0.18761951495509435,
+            "calibration_gap": 0.04515163141704462
+          },
+          "state_model": {
+            "mean_predicted": 0.39688708847454296,
+            "brier": 0.18326177108774155,
+            "calibration_gap": 0.02828770521798527
+          }
+        },
+        "benchmark_brier": 0.20746946833476307,
+        "model_brier": 0.18761951495509435,
+        "brier_improvement": 0.019849953379668717,
+        "improvement_interval": [
+          0.01703235007969522,
+          0.022754256464113713
+        ],
+        "state_improvement_interval": [
+          0.020457489268816288,
+          0.02820809731633696
+        ],
+        "display_calibration_interval": [
+          0.02290394783036655,
+          0.06497631774001934
+        ],
+        "case_context": {
+          "rows": 479,
+          "games": 262,
+          "events": 139,
+          "observed": 0.29018789144050106,
+          "observed_interval": [
+            0.24216954180859246,
+            0.34874193863591946
+          ],
+          "models": {
+            "benchmark": {
+              "mean_predicted": 0.36524223629133246,
+              "brier": 0.21161203378280452,
+              "calibration_gap": 0.07505434485083144
+            },
+            "display": {
+              "mean_predicted": 0.3932695092167417,
+              "brier": 0.21660469902518403,
+              "calibration_gap": 0.10308161777624066
+            },
+            "state_model": {
+              "mean_predicted": 0.3084811934844464,
+              "brier": 0.21061308858009584,
+              "calibration_gap": 0.018293302043945425
+            }
+          },
+          "benchmark_brier": 0.21161203378280452,
+          "model_brier": 0.21660469902518403,
+          "brier_improvement": -0.004992665242379513,
+          "improvement_interval": [
+            -0.007684312023500959,
+            -0.0017104447191119503
+          ],
+          "state_improvement_interval": [
+            -0.007699361512263688,
+            0.00944119514961141
+          ],
+          "display_calibration_interval": [
+            0.044527570580821296,
+            0.15109996740814788
+          ]
+        },
+        "late_and_case_side": {
+          "rows": 4032,
+          "games": 547,
+          "events": 958,
+          "observed": 0.23759920634920634,
+          "observed_interval": [
+            0.21400480104193947,
+            0.26062201540014696
+          ],
+          "models": {
+            "benchmark": {
+              "mean_predicted": 0.2518977868449629,
+              "brier": 0.170446847089418,
+              "calibration_gap": 0.014298580495756538
+            },
+            "display": {
+              "mean_predicted": 0.26502280177063275,
+              "brier": 0.1659304091358979,
+              "calibration_gap": 0.027423595421426344
+            },
+            "state_model": {
+              "mean_predicted": 0.25947893840920927,
+              "brier": 0.1631453856283304,
+              "calibration_gap": 0.02187973206000295
+            }
+          },
+          "benchmark_brier": 0.170446847089418,
+          "model_brier": 0.1659304091358979,
+          "brier_improvement": 0.004516437953520108,
+          "improvement_interval": [
+            0.0025680007880792294,
+            0.006455747655649171
+          ],
+          "state_improvement_interval": [
+            0.0036438202937796086,
+            0.010769628911568595
+          ],
+          "display_calibration_interval": [
+            0.003165100172229752,
+            0.05156784452442466
+          ]
+        },
+        "display_calibration_bins": [
+          {
+            "bin": "(-0.001, 0.2]",
+            "rows": 5862,
+            "games": 558,
+            "predicted": 0.14134104629729524,
+            "observed": 0.09450699419993176
+          },
+          {
+            "bin": "(0.2, 0.4]",
+            "rows": 7383,
+            "games": 542,
+            "predicted": 0.3096504312861743,
+            "observed": 0.2540972504402005
+          },
+          {
+            "bin": "(0.4, 0.6]",
+            "rows": 7570,
+            "games": 498,
+            "predicted": 0.503260188110989,
+            "observed": 0.4630118890356671
+          },
+          {
+            "bin": "(0.6, 0.8]",
+            "rows": 4204,
+            "games": 374,
+            "predicted": 0.686759725630213,
+            "observed": 0.6512844909609895
+          },
+          {
+            "bin": "(0.8, 1.0]",
+            "rows": 1248,
+            "games": 200,
+            "predicted": 0.8465465098568413,
+            "observed": 0.8084935897435898
+          }
+        ]
+      },
+      "late_validation": {
+        "rows": 31223,
+        "games": 707,
+        "events": 11956,
+        "observed": 0.38292284533837234,
+        "observed_interval": [
+          0.363107397503218,
+          0.403225431274415
+        ],
+        "models": {
+          "benchmark": {
+            "mean_predicted": 0.37838676328969717,
+            "brier": 0.21313427964382145,
+            "calibration_gap": -0.004536082048675165
+          },
+          "display": {
+            "mean_predicted": 0.38091875387105906,
+            "brier": 0.18450050278568583,
+            "calibration_gap": -0.002004091467313324
+          },
+          "state_model": {
+            "mean_predicted": 0.3751763177097458,
+            "brier": 0.18194736544365506,
+            "calibration_gap": -0.007746527628626572
+          }
+        },
+        "benchmark_brier": 0.21313427964382145,
+        "model_brier": 0.18450050278568583,
+        "brier_improvement": 0.028633776858135618,
+        "improvement_interval": [
+          0.025190496080791012,
+          0.032097121542293716
+        ],
+        "state_improvement_interval": [
+          0.02742849513129621,
+          0.03479596859575821
+        ],
+        "display_calibration_interval": [
+          -0.021599894041966248,
+          0.019045690546023574
+        ],
+        "case_context": {
+          "rows": 578,
+          "games": 309,
+          "events": 187,
+          "observed": 0.3235294117647059,
+          "observed_interval": [
+            0.27306210092817657,
+            0.375
+          ],
+          "models": {
+            "benchmark": {
+              "mean_predicted": 0.35294548413649807,
+              "brier": 0.21972343680167178,
+              "calibration_gap": 0.029416072371792185
+            },
+            "display": {
+              "mean_predicted": 0.2969737718792997,
+              "brier": 0.21956333349761264,
+              "calibration_gap": -0.026555639885406178
+            },
+            "state_model": {
+              "mean_predicted": 0.30487390650431906,
+              "brier": 0.21908416504321743,
+              "calibration_gap": -0.01865550526038682
+            }
+          },
+          "benchmark_brier": 0.21972343680167178,
+          "model_brier": 0.21956333349761264,
+          "brier_improvement": 0.00016010330405913376,
+          "improvement_interval": [
+            -0.005601690604769845,
+            0.0058095869051327555
+          ],
+          "state_improvement_interval": [
+            -0.005631376763630428,
+            0.006852436828736301
+          ],
+          "display_calibration_interval": [
+            -0.07802622812070102,
+            0.023911670951122243
+          ]
+        },
+        "late_and_case_side": {
+          "rows": 4550,
+          "games": 608,
+          "events": 1219,
+          "observed": 0.2679120879120879,
+          "observed_interval": [
+            0.2469515995507169,
+            0.29043861597698234
+          ],
+          "models": {
+            "benchmark": {
+              "mean_predicted": 0.23402660862892874,
+              "brier": 0.18311508093398104,
+              "calibration_gap": -0.033885479283159166
+            },
+            "display": {
+              "mean_predicted": 0.24573709771160748,
+              "brier": 0.17066639542480805,
+              "calibration_gap": -0.02217499020048042
+            },
+            "state_model": {
+              "mean_predicted": 0.24504070121829494,
+              "brier": 0.17003992072069626,
+              "calibration_gap": -0.02287138669379297
+            }
+          },
+          "benchmark_brier": 0.18311508093398104,
+          "model_brier": 0.17066639542480805,
+          "brier_improvement": 0.012448685509172996,
+          "improvement_interval": [
+            0.009728946270179128,
+            0.01495923059138181
+          ],
+          "state_improvement_interval": [
+            0.01003234760237464,
+            0.015923257064673027
+          ],
+          "display_calibration_interval": [
+            -0.045099565212065526,
+            -0.0008743626090127354
+          ]
+        },
+        "display_calibration_bins": [
+          {
+            "bin": "(-0.001, 0.2]",
+            "rows": 9902,
+            "games": 671,
+            "predicted": 0.12301744082820336,
+            "observed": 0.12310644314279943
+          },
+          {
+            "bin": "(0.2, 0.4]",
+            "rows": 7784,
+            "games": 631,
+            "predicted": 0.31172185717198053,
+            "observed": 0.3180883864337102
+          },
+          {
+            "bin": "(0.4, 0.6]",
+            "rows": 7764,
+            "games": 586,
+            "predicted": 0.5180072970142975,
+            "observed": 0.5301391035548686
+          },
+          {
+            "bin": "(0.6, 0.8]",
+            "rows": 4884,
+            "games": 456,
+            "predicted": 0.716631480960086,
+            "observed": 0.6949221949221949
+          },
+          {
+            "bin": "(0.8, 1.0]",
+            "rows": 889,
+            "games": 183,
+            "predicted": 0.817804060495438,
+            "observed": 0.8447694038245219
+          }
+        ]
+      },
+      "vintages": {
+        "april": {
+          "train_first": "2026-03-25",
+          "train_last": "2026-04-09",
+          "test_first": "2026-04-11",
+          "test_last": "2026-05-31",
+          "source_train": {
+            "rows": 7686,
+            "games": 162,
+            "primary_missing": 4,
+            "outcomes": {
+              "regulation_end": 3211,
+              "higher_value": 3048,
+              "exhausted": 1423,
+              "indeterminate_tracking": 4
+            }
+          },
+          "source_test": {
+            "rows": 26267,
+            "games": 607,
+            "primary_missing": 0,
+            "outcomes": {
+              "regulation_end": 11015,
+              "higher_value": 9682,
+              "exhausted": 5570
+            }
+          }
+        },
+        "august": {
+          "train_first": "2026-03-25",
+          "train_last": "2026-07-31",
+          "test_first": "2026-08-01",
+          "test_last": "2026-09-27",
+          "source_train": {
+            "rows": 63993,
+            "games": 1457,
+            "primary_missing": 14,
+            "outcomes": {
+              "regulation_end": 26406,
+              "higher_value": 24047,
+              "exhausted": 13526,
+              "indeterminate_tracking": 14
+            }
+          },
+          "source_test": {
+            "rows": 31229,
+            "games": 707,
+            "primary_missing": 6,
+            "outcomes": {
+              "regulation_end": 12257,
+              "higher_value": 11956,
+              "exhausted": 7010,
+              "indeterminate_tracking": 6
+            }
+          }
+        }
+      },
+      "late_sensitivity": {
+        "target_narrow": {
+          "case_probability": 0.28461769790377384,
+          "train_rows": 63979,
+          "test_rows": 31223,
+          "test_observed": 0.3705601639816802,
+          "test_predicted": 0.36908621156925375,
+          "test_brier": 0.1832548283279461
+        },
+        "target_wide": {
+          "case_probability": 0.31501159890402153,
+          "train_rows": 63979,
+          "test_rows": 31223,
+          "test_observed": 0.39493322230407074,
+          "test_predicted": 0.39607111030829595,
+          "test_brier": 0.18447502180744862
+        },
+        "target_strict025": {
+          "case_probability": 0.2674391805642191,
+          "train_rows": 63979,
+          "test_rows": 31223,
+          "test_observed": 0.35220830797809305,
+          "test_predicted": 0.3487068159185035,
+          "test_brier": 0.18212126576667664
+        },
+        "target_permissive025": {
+          "case_probability": 0.3303658948711303,
+          "train_rows": 63979,
+          "test_rows": 31223,
+          "test_observed": 0.40989014508535376,
+          "test_predicted": 0.417567792608596,
+          "test_brier": 0.18440825980535208
+        }
+      }
+    }
+  }
+}

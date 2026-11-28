@@ -1,0 +1,57 @@
+{
+  "baseball": {
+    "links_checked": 22,
+    "regenerated_byte_equal": true,
+    "sha256": "f090b63a42749c7ae4af255fd05623951adf56f3dfb79d1a66869eb19a6f81b6",
+    "browser": [
+      320,
+      390,
+      1440
+    ],
+    "no_javascript_native_disclosure_and_readout": true
+  },
+  "sports": {
+    "links_checked": 23,
+    "regenerated_byte_equal": true,
+    "sha256": "499604d2e25d81f61c005dd75648c63182d86b1d29a8367ca6eca5ad390e6eef",
+    "browser": [
+      320,
+      390,
+      1440
+    ],
+    "no_javascript_native_disclosure_and_readout": true
+  },
+  "politics": {
+    "links_checked": 19,
+    "regenerated_byte_equal": true,
+    "sha256": "f8b601a687a8ec35c53888c9afc183cea9debdc45899278dd4ef8dfd0d0309ca",
+    "browser": [
+      320,
+      390,
+      1440
+    ],
+    "no_javascript_native_disclosure_and_readout": true
+  },
+  "dexter": {
+    "links_checked": 24,
+    "regenerated_byte_equal": true,
+    "sha256": "015ae997d2e2474f622193c46e0c7c8c80b1cd8f04ef5d1eb086579c62941515",
+    "browser": [
+      320,
+      390,
+      1440
+    ],
+    "no_javascript_native_disclosure_and_readout": true
+  },
+  "television": {
+    "links_checked": 22,
+    "regenerated_byte_equal": true,
+    "sha256": "2ed1e361c6035ad525ce0daa9650ecb98f4f1305d9e9631049e7bd3c90037619",
+    "browser": [
+      320,
+      390,
+      1440
+    ],
+    "no_javascript_native_disclosure_and_readout": true
+  }
+}

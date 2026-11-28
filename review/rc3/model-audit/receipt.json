@@ -1,0 +1,117 @@
+{
+  "subject_count": 180,
+  "models": [
+    "km",
+    "cox",
+    "aft",
+    "forest"
+  ],
+  "equipment_sha256": "7173e8b733981bb14ab76590961d2bba12758ba272843f666cfd3c09e548401a",
+  "reference": "Direct scikit-survival Brier and cumulative/dynamic AUC; KFold over independently sorted source IDs",
+  "folds": [
+    {
+      "fold": 1,
+      "train": 144,
+      "eligible": 36,
+      "known_events_by_h": 13,
+      "still_observed_beyond_h": 19,
+      "unobserved_at_h": 4
+    },
+    {
+      "fold": 2,
+      "train": 144,
+      "eligible": 36,
+      "known_events_by_h": 13,
+      "still_observed_beyond_h": 21,
+      "unobserved_at_h": 2
+    },
+    {
+      "fold": 3,
+      "train": 144,
+      "eligible": 36,
+      "known_events_by_h": 13,
+      "still_observed_beyond_h": 20,
+      "unobserved_at_h": 3
+    },
+    {
+      "fold": 4,
+      "train": 144,
+      "eligible": 36,
+      "known_events_by_h": 6,
+      "still_observed_beyond_h": 27,
+      "unobserved_at_h": 3
+    },
+    {
+      "fold": 5,
+      "train": 144,
+      "eligible": 36,
+      "known_events_by_h": 11,
+      "still_observed_beyond_h": 20,
+      "unobserved_at_h": 5
+    }
+  ],
+  "scores": {
+    "km": {
+      "brier": {
+        "independent": 0.22332051377967402,
+        "implemented": 0.22332051377967393,
+        "absolute_difference": 8.326672684688674e-17
+      },
+      "dynamic_auc": {
+        "independent": 0.5,
+        "implemented": 0.5,
+        "absolute_difference": 0.0
+      }
+    },
+    "cox": {
+      "brier": {
+        "independent": 0.21516602292285195,
+        "implemented": 0.21516602292285192,
+        "absolute_difference": 2.7755575615628914e-17
+      },
+      "dynamic_auc": {
+        "independent": 0.6166954478281349,
+        "implemented": 0.616695447828135,
+        "absolute_difference": 1.1102230246251565e-16
+      }
+    },
+    "aft": {
+      "brier": {
+        "independent": 0.21528882373125358,
+        "implemented": 0.21528882373125358,
+        "absolute_difference": 0.0
+      },
+      "dynamic_auc": {
+        "independent": 0.6174897445339144,
+        "implemented": 0.6174897445339145,
+        "absolute_difference": 1.1102230246251565e-16
+      }
+    },
+    "forest": {
+      "brier": {
+        "independent": 0.23718834872131037,
+        "implemented": 0.23718834872131037,
+        "absolute_difference": 0.0
+      },
+      "dynamic_auc": {
+        "independent": 0.5132308150326526,
+        "implemented": 0.5132308150326526,
+        "absolute_difference": 0.0
+      }
+    }
+  },
+  "held_out_extreme_feature_fixture": {
+    "other_held_out_subjects": 35,
+    "largest_peer_probability_change": 0.0
+  },
+  "auc_no_cases_fold": "all four model AUC summaries unavailable; four Brier scores retained",
+  "no_beyond_horizon_in_one_fold_rejected": true,
+  "unequal_holdout_sizes": [
+    36,
+    36,
+    36,
+    36,
+    35
+  ],
+  "unequal_folds_max_aggregate_score_error": 0.0
+}

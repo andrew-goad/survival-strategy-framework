@@ -1,0 +1,147 @@
+{
+  "title": "Waiting for Grey’s Anatomy",
+  "question": "After a Grey’s Anatomy season finale, how long until the next season premieres?",
+  "intro": "It is September 30, 2023. The fall premiere month is over, and season 20 still hasn’t aired. Use every season finale a viewer could have seen by that date, then reveal what happened when ABC returned.",
+  "entry": "Original U.S. ABC airdate of the last numbered regular episode of a season.",
+  "event": "First U.S. ABC broadcast of the next season’s regular episode one.",
+  "censor": "The calendar cutoff arrives before the next season premiere airs.",
+  "unit": "Calendar days since the finale",
+  "cutoff": "September 30, 2023, with the same 19 waits followed through March 14, 2024.",
+  "metrics": [
+    {
+      "label": "Finales in the frozen cohort",
+      "value": "19",
+      "detail": "From the 2005 season-one finale through May 2023"
+    },
+    {
+      "label": "Median premiere wait",
+      "value": "133 days",
+      "detail": "The first day by which at least half the seasons had returned"
+    },
+    {
+      "label": "Season 20’s eventual wait",
+      "value": "301 days",
+      "detail": "Only 135 days had elapsed at the historical cutoff"
+    }
+  ],
+  "chart": {
+    "title": "How often was the next season still to come?",
+    "x_label": "Calendar days since the season finale",
+    "y_label": "Estimated share still waiting",
+    "unit": "calendar days",
+    "input_units_per_chart_unit": 1,
+    "series": [
+      {
+        "name": "Full reveal · March 2024",
+        "points": [
+          [
+            0,
+            1.0
+          ],
+          [
+            119,
+            0.9473684210526315
+          ],
+          [
+            126,
+            0.6842105263157894
+          ],
+          [
+            129,
+            0.631578947368421
+          ],
+          [
+            133,
+            0.10526315789473684
+          ],
+          [
+            217,
+            0.05263157894736842
+          ],
+          [
+            301,
+            0.0
+          ]
+        ]
+      },
+      {
+        "name": "Historical view · September 2023",
+        "points": [
+          [
+            0,
+            1.0
+          ],
+          [
+            119,
+            0.9473684210526315
+          ],
+          [
+            126,
+            0.6842105263157894
+          ],
+          [
+            129,
+            0.631578947368421
+          ],
+          [
+            133,
+            0.10526315789473684
+          ],
+          [
+            135,
+            0.10526315789473684
+          ],
+          [
+            217,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "case": {
+    "title": "One cliffhanger, two dates you could defend",
+    "text": "ABC aired the season 19 finale on May 18. The end of September supplied 135 days of waiting. ABC announced its midseason schedule in November. The season 20 premiere aired in March, establishing the completed 301-day gap.",
+    "timeline": [
+      {
+        "label": "May 18, 2023 · day 0",
+        "detail": "Season 19 ends. Start the waiting clock."
+      },
+      {
+        "label": "September 30, 2023 · day 135",
+        "detail": "Season 20 has yet to premiere. Record 135 days and event 0."
+      },
+      {
+        "label": "March 14, 2024 · day 301",
+        "detail": "ABC airs the season 20 premiere. Record 301 days and event 1."
+      }
+    ]
+  },
+  "limitations": [
+    "The unit is one offseason of a single show. The observations share one network’s scheduling history.",
+    "A premiere requires an original U.S. ABC broadcast. Reruns, specials, streaming availability and announced future dates do not end a wait.",
+    "At day 217 only one wait remains under observation in the historical curve. The later reveal directly establishes the 301-day gap. Neither curve tracks individual viewing or retention."
+  ],
+  "sources": [
+    {
+      "label": "TVmaze · Grey’s Anatomy episode airdates",
+      "url": "https://www.tvmaze.com/shows/67/greys-anatomy/episodes"
+    },
+    {
+      "label": "TVmaze data adaptation · CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "label": "ABC · May 2023 finale",
+      "url": "https://www.detpress.com/storage/uploads/1D/B4/1DB48052-E212-DC67-8BE9-88D620E92AFD/press-release-11-1298845.pdf"
+    },
+    {
+      "label": "ABC · November 2023 schedule announcement",
+      "url": "https://www.detpress.com/storage/uploads/72/AC/72AC5E10-27E4-FCA7-4BD6-5E1A26CCA996/press-release-11-1316902.pdf"
+    },
+    {
+      "label": "Disney · March 2024 season premiere",
+      "url": "https://thewaltdisneycompany.com/news/how-greys-anatomy-plans-to-keep-pulses-racing-in-season-20/"
+    }
+  ]
+}

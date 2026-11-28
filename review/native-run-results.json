@@ -1,0 +1,220 @@
+{
+  "createdUtc": "2026-11-27T21:51:06.855630+00:00",
+  "source": {
+    "survival_strategy_framework.py": "991a01cc04fd5e5d0e1acb65a58ba4ae51febaca398716ec9931aa4f32dde2d4",
+    "verify_run.py": "e2f19d9a5e09b7bbfe58558ab35164f0a5cdc67ccc9ded12ee23aa2eefc1c1e2",
+    "requirements.txt": "0f1fd2baab1d5a00490aa0a5e2affbc97084aac73b277cd9a17a749db9b98da4",
+    "requirements-models.txt": "b7ebd5aad9a70e5fd3b2a7a99b372119af7ad282a6de6679861843ba3e1f2e7b"
+  },
+  "studies": {
+    "retention7500": {
+      "verified": {
+        "verified": true,
+        "acceptance_status": "PASS_WITH_REVIEW",
+        "manifest_sha256": "66f3874314821f48d7dcf513583d12a54952ec04b28f2a8db2ae7bfbeced481e",
+        "file_count": 43,
+        "scenario_count": 6,
+        "target_count": 1875,
+        "scenario_target_rows": 11250
+      },
+      "dataSource": "Generated synthetic customer retention histories",
+      "unit": "months",
+      "rows": 7500,
+      "observedEvents": 2964,
+      "seed": 42,
+      "modelSeed": 42,
+      "outOfFoldRows": 7500,
+      "developmentC": 0.8271870423525629,
+      "meanFoldC": 0.8271526235530574,
+      "supportedBrier": 0.12598348719317773,
+      "intervals": "6\u201312, 12\u201318",
+      "support": [
+        {
+          "t": 6.0,
+          "n_at_risk": 5678,
+          "supported": true,
+          "IPCW_Brier": 0.11024998460608297
+        },
+        {
+          "t": 12.0,
+          "n_at_risk": 3603,
+          "supported": true,
+          "IPCW_Brier": 0.1302408135506441
+        },
+        {
+          "t": 18.0,
+          "n_at_risk": 1550,
+          "supported": true,
+          "IPCW_Brier": 0.13320233706533968
+        },
+        {
+          "t": 24.0,
+          "n_at_risk": 0,
+          "supported": false,
+          "IPCW_Brier": null
+        }
+      ],
+      "reviewChecks": [
+        "Out-of-fold calibration evidence",
+        "Proportional-hazards diagnostics"
+      ],
+      "reportCategoryText": "6 configured scenarios (control, improvement, stress)",
+      "reportCards": {
+        "Best modeled hazard reduction": "52.9%"
+      },
+      "pptxSha256": "6432b2903e2f6f0dd6cb89be5a37ac41946fc2f65af85de0b0db40e77f4c4cba",
+      "slides": 8,
+      "pdfSha256": "bd84c2b38a6448e7ee9666793f955bed28703d26eaa33a4dc6e895ee7b08b82e",
+      "pdfPages": 14,
+      "pdfSourceAndIntervalsVerified": true
+    },
+    "retentionSeed101": {
+      "verified": {
+        "verified": true,
+        "acceptance_status": "PASS_WITH_REVIEW",
+        "manifest_sha256": "6e079c72fe72c91945670dfa7db7f01450b0e420a3ce05dc31ec942edd989951",
+        "file_count": 43,
+        "scenario_count": 6,
+        "target_count": 250,
+        "scenario_target_rows": 1500
+      },
+      "dataSource": "Generated synthetic customer retention histories",
+      "unit": "months",
+      "rows": 1000,
+      "observedEvents": 417,
+      "seed": 101,
+      "modelSeed": 42,
+      "outOfFoldRows": 1000,
+      "developmentC": 0.834203387512253,
+      "meanFoldC": 0.831212615700179,
+      "supportedBrier": 0.12293217081568404,
+      "intervals": "6\u201312, 12\u201318",
+      "support": [
+        {
+          "t": 6.0,
+          "n_at_risk": 758,
+          "supported": true,
+          "IPCW_Brier": 0.10166044768538081
+        },
+        {
+          "t": 12.0,
+          "n_at_risk": 501,
+          "supported": true,
+          "IPCW_Brier": 0.12712837541137872
+        },
+        {
+          "t": 18.0,
+          "n_at_risk": 218,
+          "supported": true,
+          "IPCW_Brier": 0.13581148475459798
+        },
+        {
+          "t": 24.0,
+          "n_at_risk": 0,
+          "supported": false,
+          "IPCW_Brier": null
+        }
+      ],
+      "reviewChecks": [
+        "Out-of-fold calibration evidence",
+        "Proportional-hazards diagnostics"
+      ],
+      "reportCategoryText": "6 configured scenarios (control, improvement, stress)",
+      "reportCards": {
+        "Best modeled hazard reduction": "56.5%"
+      },
+      "pptxSha256": "8a42d03728db263469a5c9f174b64330198151304162a86622f184cc4192e1de",
+      "slides": 8,
+      "pdfSha256": "3380c60fe88a109553642cc90ae599fe345785168da424d4c8ff168f2af345e9",
+      "pdfPages": 14,
+      "pdfSourceAndIntervalsVerified": true
+    },
+    "rossi": {
+      "verified": {
+        "verified": true,
+        "acceptance_status": "PASS_WITH_REVIEW",
+        "manifest_sha256": "e882ddbf578060c0c8453e2d9b799dcf4eea40623628b7467be5d21d84114aa2",
+        "file_count": 43,
+        "scenario_count": 3,
+        "target_count": 108,
+        "scenario_target_rows": 324
+      },
+      "dataSource": "Rossi public recidivism follow-up (lifelines)",
+      "unit": "weeks",
+      "rows": 432,
+      "observedEvents": 114,
+      "seed": null,
+      "modelSeed": 42,
+      "outOfFoldRows": 432,
+      "developmentC": 0.6444389648208163,
+      "meanFoldC": 0.6156871596322917,
+      "supportedBrier": 0.05540544650911477,
+      "intervals": "6\u201312, 12\u201318, 18\u201324",
+      "support": [
+        {
+          "t": 6.0,
+          "n_at_risk": 427,
+          "supported": true,
+          "IPCW_Brier": 0.013637584697132528
+        },
+        {
+          "t": 12.0,
+          "n_at_risk": 415,
+          "supported": true,
+          "IPCW_Brier": 0.04203449754843948
+        },
+        {
+          "t": 18.0,
+          "n_at_risk": 402,
+          "supported": true,
+          "IPCW_Brier": 0.06891864372796457
+        },
+        {
+          "t": 24.0,
+          "n_at_risk": 388,
+          "supported": true,
+          "IPCW_Brier": 0.09688881180474801
+        }
+      ],
+      "reviewChecks": [
+        "Adverse stress scenario",
+        "Proportional-hazards diagnostics",
+        "PH sensitivity review"
+      ],
+      "reportCategoryText": "3 configured scenarios (control, technical)",
+      "reportCards": {
+        "Configured scenarios": "3",
+        "Improvement scenarios": "0"
+      },
+      "pptxSha256": "a90db4760961af9220f71d5e44b7025770a4e0c77196c9347ca7adae4286e87a",
+      "slides": 8,
+      "pdfSha256": "7aae3c839969abb42a64ce26da8a1781b49a00e3009a72caa00cadb6f77f5c8e",
+      "pdfPages": 12,
+      "pdfSourceAndIntervalsVerified": true
+    }
+  },
+  "invalidInputExit": 1,
+  "invalidInputCompletedPackages": 0,
+  "mutationChecks": [
+    {
+      "case": "byte change to intact deck",
+      "returncode": 1,
+      "result": null,
+      "error": "Verification failed: Evidence hash or size differs: Survival_Strategy_Deck.pptx"
+    },
+    {
+      "case": "removed deck and edited manifest, independently anchored identity",
+      "returncode": 1,
+      "result": null,
+      "error": "Verification failed: The manifest differs from the supplied SHA-256."
+    },
+    {
+      "case": "removed deck and edited manifest, structural validation",
+      "returncode": 1,
+      "result": null,
+      "error": "Verification failed: Required evidence is missing: ['Survival_Strategy_Deck.pptx']"
+    }
+  ],
+  "unmodifiedSiblingStillVerified": true,
+  "outerScope": "Linux with candidate dependency pins; synthetic retention strategy and public Rossi technical smoke test."
+}

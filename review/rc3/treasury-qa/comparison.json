@@ -1,0 +1,733 @@
+{
+  "latest_by_channel": {
+    "annual_xml": "2026-11-27",
+    "monthly_xml": "2026-11-27",
+    "monthly_csv": "2026-11-27",
+    "html_quote_table": "2026-11-25",
+    "fred_T10Y2Y": "2026-11-25"
+  },
+  "archived_dates": 8757,
+  "skipped": [
+    "2010-10-11"
+  ],
+  "valid_dates_all": 9232,
+  "last_observations": [
+    [
+      "2026-11-20",
+      "4.63",
+      "4.92",
+      "29.00"
+    ],
+    [
+      "2026-11-23",
+      "4.63",
+      "4.92",
+      "29.00"
+    ],
+    [
+      "2026-11-24",
+      "4.63",
+      "4.91",
+      "28.00"
+    ],
+    [
+      "2026-11-25",
+      "4.61",
+      "4.85",
+      "24.00"
+    ],
+    [
+      "2026-11-27",
+      "4.69",
+      "4.94",
+      "25.00"
+    ]
+  ],
+  "archive_vs_xml": {
+    "2023": {
+      "common": 250,
+      "different": []
+    },
+    "2024": {
+      "common": 250,
+      "different": []
+    }
+  },
+  "fred": {
+    "nonmissing": 9231,
+    "common_dates": 9231,
+    "different_count": 3,
+    "examples": [
+      [
+        "1990-11-21",
+        "0.74",
+        "0.72"
+      ],
+      [
+        "1991-01-29",
+        "0.95",
+        "0.93"
+      ],
+      [
+        "1995-11-29",
+        "0.42",
+        "0.43"
+      ]
+    ],
+    "last": "2026-11-25",
+    "dates_solely_in_fred": [],
+    "dates_solely_in_treasury": [
+      "2026-11-27"
+    ]
+  },
+  "spells": {
+    "2023-12-29": {
+      "episodes": 23,
+      "resolved": 22,
+      "censored": 1,
+      "median": 5,
+      "max_quote": 372,
+      "spell_2022": {
+        "entry": "2022-07-06",
+        "end": "2023-12-29",
+        "quote_intervals": 372,
+        "event": false,
+        "calendar_days": 541
+      },
+      "events": [
+        {
+          "entry": "1990-03-08",
+          "end": "1990-03-30",
+          "quote_intervals": 16,
+          "event": true,
+          "calendar_days": 22
+        },
+        {
+          "entry": "1998-05-26",
+          "end": "1998-05-27",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "1998-06-09",
+          "end": "1998-06-12",
+          "quote_intervals": 3,
+          "event": true,
+          "calendar_days": 3
+        },
+        {
+          "entry": "1998-06-15",
+          "end": "1998-07-10",
+          "quote_intervals": 18,
+          "event": true,
+          "calendar_days": 25
+        },
+        {
+          "entry": "1998-07-21",
+          "end": "1998-07-28",
+          "quote_intervals": 5,
+          "event": true,
+          "calendar_days": 7
+        },
+        {
+          "entry": "2000-02-02",
+          "end": "2000-02-10",
+          "quote_intervals": 6,
+          "event": true,
+          "calendar_days": 8
+        },
+        {
+          "entry": "2000-02-11",
+          "end": "2000-12-27",
+          "quote_intervals": 220,
+          "event": true,
+          "calendar_days": 320
+        },
+        {
+          "entry": "2000-12-28",
+          "end": "2000-12-29",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2005-12-27",
+          "end": "2005-12-28",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2005-12-29",
+          "end": "2006-01-03",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 5
+        },
+        {
+          "entry": "2006-01-31",
+          "end": "2006-03-08",
+          "quote_intervals": 25,
+          "event": true,
+          "calendar_days": 36
+        },
+        {
+          "entry": "2006-03-21",
+          "end": "2006-03-30",
+          "quote_intervals": 7,
+          "event": true,
+          "calendar_days": 9
+        },
+        {
+          "entry": "2006-06-08",
+          "end": "2006-06-29",
+          "quote_intervals": 15,
+          "event": true,
+          "calendar_days": 21
+        },
+        {
+          "entry": "2006-06-30",
+          "end": "2006-07-27",
+          "quote_intervals": 18,
+          "event": true,
+          "calendar_days": 27
+        },
+        {
+          "entry": "2006-08-02",
+          "end": "2006-08-04",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 2
+        },
+        {
+          "entry": "2006-08-07",
+          "end": "2006-08-08",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2006-08-14",
+          "end": "2006-08-16",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 2
+        },
+        {
+          "entry": "2006-08-17",
+          "end": "2007-03-21",
+          "quote_intervals": 147,
+          "event": true,
+          "calendar_days": 216
+        },
+        {
+          "entry": "2007-05-03",
+          "end": "2007-05-22",
+          "quote_intervals": 13,
+          "event": true,
+          "calendar_days": 19
+        },
+        {
+          "entry": "2007-05-30",
+          "end": "2007-06-06",
+          "quote_intervals": 5,
+          "event": true,
+          "calendar_days": 7
+        },
+        {
+          "entry": "2019-08-27",
+          "end": "2019-08-30",
+          "quote_intervals": 3,
+          "event": true,
+          "calendar_days": 3
+        },
+        {
+          "entry": "2022-04-01",
+          "end": "2022-04-05",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 4
+        },
+        {
+          "entry": "2022-07-06",
+          "end": "2023-12-29",
+          "quote_intervals": 372,
+          "event": false,
+          "calendar_days": 541
+        }
+      ],
+      "estimates": [
+        {
+          "day": 5,
+          "s": 0.47826086956521746
+        },
+        {
+          "day": 20,
+          "s": 0.17391304347826092
+        },
+        {
+          "day": 60,
+          "s": 0.13043478260869568
+        },
+        {
+          "day": 120,
+          "s": 0.13043478260869568
+        },
+        {
+          "day": 250,
+          "s": 0.04347826086956523
+        },
+        {
+          "day": 500,
+          "s": 0.04347826086956523
+        }
+      ]
+    },
+    "2024-12-31": {
+      "episodes": 25,
+      "resolved": 25,
+      "censored": 0,
+      "median": 5,
+      "max_quote": 537,
+      "spell_2022": {
+        "entry": "2022-07-06",
+        "end": "2024-08-27",
+        "quote_intervals": 537,
+        "event": true,
+        "calendar_days": 783
+      },
+      "events": [
+        {
+          "entry": "1990-03-08",
+          "end": "1990-03-30",
+          "quote_intervals": 16,
+          "event": true,
+          "calendar_days": 22
+        },
+        {
+          "entry": "1998-05-26",
+          "end": "1998-05-27",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "1998-06-09",
+          "end": "1998-06-12",
+          "quote_intervals": 3,
+          "event": true,
+          "calendar_days": 3
+        },
+        {
+          "entry": "1998-06-15",
+          "end": "1998-07-10",
+          "quote_intervals": 18,
+          "event": true,
+          "calendar_days": 25
+        },
+        {
+          "entry": "1998-07-21",
+          "end": "1998-07-28",
+          "quote_intervals": 5,
+          "event": true,
+          "calendar_days": 7
+        },
+        {
+          "entry": "2000-02-02",
+          "end": "2000-02-10",
+          "quote_intervals": 6,
+          "event": true,
+          "calendar_days": 8
+        },
+        {
+          "entry": "2000-02-11",
+          "end": "2000-12-27",
+          "quote_intervals": 220,
+          "event": true,
+          "calendar_days": 320
+        },
+        {
+          "entry": "2000-12-28",
+          "end": "2000-12-29",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2005-12-27",
+          "end": "2005-12-28",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2005-12-29",
+          "end": "2006-01-03",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 5
+        },
+        {
+          "entry": "2006-01-31",
+          "end": "2006-03-08",
+          "quote_intervals": 25,
+          "event": true,
+          "calendar_days": 36
+        },
+        {
+          "entry": "2006-03-21",
+          "end": "2006-03-30",
+          "quote_intervals": 7,
+          "event": true,
+          "calendar_days": 9
+        },
+        {
+          "entry": "2006-06-08",
+          "end": "2006-06-29",
+          "quote_intervals": 15,
+          "event": true,
+          "calendar_days": 21
+        },
+        {
+          "entry": "2006-06-30",
+          "end": "2006-07-27",
+          "quote_intervals": 18,
+          "event": true,
+          "calendar_days": 27
+        },
+        {
+          "entry": "2006-08-02",
+          "end": "2006-08-04",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 2
+        },
+        {
+          "entry": "2006-08-07",
+          "end": "2006-08-08",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2006-08-14",
+          "end": "2006-08-16",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 2
+        },
+        {
+          "entry": "2006-08-17",
+          "end": "2007-03-21",
+          "quote_intervals": 147,
+          "event": true,
+          "calendar_days": 216
+        },
+        {
+          "entry": "2007-05-03",
+          "end": "2007-05-22",
+          "quote_intervals": 13,
+          "event": true,
+          "calendar_days": 19
+        },
+        {
+          "entry": "2007-05-30",
+          "end": "2007-06-06",
+          "quote_intervals": 5,
+          "event": true,
+          "calendar_days": 7
+        },
+        {
+          "entry": "2019-08-27",
+          "end": "2019-08-30",
+          "quote_intervals": 3,
+          "event": true,
+          "calendar_days": 3
+        },
+        {
+          "entry": "2022-04-01",
+          "end": "2022-04-05",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 4
+        },
+        {
+          "entry": "2022-07-06",
+          "end": "2024-08-27",
+          "quote_intervals": 537,
+          "event": true,
+          "calendar_days": 783
+        },
+        {
+          "entry": "2024-09-03",
+          "end": "2024-09-04",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2024-09-05",
+          "end": "2024-09-06",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        }
+      ],
+      "estimates": [
+        {
+          "day": 5,
+          "s": 0.44
+        },
+        {
+          "day": 20,
+          "s": 0.16
+        },
+        {
+          "day": 60,
+          "s": 0.12
+        },
+        {
+          "day": 120,
+          "s": 0.12
+        },
+        {
+          "day": 250,
+          "s": 0.04
+        },
+        {
+          "day": 500,
+          "s": 0.04
+        }
+      ]
+    },
+    "2026-11-27": {
+      "episodes": 25,
+      "resolved": 25,
+      "censored": 0,
+      "median": 5,
+      "max_quote": 537,
+      "spell_2022": {
+        "entry": "2022-07-06",
+        "end": "2024-08-27",
+        "quote_intervals": 537,
+        "event": true,
+        "calendar_days": 783
+      },
+      "events": [
+        {
+          "entry": "1990-03-08",
+          "end": "1990-03-30",
+          "quote_intervals": 16,
+          "event": true,
+          "calendar_days": 22
+        },
+        {
+          "entry": "1998-05-26",
+          "end": "1998-05-27",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "1998-06-09",
+          "end": "1998-06-12",
+          "quote_intervals": 3,
+          "event": true,
+          "calendar_days": 3
+        },
+        {
+          "entry": "1998-06-15",
+          "end": "1998-07-10",
+          "quote_intervals": 18,
+          "event": true,
+          "calendar_days": 25
+        },
+        {
+          "entry": "1998-07-21",
+          "end": "1998-07-28",
+          "quote_intervals": 5,
+          "event": true,
+          "calendar_days": 7
+        },
+        {
+          "entry": "2000-02-02",
+          "end": "2000-02-10",
+          "quote_intervals": 6,
+          "event": true,
+          "calendar_days": 8
+        },
+        {
+          "entry": "2000-02-11",
+          "end": "2000-12-27",
+          "quote_intervals": 220,
+          "event": true,
+          "calendar_days": 320
+        },
+        {
+          "entry": "2000-12-28",
+          "end": "2000-12-29",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2005-12-27",
+          "end": "2005-12-28",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2005-12-29",
+          "end": "2006-01-03",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 5
+        },
+        {
+          "entry": "2006-01-31",
+          "end": "2006-03-08",
+          "quote_intervals": 25,
+          "event": true,
+          "calendar_days": 36
+        },
+        {
+          "entry": "2006-03-21",
+          "end": "2006-03-30",
+          "quote_intervals": 7,
+          "event": true,
+          "calendar_days": 9
+        },
+        {
+          "entry": "2006-06-08",
+          "end": "2006-06-29",
+          "quote_intervals": 15,
+          "event": true,
+          "calendar_days": 21
+        },
+        {
+          "entry": "2006-06-30",
+          "end": "2006-07-27",
+          "quote_intervals": 18,
+          "event": true,
+          "calendar_days": 27
+        },
+        {
+          "entry": "2006-08-02",
+          "end": "2006-08-04",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 2
+        },
+        {
+          "entry": "2006-08-07",
+          "end": "2006-08-08",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2006-08-14",
+          "end": "2006-08-16",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 2
+        },
+        {
+          "entry": "2006-08-17",
+          "end": "2007-03-21",
+          "quote_intervals": 147,
+          "event": true,
+          "calendar_days": 216
+        },
+        {
+          "entry": "2007-05-03",
+          "end": "2007-05-22",
+          "quote_intervals": 13,
+          "event": true,
+          "calendar_days": 19
+        },
+        {
+          "entry": "2007-05-30",
+          "end": "2007-06-06",
+          "quote_intervals": 5,
+          "event": true,
+          "calendar_days": 7
+        },
+        {
+          "entry": "2019-08-27",
+          "end": "2019-08-30",
+          "quote_intervals": 3,
+          "event": true,
+          "calendar_days": 3
+        },
+        {
+          "entry": "2022-04-01",
+          "end": "2022-04-05",
+          "quote_intervals": 2,
+          "event": true,
+          "calendar_days": 4
+        },
+        {
+          "entry": "2022-07-06",
+          "end": "2024-08-27",
+          "quote_intervals": 537,
+          "event": true,
+          "calendar_days": 783
+        },
+        {
+          "entry": "2024-09-03",
+          "end": "2024-09-04",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        },
+        {
+          "entry": "2024-09-05",
+          "end": "2024-09-06",
+          "quote_intervals": 1,
+          "event": true,
+          "calendar_days": 1
+        }
+      ],
+      "estimates": [
+        {
+          "day": 5,
+          "s": 0.44
+        },
+        {
+          "day": 20,
+          "s": 0.16
+        },
+        {
+          "day": 60,
+          "s": 0.12
+        },
+        {
+          "day": 120,
+          "s": 0.12
+        },
+        {
+          "day": 250,
+          "s": 0.04
+        },
+        {
+          "day": 500,
+          "s": 0.04
+        }
+      ]
+    }
+  },
+  "input_sha256": {
+    "monthly_csv.source": "7f13510c779aeae07d403533df82a6200aa0bd7c40b63cab979bf5fd752b2dc8",
+    "all.source": "258a594eb64e9d21d9e8574b0b8580b0a5230dce56bb284ec6aa49a9a260897f",
+    "rates.source": "48c2f8627e67314945c2cd7fc0e8b930ba49d32c0145196be5eb7f7ff56b5b8c",
+    "month.source": "ca99f1e46e29249484acbdb1cbf60145fb15ac673d0e9e1deedd658ef49d27b7",
+    "2023.source": "b2359d08f77146af507f70a803d664d7f88c50ae803ce01d5008a72c9079b92a",
+    "2025.source": "2e7fefe8c664745e204e56dac22596542f685560fd606810f58136c0bfab1bf4",
+    "2024.source": "35e0457d8a6149305a35c0f02df0c1ef291ce134c1e7f9615acc78da9ee41c85",
+    "2026.source": "9e001161ac6b994da31d322fe1d2e98a47520899cd8051e961417c97e256427d",
+    "fred.source": "03f7419f799356a21df6b497034ef7587455d9dee007230858ba5ca78de894d0"
+  }
+}

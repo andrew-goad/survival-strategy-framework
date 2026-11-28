@@ -1,0 +1,14 @@
+{
+  "n": 19,
+  "events": 18,
+  "censored": 1,
+  "horizon": 133,
+  "survival_at_horizon": 0.10526315789473684,
+  "median_days": 133,
+  "full_events": 19,
+  "freeze": "2023-09-30",
+  "reveal": "2024-03-14",
+  "last_wait_freeze_days": 135,
+  "last_wait_reveal_days": 301,
+  "normalized_dates_sha256": "83031f3d72df4d6316e6fc8006db5a641bf287a2c99e6f28690b3c1f7ba8afe1"
+}

@@ -1,0 +1,11 @@
+ticket_id,work_date,status
+T01,2025-03-01,opened
+T01,2025-03-05,open
+T01,2025-03-11,resolved
+T02,2025-03-17,opened
+T02,2025-03-31,open
+T03,2025-03-10,opened
+T03,2025-03-16,open
+T04,2025-03-21,opened
+T04,2025-03-31,open
+T04,2025-04-02,resolved

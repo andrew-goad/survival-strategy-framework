@@ -1,0 +1,41 @@
+.case-figure { margin: 1.6rem 0 2.2rem; padding: clamp(.95rem,3vw,2rem); background: #fff; border: 1px solid #bacbd3; border-radius: 6px; color: #18394e; }
+.case-figure h3 { margin: 0 0 .45rem; }
+.case-intro { max-width: 68ch; margin: 0 0 1rem; color: #3c5562; }
+.case-legend { display: flex; flex-wrap: wrap; gap: .4rem 1.35rem; margin: .8rem 0 .6rem; color: #314f60; font-size: .9rem; }
+.case-legend span { display: inline-flex; align-items: center; gap: .45rem; }
+.case-key-on::before, .case-key-off::before { content: ""; display: inline-block; width: 1.4rem; border-top: 3px solid #245e91; }
+.case-key-off::before { border-top: 3px dashed #ae4d21; }
+.case-observed-plot svg { width: 100%; height: auto; display: block; }
+.case-observed-plot { min-width: 0; }
+.case-axis-grid { stroke: #d7e2e6; stroke-width: 1; }
+.case-guide { stroke: #5c717d; stroke-dasharray: 3 4; }
+.case-tick { fill: #395360; font: 13px system-ui, sans-serif; }
+.case-axis-label { margin: -.1rem 0 .8rem; text-align: center; font-size: .85rem; color: #395360; }
+.case-horizons { display: flex; flex-wrap: wrap; gap: .4rem; }
+.case-horizons button { min-height: 44px; }
+.case-interpretation { margin: .85rem 0 1rem; font-weight: 560; }
+table.case-risk { table-layout: fixed; width: 100%; margin: 1.2rem 0 .75rem; font-size: .9rem; }
+.case-risk caption { text-align: left; font-weight: 650; padding: 0 0 .4rem; }
+table.case-risk td, table.case-risk th { white-space: normal; text-align: right; padding: .4rem; }
+table.case-risk th:first-child { width: 35%; text-align: left; }
+.case-figure figcaption { max-width: 80ch; margin-top: 1rem; font-size: .9rem; color: #49616a; }
+.case-key-observed::before, .case-key-predicted::before { content: ""; width: .75rem; height: .75rem; box-sizing: border-box; }
+.case-key-observed::before { background: #163c52; border-radius: 50%; }
+.case-key-predicted::before { border: 2px solid #ad4a1f; transform: rotate(45deg); }
+.case-gap-plot { max-width: 51rem; }
+.case-gap-row { padding: .55rem 0 .35rem; }
+.case-gap-names { display: flex; justify-content: space-between; gap: .65rem; align-items: baseline; font-size: .92rem; }
+.case-gap-names span { font-variant-numeric: tabular-nums; color: #80502f; }
+.case-gap-track { position: relative; height: 20px; margin-top: .08rem; }
+.case-gap-track::before, .case-gap-span { position: absolute; top: 50%; transform: translateY(-50%); }
+.case-gap-track::before { content: ""; left: 0; right: 0; height: 1px; background: #b6c8cf; }
+.case-gap-span { left: var(--from); width: var(--length); height: 4px; background: #c98b65; }
+.case-gap-observed, .case-gap-estimate { position: absolute; top: 50%; width: 12px; height: 12px; }
+.case-gap-observed { left: var(--actual); transform: translate(-50%, -50%); background: #163c52; border-radius: 50%; }
+.case-gap-estimate { left: var(--predicted); transform: translate(-50%, -50%) rotate(45deg); border: 2px solid #ad4a1f; background: #fff; }
+.case-gap-scale { display: flex; justify-content: space-between; color: #49616a; font-size: .82rem; }
+@media (max-width: 450px) {
+  table.case-risk td, table.case-risk th { padding: .32rem .12rem; font-size: .79rem; }
+  .case-legend { gap: .35rem .85rem; }
+  .case-horizons button { font-size: .85rem; padding: .42rem .55rem; }
+}

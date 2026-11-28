@@ -1,0 +1,149 @@
+{
+  "features": [
+    "log_remaining_pace_days",
+    "recent_remittance_trend",
+    "sales_variability"
+  ],
+  "holdout": {
+    "60": {
+      "by_scenario": {
+        "BASELINE": {
+          "mean_calibrated_pace_prediction": 0.559884,
+          "mean_expanded_prediction": 0.559077,
+          "observed_payoff": 0.472,
+          "paths": 250
+        },
+        "RECESSION_ENERGY": {
+          "mean_calibrated_pace_prediction": 0.646381,
+          "mean_expanded_prediction": 0.603566,
+          "observed_payoff": 0.584416,
+          "paths": 77
+        }
+      },
+      "expanded_minus_calibrated_pace_brier": 0.005189,
+      "expanded_minus_calibrated_pace_brier_95pct_merchant_bootstrap": [
+        -0.014166,
+        0.022716
+      ],
+      "expanded_minus_pace_brier": -0.039742,
+      "expanded_minus_pace_brier_95pct_merchant_bootstrap": [
+        -0.052359,
+        -0.028926
+      ],
+      "fully_observed_n": 327,
+      "models": {
+        "calibrated_pace": {
+          "brier": 0.078603,
+          "mean_predicted_payoff": 0.580252
+        },
+        "pace_cox": {
+          "brier": 0.123534,
+          "mean_predicted_payoff": 0.594654
+        },
+        "pace_trend_variability_cox": {
+          "brier": 0.083791,
+          "mean_predicted_payoff": 0.569553
+        },
+        "training_km": {
+          "brier": 0.25,
+          "mean_predicted_payoff": 0.5
+        }
+      },
+      "observed_paid": 163,
+      "observed_payoff": 0.498471
+    },
+    "90": {
+      "by_scenario": {
+        "BASELINE": {
+          "mean_calibrated_pace_prediction": 0.84857,
+          "mean_expanded_prediction": 0.860035,
+          "observed_payoff": 0.768,
+          "paths": 250
+        },
+        "RECESSION_ENERGY": {
+          "mean_calibrated_pace_prediction": 0.883142,
+          "mean_expanded_prediction": 0.88944,
+          "observed_payoff": 0.818182,
+          "paths": 77
+        }
+      },
+      "expanded_minus_calibrated_pace_brier": 0.000277,
+      "expanded_minus_calibrated_pace_brier_95pct_merchant_bootstrap": [
+        -0.010139,
+        0.010118
+      ],
+      "expanded_minus_pace_brier": -0.054962,
+      "expanded_minus_pace_brier_95pct_merchant_bootstrap": [
+        -0.071996,
+        -0.039325
+      ],
+      "fully_observed_n": 327,
+      "models": {
+        "calibrated_pace": {
+          "brier": 0.092136,
+          "mean_predicted_payoff": 0.85671
+        },
+        "pace_cox": {
+          "brier": 0.147375,
+          "mean_predicted_payoff": 0.86959
+        },
+        "pace_trend_variability_cox": {
+          "brier": 0.092413,
+          "mean_predicted_payoff": 0.866959
+        },
+        "training_km": {
+          "brier": 0.176628,
+          "mean_predicted_payoff": 0.85
+        }
+      },
+      "observed_paid": 255,
+      "observed_payoff": 0.779817
+    }
+  },
+  "holdout_study": "2500 AWS PowerShell",
+  "inputs": {
+    "2500 AWS PowerShell": {
+      "already_paid_by_day30": 102,
+      "censored_day120_among_eligible": 29,
+      "daily_csv_sha256": "72b3acc529923ebf06647f05471fbfb8b94852ba4d255a466004b7cd39a7c6ea",
+      "eligible_merchants": 250,
+      "eligible_paths": 327,
+      "eligible_paths_by_scenario": {
+        "BASELINE": 250,
+        "RECESSION_ENERGY": 77
+      },
+      "funded_merchants": 329,
+      "funded_paths": 429,
+      "observed_calendar_dates": [
+        "2026-07-26",
+        "2026-11-22"
+      ],
+      "paid_by_day120_among_eligible": 298,
+      "raw_path_days": 51480
+    },
+    "750 Local DBeaver": {
+      "already_paid_by_day30": 30,
+      "censored_day120_among_eligible": 4,
+      "daily_csv_sha256": "6af0e3adc50ff7ea4b1dbd6288816dfa9ffe78b232a5e729ce01e981e0d8a307",
+      "eligible_merchants": 82,
+      "eligible_paths": 100,
+      "eligible_paths_by_scenario": {
+        "BASELINE": 82,
+        "RECESSION_ENERGY": 18
+      },
+      "funded_merchants": 103,
+      "funded_paths": 130,
+      "observed_calendar_dates": [
+        "2026-07-26",
+        "2026-11-22"
+      ],
+      "paid_by_day120_among_eligible": 96,
+      "raw_path_days": 15600
+    }
+  },
+  "landmark_day": 30,
+  "scope": "Private aggregate feasibility study of synthetic advances",
+  "train_eval_merchant_overlap": 0,
+  "train_study": "750 Local DBeaver",
+  "version": 1
+}

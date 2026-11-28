@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Default 12-device sample at day 30 matched fractional KM 11/18 and pre-exit denominator 6",
+    "Default full event-table displays tie at day 18",
+    "PowerShell-compatible Python CLI consumes downloaded sample JSON/CSV and gives same S(30)",
+    "Studio fits narrow screen",
+    "Horizon beyond support displays unavailable",
+    "Custom quoted CSV with quoted newline, BOM and event/censor tie yields S(1) 75%",
+    "Custom CSV and contract replay in Python with exact count/curve",
+    "Duplicate ID rejected with prior preview and downloads invalidated",
+    "Unsupported event rejected",
+    "Zero follow-up rejected",
+    "Teaching sample resets inputs, result, and download state"
+  ]
+}

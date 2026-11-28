@@ -1,0 +1,31 @@
+{
+  "requestedThrough": "2026-11-27",
+  "lastIncluded": "2026-11-27",
+  "snapshotSha256": "f104df09ce825c2b1ef9d46ab8b0b6f761fc611e9bd96a01093ba0f4b4842e85",
+  "sources": [
+    {
+      "file": "official.csv",
+      "url": "https://home.treasury.gov/system/files/276/yield-curve-rates-1990-2024.csv",
+      "sha256": "258a594eb64e9d21d9e8574b0b8580b0a5230dce56bb284ec6aa49a9a260897f",
+      "sourceRows": 8757,
+      "first": "1990-01-02",
+      "last": "2024-12-31"
+    },
+    {
+      "file": "2025.xml",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2025",
+      "sha256": "2e7fefe8c664745e204e56dac22596542f685560fd606810f58136c0bfab1bf4",
+      "sourceRows": 249,
+      "first": "2025-01-02",
+      "last": "2025-12-31"
+    },
+    {
+      "file": "2026.xml",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "sha256": "9e001161ac6b994da31d322fe1d2e98a47520899cd8051e961417c97e256427d",
+      "sourceRows": 227,
+      "first": "2026-01-02",
+      "last": "2026-11-27"
+    }
+  ]
+}

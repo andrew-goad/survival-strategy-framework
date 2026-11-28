@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepare your inputs · Survival Strategy Framework</title>
+<meta name="description" content="Follow four support tickets from a dated log into a spreadsheet. See how to record an unfinished case, draw a curve and prepare your own file.">
+<link rel="stylesheet" href="showcase.css"><link rel="stylesheet" href="input-guide.css"><script src="input-guide.js" defer></script>
+</head><body class="ig-page" id="guide-top">
+<a class="skip" href="#guide-main">Skip to the input guide</a>
+<header class="portfolio-bar"><div class="portfolio-row">
+<a class="portfolio-brand" href="index.html"><span class="portfolio-monogram" aria-hidden="true">AG</span>Andrew R. Goad<span class="portfolio-project">Survival Strategy Framework</span></a>
+<details class="portfolio-contents" id="ig-menu"><summary>Contents</summary><nav aria-label="Input guide contents">
+<a href="#example">Build a record</a><a href="#columns">Required fields</a><a href="#fit">Inputs for a forecast</a><a href="#download">Downloads and templates</a><a href="index.html#apply">Open the workbench</a><a href="index.html#opening">Framework overview</a></nav></details>
+</div></header>
+<main id="guide-main">
+<div class="ig-hero"><div class="wrap"><p class="eyebrow">Survival Strategy Framework · Input guide</p><h1>Turn a ticket log into a study.</h1>
+<p>A help desk wants to know how long tickets stay open. Even a ticket that is still open tells you something. Here’s how to turn its updates into one row you can use.</p>
+<div class="actions"><a class="button primary" href="#example">Build a record</a><a class="ig-light-link" href="#download">Get the example files</a></div></div></div>
+<section class="ig-section" id="example"><div class="wrap">
+<div class="ig-intro"><p class="eyebrow">A worked example · Synthetic help desk</p><h2>When will a ticket be resolved?</h2><p>Each ticket starts its own clock on the day it opens. Read the log until it first closes or you reach the last day someone confirmed it was open. For this study, use updates through <strong>March 31, 2025</strong>.</p></div>
+<div class="ig-demo">
+<div class="ig-source-list"><h3>Choose a ticket</h3><p>Watch how the dates change the two numbers you enter.</p>
+<label for="ig-ticket">Ticket history</label><select id="ig-ticket">
+<option value="T01">T01 · Closed on March 11</option><option value="T02">T02 · Still open on March 31</option>
+<option value="T03">T03 · Updates stopped early</option><option value="T04">T04 · Closed in April</option></select>
+<p class="ig-reason" id="ig-reason">T01 opened March 1 and reached its first resolution March 11.</p></div>
+<div class="ig-record" aria-live="polite" aria-atomic="true">
+<p class="ig-label">Observed history</p><div class="ig-clock"><div><small>Opened</small><strong id="ig-start">Mar 1</strong></div><div class="ig-line" aria-hidden="true"></div><div><small id="ig-end-kind">First resolution</small><strong id="ig-stop">Mar 11</strong></div></div>
+<p class="ig-label">One row in the CSV</p><table class="ig-row-table"><thead><tr><th>ticket_id</th><th>elapsed_days</th><th>resolved</th></tr></thead>
+<tbody><tr><td id="ig-id">T01</td><td id="ig-duration">10</td><td id="ig-event">1</td></tr></tbody></table>
+<p id="ig-reading">Enter 10 days and a 1 because the log shows the ticket closed.</p></div></div>
+<details class="ig-details"><summary>See all four records and check the estimate</summary>
+<div class="ig-table-scroll" role="region" aria-label="Four subject histories" tabindex="0"><table><caption>Source observations in March 2025 and the resulting study fields</caption>
+<thead><tr><th>Ticket</th><th>Opened</th><th>Last update we can use</th><th>Days</th><th>Event</th></tr></thead><tbody>
+<tr><th>T01</th><td>Mar 1</td><td>Resolved Mar 11</td><td>10</td><td>1</td></tr>
+<tr><th>T02</th><td>Mar 17</td><td>Open Mar 31</td><td>14</td><td>0</td></tr>
+<tr><th>T03</th><td>Mar 10</td><td>Open Mar 16</td><td>6</td><td>0</td></tr>
+<tr><th>T04</th><td>Mar 21</td><td>Open Mar 31</td><td>10</td><td>0</td></tr></tbody></table></div>
+<p>T03 was last seen open on day 6. That leaves three tickets we can still follow at the start of day 10. One closes that day. A second is still open at its last update, so it counts in the three for day 10. The estimated chance of still being open after day 10 is <strong>2/3</strong>. The chance of closing by then is <strong>1/3</strong>.</p></details>
+</div></section>
+<section id="columns" class="ig-section ig-wash"><div class="wrap">
+<div class="ig-intro"><p class="eyebrow">Shape of the CSV</p><h2>What goes in each row?</h2><p>A ticket can have dozens of updates. Your study file needs one row per ticket and three columns. Keep your own column names and select them in the workbench.</p></div>
+<dl class="ig-fields">
+<div><dt>Subject ID <code>ticket_id</code></dt><dd>Give every ticket its own ID. Use the same idea for a customer, a machine or anything else you follow.</dd></div>
+<div><dt>Elapsed time <code>elapsed_days</code></dt><dd>Subtract the opening date from the closing date. If the ticket was still open, use its last confirmed open date. Enter a number greater than zero and use the same unit for all rows.</dd></div>
+<div><dt>Did it happen? <code>resolved</code></dt><dd>Enter <strong>1</strong> if you saw the ticket close. Enter <strong>0</strong> if it was still open when its updates stopped. This second case is called <em>censored</em>. Check the log before coding a missing outcome.</dd></div>
+</dl>
+<details class="ig-details"><summary>What if my source has a row for every update?</summary><p>Sort updates by ticket ID and date. Keep the opening date and the first closing date you could see by March 31. If the ticket had yet to close, keep its last confirmed open date. T04 closed on April 2. In the March file it still gets a 0.</p><a href="../../labs/your_question/input-example/ticket-history.csv" download>Download the dated source history</a></details>
+</div></section>
+<section class="ig-section" id="fit"><div class="wrap"><div class="ig-intro"><p class="eyebrow">For a forecast</p><h2>What was known at the start?</h2><p>To draw a curve, the three columns above are enough. To predict which tickets may take longer, add numbers the team knew when the ticket opened. These starting measurements are called predictors.</p></div>
+<div class="ig-two"><article><h3>Available when the ticket opens</h3><p>Suppose the team already had 18 tickets in its queue. That number can help forecast the wait because it was on the screen the day this ticket arrived.</p></article>
+<article><h3>Information learned later</h3><p>Suppose the ticket later needed three escalations. Feeding that number to the model would give it a clue the team never had on opening day. That can make a forecast look better in testing than it will be at work.</p></article></div>
+<details class="ig-details"><summary>When does the study need a different design?</summary>
+<p>If hard tickets routinely disappear from the log, the tickets left on screen can make the wait look shorter than it really is. If a customer can cancel a request before the team resolves it, cancellation is a separate possible ending. A competing-risks analysis can count both endings.</p>
+<p>Use hours or minutes if tickets open and close on the same day and the log records those times. A different study design is needed if you first see tickets after they have already been open for a while, only know a range of possible closing dates, or want to count repeated closures.</p></details>
+</div></section>
+<section class="ig-section ig-files" id="download"><div class="wrap"><div class="ig-intro"><p class="eyebrow">Use your own data</p><h2>Start from a working file.</h2><p>Save your spreadsheet as a UTF-8 CSV with a header row. The workbench reads it in your browser. Keep the CSV and its small settings file together so someone else can repeat the study. Use anonymous ticket IDs before sharing.</p></div>
+<div class="ig-downloads">
+<article><h3>Learn the three core fields</h3><p>Open the four-ticket CSV to see the finished rows. For your own study, fill in the blank template. The question file records what starts the clock, what you count as an event, when tracking stops and the time you want to check.</p><div><a href="../../labs/your_question/input-example/tickets.csv" download>Four-ticket CSV</a> · <a href="../../labs/your_question/input-example/question.json" download>Ticket question JSON</a> · <a href="../../labs/your_question/input-example/blank-template.csv" download>Blank template</a></div></article>
+<article><h3>Try a forecast on 180 devices</h3><p>The device example asks whether a machine will keep running through day 30. It records the device’s age and its starting load at installation. Kaplan–Meier, Cox, Weibull AFT and random survival forest each predict for the same devices left out of training. See which forecast came closest.</p><div><a href="../../labs/your_question/equipment.csv" download>Device CSV with predictors</a> · <a href="../../labs/your_question/question.json" download>Device question JSON</a> · <a href="index.html#portable-models">Compare all four forecasts</a></div></article>
+</div><div class="actions"><a class="button primary" href="index.html#apply">Open the CSV workbench</a><a href="../../labs/your_question/INPUT_GUIDE.md">Python example and field guide</a></div>
+<p>Want to use a forecast to choose whom to help? A retention team can call just 250 customers. <a href="index.html#pilot">Choose the contact list</a>.</p>
+</div></section></main><footer><div class="wrap footer-inner"><span>Andrew R. Goad · Survival Strategy Framework</span><a href="index.html">Framework home</a></div></footer></body></html>

@@ -1,0 +1,78 @@
+{
+  "publisher": "ESPN",
+  "date_basis": "US Eastern game date",
+  "scoreboards": [
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20151126",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20161124",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20171123",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20181122",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20191128",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20201126",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20211125",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20221124",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20231123",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20241128",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20251127",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261126"
+  ],
+  "game_summaries": [
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=400791507",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=400791509",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=400791510",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=400874495",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=400874499",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=400874502",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=400951569",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=400951573",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=400951577",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401030905",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401030925",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401030923",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401128015",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401128017",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401128022",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401220287",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401220244",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401326494",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401326495",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401326496",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401437857",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401437858",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401437859",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401547552",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401547551",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401547553",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401671492",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401671779",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401671798",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401772891",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401772694",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401772930",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873081",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873080",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873082"
+  ],
+  "independent_sources": [
+    {
+      "label": "NFL · 2026 Thanksgiving final scores",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-12"
+    },
+    {
+      "label": "NFL · Chiefs–Bills official gamebook",
+      "url": "https://static.www.nfl.com/image/upload/v1795753954/gamecenter/abbf321b-4feb-11f1-abca-2c54536568a9.pdf"
+    },
+    {
+      "label": "Buffalo Bills · scoring summary",
+      "url": "https://www.buffalobills.com/game-day/2026/reg-week12/chiefs-at-bills/scoring-summary"
+    },
+    {
+      "label": "ESPN · quarter scores and scoring clock",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873082"
+    },
+    {
+      "label": "NFL · rulebook, Rule 4",
+      "url": "https://operations.nfl.com/the-rules/nfl-rulebook/"
+    }
+  ],
+  "normalized_facts_sha256": "1336c894a8d3f303f3007e2f858a03c97b0cda0055c85cb0fe8144fcb9968571"
+}

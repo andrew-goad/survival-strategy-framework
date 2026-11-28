@@ -1,0 +1,16 @@
+{
+  "episodes_2023.csv": 23,
+  "episodes.csv": 25,
+  "all_paired_yields": 9232,
+  "november_27_latest": {
+    "date": "2026-11-27",
+    "two_year": "4.69",
+    "ten_year": "4.94",
+    "spread_bp": 25
+  },
+  "episode_inputs_sha256": {
+    "daily_rates.csv": "f104df09ce825c2b1ef9d46ab8b0b6f761fc611e9bd96a01093ba0f4b4842e85",
+    "episodes_2023.csv": "0baf147ff6a14aa1bd7a9d970ee8787ee1148d52b7635d4ff14cd1c3ca023f5f",
+    "episodes.csv": "982e05a2f811bcc18153d2dccabb9b605d4103e56fb9b6048d22e64dce998c3b"
+  }
+}

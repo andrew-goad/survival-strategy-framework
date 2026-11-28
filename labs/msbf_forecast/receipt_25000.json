@@ -1,0 +1,161 @@
+{
+  "features": [
+    "log_remaining_pace_days",
+    "recent_remittance_trend",
+    "sales_variability"
+  ],
+  "holdout": {
+    "60": {
+      "by_scenario": {
+        "BASELINE": {
+          "mean_calibrated_pace_prediction": 0.574724,
+          "mean_expanded_prediction": 0.565425,
+          "observed_payoff": 0.477679,
+          "paths": 2464
+        },
+        "RECESSION_ENERGY": {
+          "mean_calibrated_pace_prediction": 0.658296,
+          "mean_expanded_prediction": 0.6269,
+          "observed_payoff": 0.575758,
+          "paths": 693
+        }
+      },
+      "expanded_minus_calibrated_pace_brier": 0.014777,
+      "expanded_minus_calibrated_pace_brier_95pct_merchant_bootstrap": [
+        0.0088,
+        0.020566
+      ],
+      "expanded_minus_pace_brier": -0.032965,
+      "expanded_minus_pace_brier_95pct_merchant_bootstrap": [
+        -0.036425,
+        -0.029633
+      ],
+      "fully_observed_n": 3157,
+      "models": {
+        "calibrated_pace": {
+          "brier": 0.073307,
+          "mean_predicted_payoff": 0.593069
+        },
+        "pace_cox": {
+          "brier": 0.12105,
+          "mean_predicted_payoff": 0.605448
+        },
+        "pace_trend_variability_cox": {
+          "brier": 0.088085,
+          "mean_predicted_payoff": 0.578919
+        },
+        "training_km": {
+          "brier": 0.25,
+          "mean_predicted_payoff": 0.5
+        }
+      },
+      "observed_paid": 1576,
+      "observed_payoff": 0.499208
+    },
+    "90": {
+      "by_scenario": {
+        "BASELINE": {
+          "mean_calibrated_pace_prediction": 0.866568,
+          "mean_expanded_prediction": 0.873954,
+          "observed_payoff": 0.789773,
+          "paths": 2464
+        },
+        "RECESSION_ENERGY": {
+          "mean_calibrated_pace_prediction": 0.905662,
+          "mean_expanded_prediction": 0.910658,
+          "observed_payoff": 0.832612,
+          "paths": 693
+        }
+      },
+      "expanded_minus_calibrated_pace_brier": 0.007333,
+      "expanded_minus_calibrated_pace_brier_95pct_merchant_bootstrap": [
+        0.003685,
+        0.010914
+      ],
+      "expanded_minus_pace_brier": -0.035802,
+      "expanded_minus_pace_brier_95pct_merchant_bootstrap": [
+        -0.040568,
+        -0.031398
+      ],
+      "fully_observed_n": 3157,
+      "models": {
+        "calibrated_pace": {
+          "brier": 0.075736,
+          "mean_predicted_payoff": 0.87515
+        },
+        "pace_cox": {
+          "brier": 0.118871,
+          "mean_predicted_payoff": 0.885572
+        },
+        "pace_trend_variability_cox": {
+          "brier": 0.083068,
+          "mean_predicted_payoff": 0.882011
+        },
+        "training_km": {
+          "brier": 0.163076,
+          "mean_predicted_payoff": 0.85
+        }
+      },
+      "observed_paid": 2523,
+      "observed_payoff": 0.799176
+    }
+  },
+  "holdout_study": "25000 AWS GUI",
+  "inputs": {
+    "25000 AWS GUI": {
+      "already_paid_by_day30": 1185,
+      "censored_day120_among_eligible": 219,
+      "daily_csv_sha256": "55cb4b80440ce6d6586e8b871057d313f71623cbced750cfc01845ff92083355",
+      "eligible_merchants": 2464,
+      "eligible_paths": 3157,
+      "eligible_paths_by_scenario": {
+        "BASELINE": 2464,
+        "RECESSION_ENERGY": 693
+      },
+      "funded_merchants": 3337,
+      "funded_paths": 4342,
+      "observed_calendar_dates": [
+        "2026-07-26",
+        "2026-11-22"
+      ],
+      "paid_by_day120_among_eligible": 2938,
+      "raw_path_days": 521040
+    },
+    "750 Local DBeaver": {
+      "already_paid_by_day30": 30,
+      "censored_day120_among_eligible": 4,
+      "daily_csv_sha256": "6af0e3adc50ff7ea4b1dbd6288816dfa9ffe78b232a5e729ce01e981e0d8a307",
+      "eligible_merchants": 82,
+      "eligible_paths": 100,
+      "eligible_paths_by_scenario": {
+        "BASELINE": 82,
+        "RECESSION_ENERGY": 18
+      },
+      "funded_merchants": 103,
+      "funded_paths": 130,
+      "observed_calendar_dates": [
+        "2026-07-26",
+        "2026-11-22"
+      ],
+      "paid_by_day120_among_eligible": 96,
+      "raw_path_days": 15600
+    }
+  },
+  "landmark_day": 30,
+  "public_day120_contractual_receivable_sha256": "cac56271aff85d1c6c73d9082346c1533335902b48e331b3c73c56940ae06d1f",
+  "public_endpoint_balance_reconciliation": {
+    "BASELINE": {
+      "paths": 3337,
+      "positive_receivables": 176
+    },
+    "RECESSION_ENERGY": {
+      "paths": 1005,
+      "positive_receivables": 43
+    }
+  },
+  "scope": "Second independent synthetic population, same simulator family",
+  "source_campaign_authority": "CANDIDATE_ONLY_PENDING_INDEPENDENT_AUDIT",
+  "train_eval_merchant_overlap": 0,
+  "train_study": "750 Local DBeaver",
+  "version": 1
+}

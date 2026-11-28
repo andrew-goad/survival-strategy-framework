@@ -1,0 +1,150 @@
+{
+  "execution": "Node.js exercises the actual UI script using a small in-memory document, without a browser.",
+  "case_actions": 16,
+  "results": [
+    {
+      "buyer": 1,
+      "action": "lock",
+      "weeks": 1,
+      "title": "The rate missed your target. Waiting still saved about $34 a month.",
+      "explanation": "On Sep 12, the last published rate before your deadline was 6.20%. That reading stayed above 6.10%. Your lock kept the starting rate of 6.35%.",
+      "locked": "$2,178",
+      "waited": "$2,144"
+    },
+    {
+      "buyer": 1,
+      "action": "wait",
+      "weeks": 1,
+      "title": "The rate missed your target. Waiting still saved about $34 a month.",
+      "explanation": "On Sep 12, the last published rate before your deadline was 6.20%. That reading stayed above 6.10%. The waiting rule takes the 6.20% rate.",
+      "locked": "$2,178",
+      "waited": "$2,144"
+    },
+    {
+      "buyer": 2,
+      "action": "lock",
+      "weeks": 1,
+      "title": "The rate missed your target. Waiting still saved about $2 a month.",
+      "explanation": "On Sep 26, the last published rate before your deadline was 6.08%. That reading stayed above 5.84%. Your lock kept the starting rate of 6.09%.",
+      "locked": "$2,119",
+      "waited": "$2,116"
+    },
+    {
+      "buyer": 2,
+      "action": "wait",
+      "weeks": 1,
+      "title": "The rate missed your target. Waiting still saved about $2 a month.",
+      "explanation": "On Sep 26, the last published rate before your deadline was 6.08%. That reading stayed above 5.84%. The waiting rule takes the 6.08% rate.",
+      "locked": "$2,119",
+      "waited": "$2,116"
+    },
+    {
+      "buyer": 1,
+      "action": "lock",
+      "weeks": 2,
+      "title": "The target arrived 2 weeks later.",
+      "explanation": "On Sep 19, the published rate reached 6.09%, crossing the 6.10% target. Your lock kept the starting rate of 6.35%.",
+      "locked": "$2,178",
+      "waited": "$2,119"
+    },
+    {
+      "buyer": 1,
+      "action": "wait",
+      "weeks": 2,
+      "title": "The target arrived 2 weeks later.",
+      "explanation": "On Sep 19, the published rate reached 6.09%, crossing the 6.10% target. The waiting rule takes the 6.09% rate.",
+      "locked": "$2,178",
+      "waited": "$2,119"
+    },
+    {
+      "buyer": 2,
+      "action": "lock",
+      "weeks": 2,
+      "title": "Time ran out before the target arrived.",
+      "explanation": "On Oct 3, the last published rate before your deadline was 6.12%. All 2 readings stayed above 5.84%. Your lock kept the starting rate of 6.09%.",
+      "locked": "$2,119",
+      "waited": "$2,126"
+    },
+    {
+      "buyer": 2,
+      "action": "wait",
+      "weeks": 2,
+      "title": "Time ran out before the target arrived.",
+      "explanation": "On Oct 3, the last published rate before your deadline was 6.12%. All 2 readings stayed above 5.84%. The waiting rule takes the 6.12% rate.",
+      "locked": "$2,119",
+      "waited": "$2,126"
+    },
+    {
+      "buyer": 1,
+      "action": "lock",
+      "weeks": 3,
+      "title": "The target arrived 2 weeks later.",
+      "explanation": "On Sep 19, the published rate reached 6.09%, crossing the 6.10% target. Your lock kept the starting rate of 6.35%.",
+      "locked": "$2,178",
+      "waited": "$2,119"
+    },
+    {
+      "buyer": 1,
+      "action": "wait",
+      "weeks": 3,
+      "title": "The target arrived 2 weeks later.",
+      "explanation": "On Sep 19, the published rate reached 6.09%, crossing the 6.10% target. The waiting rule takes the 6.09% rate.",
+      "locked": "$2,178",
+      "waited": "$2,119"
+    },
+    {
+      "buyer": 2,
+      "action": "lock",
+      "weeks": 3,
+      "title": "Time ran out before the target arrived.",
+      "explanation": "On Oct 10, the last published rate before your deadline was 6.32%. All 3 readings stayed above 5.84%. Your lock kept the starting rate of 6.09%.",
+      "locked": "$2,119",
+      "waited": "$2,171"
+    },
+    {
+      "buyer": 2,
+      "action": "wait",
+      "weeks": 3,
+      "title": "Time ran out before the target arrived.",
+      "explanation": "On Oct 10, the last published rate before your deadline was 6.32%. All 3 readings stayed above 5.84%. The waiting rule takes the 6.32% rate.",
+      "locked": "$2,119",
+      "waited": "$2,171"
+    },
+    {
+      "buyer": 1,
+      "action": "lock",
+      "weeks": 4,
+      "title": "The target arrived 2 weeks later.",
+      "explanation": "On Sep 19, the published rate reached 6.09%, crossing the 6.10% target. Your lock kept the starting rate of 6.35%.",
+      "locked": "$2,178",
+      "waited": "$2,119"
+    },
+    {
+      "buyer": 1,
+      "action": "wait",
+      "weeks": 4,
+      "title": "The target arrived 2 weeks later.",
+      "explanation": "On Sep 19, the published rate reached 6.09%, crossing the 6.10% target. The waiting rule takes the 6.09% rate.",
+      "locked": "$2,178",
+      "waited": "$2,119"
+    },
+    {
+      "buyer": 2,
+      "action": "lock",
+      "weeks": 4,
+      "title": "Time ran out before the target arrived.",
+      "explanation": "On Oct 17, the last published rate before your deadline was 6.44%. All 4 readings stayed above 5.84%. Your lock kept the starting rate of 6.09%.",
+      "locked": "$2,119",
+      "waited": "$2,198"
+    },
+    {
+      "buyer": 2,
+      "action": "wait",
+      "weeks": 4,
+      "title": "Time ran out before the target arrived.",
+      "explanation": "On Oct 17, the last published rate before your deadline was 6.44%. All 4 readings stayed above 5.84%. The waiting rule takes the 6.44% rate.",
+      "locked": "$2,119",
+      "waited": "$2,198"
+    }
+  ]
+}

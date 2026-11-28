@@ -1,0 +1,149 @@
+{
+  "provider": "nflverse / nflfastR",
+  "license": "CC BY 4.0",
+  "license_url": "https://github.com/nflverse/nflverse-data/blob/main/LICENSE.md",
+  "scope": "2015\u20132025 completed regular-season and postseason games; Q4 possession team tied or within eight points; positive regulation clock.",
+  "source_seasons": [
+    {
+      "season": 2015,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2015.csv.gz",
+      "sha256": "580e6102c66bc19f2cc277cf5e2cc0b72ca58eb92d461d550d96e8ef078d1b18",
+      "source_rows": 48122,
+      "games_in_feed": 267,
+      "decisions": 568,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 602,
+        "excluded_no_play": 33,
+        "incomplete_entry_or_zero_clock": 1
+      }
+    },
+    {
+      "season": 2016,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2016.csv.gz",
+      "sha256": "8b5e8f6bc927c6447e88a805b14b76c1ebf56c330e4fe62e10c2f29bed2d073c",
+      "source_rows": 47651,
+      "games_in_feed": 267,
+      "decisions": 545,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 585,
+        "excluded_no_play": 40
+      }
+    },
+    {
+      "season": 2017,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2017.csv.gz",
+      "sha256": "0a97654af637053b2f0dfa155b3a6a16becfaa9d50251699a0a2ee2e35af6373",
+      "source_rows": 47245,
+      "games_in_feed": 267,
+      "decisions": 550,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 587,
+        "excluded_no_play": 36,
+        "excluded_qb_kneel": 1
+      }
+    },
+    {
+      "season": 2018,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2018.csv.gz",
+      "sha256": "801e9fd85a3b4461d426da223880564b99e93bccbe806bf60a36b1704144df76",
+      "source_rows": 47109,
+      "games_in_feed": 267,
+      "decisions": 486,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 518,
+        "excluded_no_play": 31,
+        "excluded_qb_kneel": 1
+      }
+    },
+    {
+      "season": 2019,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2019.csv.gz",
+      "sha256": "7de40035cf58e24f2c6f033e6bfe45cb138f7ba515cf91f43edda4e6e04bc06c",
+      "source_rows": 47260,
+      "games_in_feed": 267,
+      "decisions": 525,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 571,
+        "excluded_no_play": 46
+      }
+    },
+    {
+      "season": 2020,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2020.csv.gz",
+      "sha256": "1157b84f894abca1dab801638db849e22a4f8e6750ed33178f32b4087da8301b",
+      "source_rows": 47705,
+      "games_in_feed": 269,
+      "decisions": 473,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 503,
+        "excluded_no_play": 29,
+        "excluded_qb_kneel": 1
+      }
+    },
+    {
+      "season": 2021,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2021.csv.gz",
+      "sha256": "ff3485d6a0e01a9c76f1bc0c023b8c7ef67c70e3be44308e11dc345229c4b889",
+      "source_rows": 49922,
+      "games_in_feed": 285,
+      "decisions": 467,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 521,
+        "excluded_no_play": 53,
+        "excluded_qb_kneel": 1
+      }
+    },
+    {
+      "season": 2022,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2022.csv.gz",
+      "sha256": "e225842814a3babb25204bce4c2c862162ff7b2e2466956cdafae87cfbe61303",
+      "source_rows": 49434,
+      "games_in_feed": 284,
+      "decisions": 609,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 657,
+        "excluded_no_play": 48
+      }
+    },
+    {
+      "season": 2023,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2023.csv.gz",
+      "sha256": "42cb00bd635e83876d636345988762bfc33bd157cfb5017768c71a9a180984d1",
+      "source_rows": 49665,
+      "games_in_feed": 285,
+      "decisions": 633,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 675,
+        "excluded_no_play": 40,
+        "excluded_qb_kneel": 2
+      }
+    },
+    {
+      "season": 2024,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2024.csv.gz",
+      "sha256": "f14daaaf5ee567080a324628a4536c4c7c094f0de40ec7fe315ddafc3861f22c",
+      "source_rows": 49492,
+      "games_in_feed": 285,
+      "decisions": 570,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 620,
+        "excluded_no_play": 50
+      }
+    },
+    {
+      "season": 2025,
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.csv.gz",
+      "sha256": "a518c6b8750cc671f6078e71aa7a44033b37b5ba02dbd714e5fc9faee782c758",
+      "source_rows": 48771,
+      "games_in_feed": 285,
+      "decisions": 586,
+      "scope_counts": {
+        "fourth_down_rows_within_eight": 633,
+        "excluded_no_play": 46,
+        "excluded_qb_kneel": 1
+      }
+    }
+  ],
+  "decisions_sha256": "abe263c6ff02d43fb5118421835e265a78ebd6605279f01c56fbfb1fcc4dcb40",
+  "n": 6012
+}

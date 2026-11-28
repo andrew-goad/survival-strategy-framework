@@ -1,0 +1,30 @@
+{
+  "broadcast_market": "U.S. ABC original airdate",
+  "source": "https://api.tvmaze.com/shows/67/episodes",
+  "adaptation": "TVmaze episode dates selected, paired and converted to elapsed days. This data adaptation and its derived data are available under CC BY-SA 4.0.",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "crosscheck": "https://en.wikipedia.org/wiki/List_of_Grey%27s_Anatomy_episodes",
+  "sources": [
+    {
+      "label": "TVmaze · Grey’s Anatomy episode airdates",
+      "url": "https://www.tvmaze.com/shows/67/greys-anatomy/episodes"
+    },
+    {
+      "label": "TVmaze data adaptation · CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "label": "ABC · May 2023 finale",
+      "url": "https://www.detpress.com/storage/uploads/1D/B4/1DB48052-E212-DC67-8BE9-88D620E92AFD/press-release-11-1298845.pdf"
+    },
+    {
+      "label": "ABC · November 2023 schedule announcement",
+      "url": "https://www.detpress.com/storage/uploads/72/AC/72AC5E10-27E4-FCA7-4BD6-5E1A26CCA996/press-release-11-1316902.pdf"
+    },
+    {
+      "label": "Disney · March 2024 season premiere",
+      "url": "https://thewaltdisneycompany.com/news/how-greys-anatomy-plans-to-keep-pulses-racing-in-season-20/"
+    }
+  ],
+  "normalized_dates_sha256": "83031f3d72df4d6316e6fc8006db5a641bf287a2c99e6f28690b3c1f7ba8afe1"
+}

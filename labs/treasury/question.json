@@ -1,0 +1,12 @@
+{
+  "question": "Once the observed 10-year Treasury par yield falls below the 2-year yield, how long until it is at least as high again?",
+  "entry": "First negative 10-year minus 2-year spread following a nonnegative paired Treasury quote.",
+  "event": "First subsequent paired daily quote at which the 10-year yield equals or exceeds the 2-year yield.",
+  "censor": "Observation ends at the 2026-11-27 cutoff while a spell is still open, or at the last paired quote before a source row missing either yield.",
+  "unit": "paired quote intervals",
+  "horizon": 20,
+  "id_col": "episode_id",
+  "duration_col": "elapsed_quotes",
+  "event_col": "ended",
+  "predictors": []
+}

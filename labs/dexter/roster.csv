@@ -1,0 +1,8 @@
+character_id,character,entry_status,final_status,season,episode,final_source,episode95_source
+DX01,Dexter Morgan,alive,alive,8,12,finale,penultimate
+DX02,Rita Bennett,alive,death,4,12,outcomes,outcomes
+DX03,Debra Morgan,alive,death,8,12,outcomes,penultimate
+DX04,James Doakes,alive,death,2,12,outcomes,outcomes
+DX05,Maria LaGuerta,alive,death,7,12,outcomes,outcomes
+DX06,Angel Batista,alive,alive,8,12,finale,penultimate
+DX07,Harry Morgan,prior_death,excluded,,,baseline,

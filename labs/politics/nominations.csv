@@ -1,0 +1,21 @@
+nomination_id,nominee,seat_predecessor,nomination_date,end_date,outcome
+PN586-97,"O'Connor, Sandra Day",Stewart,1981-08-19,1981-09-21,confirmed
+PN1184-99,"Rehnquist, William H.",Burger,1986-06-20,1986-09-17,confirmed
+PN1193-99,"Scalia, Antonin",Rehnquist,1986-06-24,1986-09-17,confirmed
+PN487-100,"Bork, Robert H.",Powell,1987-07-07,1987-10-23,rejected
+PN722-100,"Kennedy, Anthony M.",Powell,1987-11-30,1988-02-03,confirmed
+PN1414-101,"Souter, David H.",Brennan,1990-07-25,1990-10-02,confirmed
+PN456-102,"Thomas, Clarence",Marshall,1991-07-08,1991-10-15,confirmed
+PN422-103,"Ginsburg, Ruth Bader",White,1993-06-22,1993-08-03,confirmed
+PN1399-103,"Breyer, Stephen G.",Blackmun,1994-05-17,1994-07-29,confirmed
+PN786-109,"Roberts, John G., Jr.",O'Connor,2005-07-29,2005-09-06,withdrawn
+PN801-109,"Roberts, John G., Jr.",Rehnquist,2005-09-06,2005-09-29,confirmed
+PN978-109,"Miers, Harriet",O'Connor,2005-10-07,2005-10-28,withdrawn
+PN1059-109,"Alito, Samuel A., Jr.",O'Connor,2005-11-10,2006-01-31,confirmed
+PN506-111,"Sotomayor, Sonia",Souter,2009-06-01,2009-08-06,confirmed
+PN1768-111,"Kagan, Elena",Stevens,2010-05-10,2010-08-05,confirmed
+PN1258-114,"Garland, Merrick B.",Scalia,2016-03-16,2017-01-03,returned
+PN55-115,"Gorsuch, Neil M.",Scalia,2017-02-01,2017-04-07,confirmed
+PN2259-115,"Kavanaugh, Brett",Kennedy,2018-07-10,2018-10-06,confirmed
+PN2252-116,"Barrett, Amy Coney",Ginsburg,2020-09-29,2020-10-26,confirmed
+PN1783-117,"Jackson, Ketanji Brown",Breyer,2022-02-28,2022-04-07,confirmed

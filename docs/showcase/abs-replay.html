@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MLB · A last-challenge decision | Survival Strategy Framework</title>
+<meta name="description" content="Step into the batter’s box with one challenge left. Choose whether to challenge a called strike, inspect what earlier games could tell the player, then reveal the actual play.">
+<link rel="stylesheet" href="showcase.css"><link rel="stylesheet" href="abs-replay.css">
+<script src="abs-replay-data.js" defer></script><script src="abs-waiting.js" defer></script><script src="abs-replay.js" defer></script>
+</head><body id="top">
+<a class="skip" href="#choice">Skip to the decision</a>
+<header class="portfolio-bar"><div class="portfolio-row"><a class="portfolio-brand" href="index.html"><span class="portfolio-monogram" aria-hidden="true">AG</span>Andrew R. Goad<span class="portfolio-project">Survival Strategy Framework</span></a>
+<details class="portfolio-contents" id="abs-menu"><summary>Contents</summary><nav aria-label="Study contents"><a href="#choice">Make the call</a><a href="#method">How the waiting time works</a><a href="index.html">Framework home</a></nav></details></div></header>
+<main>
+<section class="abs-hero" id="choice"><div class="wrap abs-hero-grid">
+<div class="abs-prompt"><p class="abs-tag">MLB · Automated Ball-Strike challenge</p>
+<h1>If I pass on this pitch, how likely am I to see a more valuable correctable call later?</h1>
+<p class="abs-lede">You’re Nick Gonzales, batting for Pittsburgh at Wrigley Field. The umpire calls strike three. You thought the pitch might be outside. There’s no replay to consult before you decide.</p>
+</div>
+<div class="abs-call">
+<div class="abs-score" aria-label="Game situation before the challenge">
+<div class="abs-score-head"><span>April 10, 2026</span><span>Top of the 7th</span></div>
+<div class="abs-match"><div><span>Pittsburgh</span><b>2</b></div><div><span>Chicago Cubs</span><b>0</b></div></div>
+<div class="abs-count"><span><b>0–2</b> before the pitch</span><span><b>1</b> out</span><span><b>Bases</b> empty</span></div>
+</div>
+<div class="abs-choice"><p class="abs-reserve"><i aria-hidden="true"></i> One Pittsburgh challenge left</p><p>Win the review and you keep batting. Lose it and Pittsburgh uses its last challenge. Let the call stand and a teammate can challenge later.</p>
+<div class="abs-actions" role="group" aria-label="Your decision"><button data-call="challenge" type="button" aria-pressed="false" aria-controls="estimates">Challenge</button><button data-call="pass" type="button" aria-pressed="false" aria-controls="estimates">Let it stand</button></div></div>
+</div></div></section>
+<noscript><section class="wrap abs-nojs"><p>Enable JavaScript to choose a call and open the historical replay. Below, see how we count the wait for a better call.</p></section></noscript>
+<section id="estimates" class="abs-band" hidden><div class="wrap">
+<div class="abs-section-head"><div><p class="abs-tag">Your call · April 10</p><h2 id="decision-heading" tabindex="-1">Your decision</h2></div><a href="#choice" id="change-choice">Change my choice</a></div>
+<p id="decision-explanation" class="abs-intro"></p>
+<div class="abs-questions">
+<article class="abs-estimate" id="current-question"><h3>How likely am I to win this challenge?</h3><div class="abs-forecast" id="prob-current"></div></article>
+<article class="abs-estimate" id="later-question"><h3>How likely is a better opportunity to come?</h3><div class="abs-forecast" id="prob-later"></div></article>
+</div>
+<p class="abs-linkage">If you win this review, Pittsburgh keeps its challenge. You could win now and still get a better chance later.</p>
+<details id="how-estimated" class="abs-disclosure"><summary>How estimated</summary><div class="abs-detail-grid"><section><h3>Win this challenge</h3><div id="current-details"></div></section><section><h3>Find a better call later</h3><div id="later-details"></div></section></div>
+<p class="abs-vintage">We rebuilt these forecasts after the game using only games played before April 10. The public records can include later corrections.</p>
+<div class="abs-value-pair"><strong>What is this call worth?</strong><span>Strikeout <b>0.10</b> expected runs · At 1–2 <b>0.22</b></span><strong>Difference +0.12 runs</strong><small>These are the runs Pittsburgh could expect to score before the third out. A later reversal must be worth more than 0.12 runs to count.</small></div></details>
+<details id="how-counted" class="abs-disclosure" hidden><summary>What counted as a better call?</summary><div id="later-breakdown"></div></details>
+<button type="button" class="abs-reveal" id="reveal" aria-expanded="false" aria-controls="ruling">Reveal the actual pitch and the rest of the game <span aria-hidden="true">+</span></button>
+<div class="abs-ruling" id="ruling" hidden><p class="abs-tag">What happened · Observed game</p><h3 id="actual-title" tabindex="-1"></h3><p id="actual-pitch"></p>
+<figure class="abs-zone" id="pitch-zone" hidden><canvas id="zone-drawing" width="560" height="320" role="img" aria-label="Catcher’s view. The tracked ball is just outside the right edge of the strike zone."></canvas><figcaption><strong>Reconstructed pitch location</strong><span id="zone-caption"></span></figcaption></figure><figure class="abs-later-path" id="later-path" hidden><figcaption>What opportunities actually followed?</figcaption><div id="later-bars"></div></figure><p id="actual-later"></p><div id="ruling-links" class="abs-source-links"></div></div>
+<p class="study-next"><a class="button secondary" href="fourth-down.html">Next decision · Green Bay’s fourth down <span aria-hidden="true">→</span></a></p>
+</div></section>
+<section id="method" class="abs-method"><div class="wrap">
+<p class="abs-tag">Survival analysis · Competing events</p><h2>Start the clock when the player passes.</h2>
+<div class="abs-method-grid"><div><p>A team lets a call stand and keeps its last challenge. We follow that team through the rest of regulation, including the rest of this inning. A batter can challenge a ball called a strike. A catcher or pitcher can challenge a strike called a ball.</p>
+<p>The same missed call can cost more with two strikes or the bases loaded. For each pitch, we compare how many runs the offense could expect after a ball and after a strike. To count, the later correction must be worth more to the team than this one.</p></div>
+<div class="abs-stops"><h3>Stop at the first of these outcomes</h3><ol>
+<li><strong>A costlier missed call comes along.</strong> An official review changes the call, or pitch tracking suggests a review would have changed it.</li>
+<li><strong>The team loses its last challenge.</strong> It can’t ask for another review in regulation.</li>
+<li><strong>Regulation ends.</strong> The team ran out of time to find a better call.</li>
+</ol></div></div>
+<details class="abs-proof" id="model-evidence"><summary>How well did the forecasts work on later games?</summary><div id="backtest"></div><figure id="waiting-evidence" class="abs-wait" hidden><figcaption><strong>When did the first better opportunity arrive?</strong><span id="wait-population"></span></figcaption><div id="wait-points"></div><p id="wait-ending"></p></figure></details>
+<div class="abs-source-links"><a href="../../labs/abs_challenges/forecast_study/DATA_ACCESS.md">Get the study data and rebuild the forecasts</a><a href="https://baseballsavant.mlb.com/abs-metrics-documentation">MLB pitch and run-value definitions</a><a href="index.html#lesson">Read a survival curve</a></div>
+</div></section>
+</main><footer><div class="wrap footer-inner"><span>Andrew R. Goad · Survival Strategy Framework</span><a href="index.html#field-studies">Back to featured decisions</a></div></footer>
+</body></html>

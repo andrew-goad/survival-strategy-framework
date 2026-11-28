@@ -1,0 +1,16 @@
+{
+  "n": 35,
+  "events": 31,
+  "censored": 4,
+  "horizon": 900,
+  "survival_at_horizon": 0.11428571428571428,
+  "median_seconds": 334,
+  "full_events": 35,
+  "last_first_score_seconds": 1684,
+  "scope": [
+    2015,
+    2026
+  ],
+  "last_game_date": "2026-11-26",
+  "facts_sha256": "1336c894a8d3f303f3007e2f858a03c97b0cda0055c85cb0fe8144fcb9968571"
+}

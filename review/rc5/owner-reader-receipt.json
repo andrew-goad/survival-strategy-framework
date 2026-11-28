@@ -1,0 +1,698 @@
+{
+  "browser": "149.0.7827.55",
+  "environment": "Headless Linux Chromium, file inputs offline, emulated screen sizes",
+  "checks": 278,
+  "passed": [
+    "390x844 homepage has a named direct MLB link while readers' menus stay closed",
+    "390x844 direct homepage link opens the local replay",
+    "390x844 opening has no horizontal scroll",
+    "390x844 starts with unselected choices and no spoiler",
+    "390x844 scoreboard preserves the audited situation",
+    "390x844 shows both decisions on opening screen",
+    "phone-390x844-01-choice is a native-size full viewport capture",
+    "390x844 pass real keyboard activation and focus handoff",
+    "390x844 pass actual ruling still hidden after viewing estimates",
+    "390x844 pass two evidence drawers are collapsed before the reveal",
+    "390x844 pass challenge states exact forecast and comparable observed rate",
+    "390x844 pass challenge values match frozen owner candidate",
+    "390x844 pass challenge both numbers fully inside actual results viewport",
+    "390x844 pass challenge training row count is exclusive to estimation details",
+    "390x844 pass challenge endpoint 29.8% is exclusive to hidden evidence",
+    "390x844 pass challenge endpoint 55.9% is exclusive to hidden evidence",
+    "390x844 pass later states exact forecast and comparable observed rate",
+    "390x844 pass later values match frozen owner candidate",
+    "390x844 pass later both numbers fully inside actual results viewport",
+    "390x844 pass later training row count is exclusive to estimation details",
+    "390x844 pass later endpoint 27.5% is exclusive to hidden evidence",
+    "390x844 pass later endpoint 51.1% is exclusive to hidden evidence",
+    "390x844 pass challenge states the later observed fraction",
+    "390x844 pass later states the later observed fraction",
+    "390x844 pass identifies the waiting overforecast",
+    "390x844 pass estimates fit page width",
+    "phone-390x844-02-results is a native-size full viewport capture",
+    "390x844 pass Enter opens estimation details",
+    "390x844 pass challenge sample sizes and interval survive expansion",
+    "390x844 pass later sample sizes and interval survive expansion",
+    "390x844 pass Space collapses estimation details",
+    "390x844 pass counted pathways reconcile to frozen 57/82 distinct-pitch outcomes",
+    "390x844 pass definition opens on keyboard and distinguishes reviewed and inferred outcomes",
+    "390x844 pass keyboard independently reveals the actual game",
+    "390x844 pass scoreboard reveal preserves later observed path",
+    "390x844 challenge real keyboard activation and focus handoff",
+    "390x844 challenge actual ruling still hidden after viewing estimates",
+    "390x844 challenge two evidence drawers are collapsed before the reveal",
+    "390x844 challenge challenge states exact forecast and comparable observed rate",
+    "390x844 challenge challenge values match frozen owner candidate",
+    "390x844 challenge challenge both numbers fully inside actual results viewport",
+    "390x844 challenge challenge training row count is exclusive to estimation details",
+    "390x844 challenge challenge endpoint 29.8% is exclusive to hidden evidence",
+    "390x844 challenge challenge endpoint 55.9% is exclusive to hidden evidence",
+    "390x844 challenge later states exact forecast and comparable observed rate",
+    "390x844 challenge later values match frozen owner candidate",
+    "390x844 challenge later both numbers fully inside actual results viewport",
+    "390x844 challenge later training row count is exclusive to estimation details",
+    "390x844 challenge later endpoint 27.5% is exclusive to hidden evidence",
+    "390x844 challenge later endpoint 51.1% is exclusive to hidden evidence",
+    "390x844 challenge challenge states the later observed fraction",
+    "390x844 challenge later states the later observed fraction",
+    "390x844 challenge identifies the waiting overforecast",
+    "390x844 challenge estimates fit page width",
+    "390x844 challenge Enter opens estimation details",
+    "390x844 challenge challenge sample sizes and interval survive expansion",
+    "390x844 challenge later sample sizes and interval survive expansion",
+    "390x844 challenge Space collapses estimation details",
+    "390x844 challenge counted pathways reconcile to frozen 57/82 distinct-pitch outcomes",
+    "390x844 challenge definition opens on keyboard and distinguishes reviewed and inferred outcomes",
+    "390x844 challenge keyboard independently reveals the actual game",
+    "390x844 challenge scoreboard reveal preserves later observed path",
+    "390x844 early_validation challenge retains all three held-out model scores",
+    "390x844 early_validation later retains all three held-out model scores",
+    "390x844 late_validation challenge retains all three held-out model scores",
+    "390x844 late_validation later retains all three held-out model scores",
+    "390x844 retains all three points in the waiting-time chart",
+    "390x844 expanded evidence fits page",
+    "390x844 changing a revealed call closes the historical outcome",
+    "390x844 no page errors or failed offline assets",
+    "1440x960 homepage has a named direct MLB link while readers' menus stay closed",
+    "1440x960 direct homepage link opens the local replay",
+    "1440x960 opening has no horizontal scroll",
+    "1440x960 starts with unselected choices and no spoiler",
+    "1440x960 scoreboard preserves the audited situation",
+    "1440x960 shows both decisions on opening screen",
+    "desktop-1440x960-01-choice is a native-size full viewport capture",
+    "1440x960 pass real keyboard activation and focus handoff",
+    "1440x960 pass actual ruling still hidden after viewing estimates",
+    "1440x960 pass two evidence drawers are collapsed before the reveal",
+    "1440x960 pass challenge states exact forecast and comparable observed rate",
+    "1440x960 pass challenge values match frozen owner candidate",
+    "1440x960 pass challenge both numbers fully inside actual results viewport",
+    "1440x960 pass challenge training row count is exclusive to estimation details",
+    "1440x960 pass challenge endpoint 29.8% is exclusive to hidden evidence",
+    "1440x960 pass challenge endpoint 55.9% is exclusive to hidden evidence",
+    "1440x960 pass later states exact forecast and comparable observed rate",
+    "1440x960 pass later values match frozen owner candidate",
+    "1440x960 pass later both numbers fully inside actual results viewport",
+    "1440x960 pass later training row count is exclusive to estimation details",
+    "1440x960 pass later endpoint 27.5% is exclusive to hidden evidence",
+    "1440x960 pass later endpoint 51.1% is exclusive to hidden evidence",
+    "1440x960 pass challenge states the later observed fraction",
+    "1440x960 pass later states the later observed fraction",
+    "1440x960 pass identifies the waiting overforecast",
+    "1440x960 pass estimates fit page width",
+    "desktop-1440x960-02-results is a native-size full viewport capture",
+    "1440x960 pass Enter opens estimation details",
+    "1440x960 pass challenge sample sizes and interval survive expansion",
+    "1440x960 pass later sample sizes and interval survive expansion",
+    "1440x960 pass Space collapses estimation details",
+    "1440x960 pass counted pathways reconcile to frozen 57/82 distinct-pitch outcomes",
+    "1440x960 pass definition opens on keyboard and distinguishes reviewed and inferred outcomes",
+    "1440x960 pass keyboard independently reveals the actual game",
+    "1440x960 pass scoreboard reveal preserves later observed path",
+    "1440x960 challenge real keyboard activation and focus handoff",
+    "1440x960 challenge actual ruling still hidden after viewing estimates",
+    "1440x960 challenge two evidence drawers are collapsed before the reveal",
+    "1440x960 challenge challenge states exact forecast and comparable observed rate",
+    "1440x960 challenge challenge values match frozen owner candidate",
+    "1440x960 challenge challenge both numbers fully inside actual results viewport",
+    "1440x960 challenge challenge training row count is exclusive to estimation details",
+    "1440x960 challenge challenge endpoint 29.8% is exclusive to hidden evidence",
+    "1440x960 challenge challenge endpoint 55.9% is exclusive to hidden evidence",
+    "1440x960 challenge later states exact forecast and comparable observed rate",
+    "1440x960 challenge later values match frozen owner candidate",
+    "1440x960 challenge later both numbers fully inside actual results viewport",
+    "1440x960 challenge later training row count is exclusive to estimation details",
+    "1440x960 challenge later endpoint 27.5% is exclusive to hidden evidence",
+    "1440x960 challenge later endpoint 51.1% is exclusive to hidden evidence",
+    "1440x960 challenge challenge states the later observed fraction",
+    "1440x960 challenge later states the later observed fraction",
+    "1440x960 challenge identifies the waiting overforecast",
+    "1440x960 challenge estimates fit page width",
+    "1440x960 challenge Enter opens estimation details",
+    "1440x960 challenge challenge sample sizes and interval survive expansion",
+    "1440x960 challenge later sample sizes and interval survive expansion",
+    "1440x960 challenge Space collapses estimation details",
+    "1440x960 challenge counted pathways reconcile to frozen 57/82 distinct-pitch outcomes",
+    "1440x960 challenge definition opens on keyboard and distinguishes reviewed and inferred outcomes",
+    "1440x960 challenge keyboard independently reveals the actual game",
+    "1440x960 challenge scoreboard reveal preserves later observed path",
+    "1440x960 early_validation challenge retains all three held-out model scores",
+    "1440x960 early_validation later retains all three held-out model scores",
+    "1440x960 late_validation challenge retains all three held-out model scores",
+    "1440x960 late_validation later retains all three held-out model scores",
+    "1440x960 retains all three points in the waiting-time chart",
+    "1440x960 expanded evidence fits page",
+    "1440x960 changing a revealed call closes the historical outcome",
+    "1440x960 no page errors or failed offline assets",
+    "320x720 homepage has a named direct MLB link while readers' menus stay closed",
+    "320x720 direct homepage link opens the local replay",
+    "320x720 opening has no horizontal scroll",
+    "320x720 starts with unselected choices and no spoiler",
+    "320x720 scoreboard preserves the audited situation",
+    "320x720 shows both decisions on opening screen",
+    "320x720 pass real keyboard activation and focus handoff",
+    "320x720 pass actual ruling still hidden after viewing estimates",
+    "320x720 pass two evidence drawers are collapsed before the reveal",
+    "320x720 pass challenge states exact forecast and comparable observed rate",
+    "320x720 pass challenge values match frozen owner candidate",
+    "320x720 pass challenge both numbers fully inside actual results viewport",
+    "320x720 pass challenge training row count is exclusive to estimation details",
+    "320x720 pass challenge endpoint 29.8% is exclusive to hidden evidence",
+    "320x720 pass challenge endpoint 55.9% is exclusive to hidden evidence",
+    "320x720 pass later states exact forecast and comparable observed rate",
+    "320x720 pass later values match frozen owner candidate",
+    "320x720 pass later both numbers fully inside actual results viewport",
+    "320x720 pass later training row count is exclusive to estimation details",
+    "320x720 pass later endpoint 27.5% is exclusive to hidden evidence",
+    "320x720 pass later endpoint 51.1% is exclusive to hidden evidence",
+    "320x720 pass challenge states the later observed fraction",
+    "320x720 pass later states the later observed fraction",
+    "320x720 pass identifies the waiting overforecast",
+    "320x720 pass estimates fit page width",
+    "320x720 pass Enter opens estimation details",
+    "320x720 pass challenge sample sizes and interval survive expansion",
+    "320x720 pass later sample sizes and interval survive expansion",
+    "320x720 pass Space collapses estimation details",
+    "320x720 pass counted pathways reconcile to frozen 57/82 distinct-pitch outcomes",
+    "320x720 pass definition opens on keyboard and distinguishes reviewed and inferred outcomes",
+    "320x720 pass keyboard independently reveals the actual game",
+    "320x720 pass scoreboard reveal preserves later observed path",
+    "320x720 challenge real keyboard activation and focus handoff",
+    "320x720 challenge actual ruling still hidden after viewing estimates",
+    "320x720 challenge two evidence drawers are collapsed before the reveal",
+    "320x720 challenge challenge states exact forecast and comparable observed rate",
+    "320x720 challenge challenge values match frozen owner candidate",
+    "320x720 challenge challenge both numbers fully inside actual results viewport",
+    "320x720 challenge challenge training row count is exclusive to estimation details",
+    "320x720 challenge challenge endpoint 29.8% is exclusive to hidden evidence",
+    "320x720 challenge challenge endpoint 55.9% is exclusive to hidden evidence",
+    "320x720 challenge later states exact forecast and comparable observed rate",
+    "320x720 challenge later values match frozen owner candidate",
+    "320x720 challenge later both numbers fully inside actual results viewport",
+    "320x720 challenge later training row count is exclusive to estimation details",
+    "320x720 challenge later endpoint 27.5% is exclusive to hidden evidence",
+    "320x720 challenge later endpoint 51.1% is exclusive to hidden evidence",
+    "320x720 challenge challenge states the later observed fraction",
+    "320x720 challenge later states the later observed fraction",
+    "320x720 challenge identifies the waiting overforecast",
+    "320x720 challenge estimates fit page width",
+    "320x720 challenge Enter opens estimation details",
+    "320x720 challenge challenge sample sizes and interval survive expansion",
+    "320x720 challenge later sample sizes and interval survive expansion",
+    "320x720 challenge Space collapses estimation details",
+    "320x720 challenge counted pathways reconcile to frozen 57/82 distinct-pitch outcomes",
+    "320x720 challenge definition opens on keyboard and distinguishes reviewed and inferred outcomes",
+    "320x720 challenge keyboard independently reveals the actual game",
+    "320x720 challenge scoreboard reveal preserves later observed path",
+    "320x720 early_validation challenge retains all three held-out model scores",
+    "320x720 early_validation later retains all three held-out model scores",
+    "320x720 late_validation challenge retains all three held-out model scores",
+    "320x720 late_validation later retains all three held-out model scores",
+    "320x720 retains all three points in the waiting-time chart",
+    "320x720 expanded evidence fits page",
+    "320x720 changing a revealed call closes the historical outcome",
+    "320x720 no page errors or failed offline assets",
+    "768x1024 homepage has a named direct MLB link while readers' menus stay closed",
+    "768x1024 direct homepage link opens the local replay",
+    "768x1024 opening has no horizontal scroll",
+    "768x1024 starts with unselected choices and no spoiler",
+    "768x1024 scoreboard preserves the audited situation",
+    "768x1024 shows both decisions on opening screen",
+    "768x1024 pass real keyboard activation and focus handoff",
+    "768x1024 pass actual ruling still hidden after viewing estimates",
+    "768x1024 pass two evidence drawers are collapsed before the reveal",
+    "768x1024 pass challenge states exact forecast and comparable observed rate",
+    "768x1024 pass challenge values match frozen owner candidate",
+    "768x1024 pass challenge both numbers fully inside actual results viewport",
+    "768x1024 pass challenge training row count is exclusive to estimation details",
+    "768x1024 pass challenge endpoint 29.8% is exclusive to hidden evidence",
+    "768x1024 pass challenge endpoint 55.9% is exclusive to hidden evidence",
+    "768x1024 pass later states exact forecast and comparable observed rate",
+    "768x1024 pass later values match frozen owner candidate",
+    "768x1024 pass later both numbers fully inside actual results viewport",
+    "768x1024 pass later training row count is exclusive to estimation details",
+    "768x1024 pass later endpoint 27.5% is exclusive to hidden evidence",
+    "768x1024 pass later endpoint 51.1% is exclusive to hidden evidence",
+    "768x1024 pass challenge states the later observed fraction",
+    "768x1024 pass later states the later observed fraction",
+    "768x1024 pass identifies the waiting overforecast",
+    "768x1024 pass estimates fit page width",
+    "768x1024 pass Enter opens estimation details",
+    "768x1024 pass challenge sample sizes and interval survive expansion",
+    "768x1024 pass later sample sizes and interval survive expansion",
+    "768x1024 pass Space collapses estimation details",
+    "768x1024 pass counted pathways reconcile to frozen 57/82 distinct-pitch outcomes",
+    "768x1024 pass definition opens on keyboard and distinguishes reviewed and inferred outcomes",
+    "768x1024 pass keyboard independently reveals the actual game",
+    "768x1024 pass scoreboard reveal preserves later observed path",
+    "768x1024 challenge real keyboard activation and focus handoff",
+    "768x1024 challenge actual ruling still hidden after viewing estimates",
+    "768x1024 challenge two evidence drawers are collapsed before the reveal",
+    "768x1024 challenge challenge states exact forecast and comparable observed rate",
+    "768x1024 challenge challenge values match frozen owner candidate",
+    "768x1024 challenge challenge both numbers fully inside actual results viewport",
+    "768x1024 challenge challenge training row count is exclusive to estimation details",
+    "768x1024 challenge challenge endpoint 29.8% is exclusive to hidden evidence",
+    "768x1024 challenge challenge endpoint 55.9% is exclusive to hidden evidence",
+    "768x1024 challenge later states exact forecast and comparable observed rate",
+    "768x1024 challenge later values match frozen owner candidate",
+    "768x1024 challenge later both numbers fully inside actual results viewport",
+    "768x1024 challenge later training row count is exclusive to estimation details",
+    "768x1024 challenge later endpoint 27.5% is exclusive to hidden evidence",
+    "768x1024 challenge later endpoint 51.1% is exclusive to hidden evidence",
+    "768x1024 challenge challenge states the later observed fraction",
+    "768x1024 challenge later states the later observed fraction",
+    "768x1024 challenge identifies the waiting overforecast",
+    "768x1024 challenge estimates fit page width",
+    "768x1024 challenge Enter opens estimation details",
+    "768x1024 challenge challenge sample sizes and interval survive expansion",
+    "768x1024 challenge later sample sizes and interval survive expansion",
+    "768x1024 challenge Space collapses estimation details",
+    "768x1024 challenge counted pathways reconcile to frozen 57/82 distinct-pitch outcomes",
+    "768x1024 challenge definition opens on keyboard and distinguishes reviewed and inferred outcomes",
+    "768x1024 challenge keyboard independently reveals the actual game",
+    "768x1024 challenge scoreboard reveal preserves later observed path",
+    "768x1024 early_validation challenge retains all three held-out model scores",
+    "768x1024 early_validation later retains all three held-out model scores",
+    "768x1024 late_validation challenge retains all three held-out model scores",
+    "768x1024 late_validation later retains all three held-out model scores",
+    "768x1024 retains all three points in the waiting-time chart",
+    "768x1024 expanded evidence fits page",
+    "768x1024 changing a revealed call closes the historical outcome",
+    "768x1024 no page errors or failed offline assets",
+    "missing case evidence withholds unsupported forecasts",
+    "future case evidence withholds unsupported forecasts"
+  ],
+  "screens": {
+    "390x844": {
+      "pass": {
+        "tab_presses_to_choice": 5,
+        "natural_scroll_y": 649,
+        "values": {
+          "challenge": {
+            "forecast": "42.3%",
+            "observed": "40.0%",
+            "bounds": {
+              "forecast": {
+                "left": 28.796875,
+                "right": 188.203125,
+                "top": 290.78125,
+                "bottom": 329.015625,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 201.796875,
+                "right": 361.203125,
+                "top": 290.78125,
+                "bottom": 329.015625,
+                "fullyVisible": true
+              }
+            }
+          },
+          "later": {
+            "forecast": "39.3%",
+            "observed": "29.0%",
+            "bounds": {
+              "forecast": {
+                "left": 28.796875,
+                "right": 188.203125,
+                "top": 472.140625,
+                "bottom": 510.375,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 201.796875,
+                "right": 361.203125,
+                "top": 472.140625,
+                "bottom": 510.375,
+                "fullyVisible": true
+              }
+            }
+          }
+        }
+      },
+      "challenge": {
+        "tab_presses_to_choice": 4,
+        "natural_scroll_y": 649,
+        "values": {
+          "challenge": {
+            "forecast": "42.3%",
+            "observed": "40.0%",
+            "bounds": {
+              "forecast": {
+                "left": 28.796875,
+                "right": 188.203125,
+                "top": 290.78125,
+                "bottom": 329.015625,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 201.796875,
+                "right": 361.203125,
+                "top": 290.78125,
+                "bottom": 329.015625,
+                "fullyVisible": true
+              }
+            }
+          },
+          "later": {
+            "forecast": "39.3%",
+            "observed": "29.0%",
+            "bounds": {
+              "forecast": {
+                "left": 28.796875,
+                "right": 188.203125,
+                "top": 472.140625,
+                "bottom": 510.375,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 201.796875,
+                "right": 361.203125,
+                "top": 472.140625,
+                "bottom": 510.375,
+                "fullyVisible": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "1440x960": {
+      "pass": {
+        "tab_presses_to_choice": 5,
+        "natural_scroll_y": 551,
+        "values": {
+          "challenge": {
+            "forecast": "42.3%",
+            "observed": "40.0%",
+            "bounds": {
+              "forecast": {
+                "left": 194.390625,
+                "right": 432,
+                "top": 378.21875,
+                "bottom": 429.421875,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 448,
+                "right": 685.609375,
+                "top": 378.21875,
+                "bottom": 429.421875,
+                "fullyVisible": true
+              }
+            }
+          },
+          "later": {
+            "forecast": "39.3%",
+            "observed": "29.0%",
+            "bounds": {
+              "forecast": {
+                "left": 754.390625,
+                "right": 992,
+                "top": 414.046875,
+                "bottom": 465.25,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 1008,
+                "right": 1245.609375,
+                "top": 414.046875,
+                "bottom": 465.25,
+                "fullyVisible": true
+              }
+            }
+          }
+        }
+      },
+      "challenge": {
+        "tab_presses_to_choice": 4,
+        "natural_scroll_y": 551,
+        "values": {
+          "challenge": {
+            "forecast": "42.3%",
+            "observed": "40.0%",
+            "bounds": {
+              "forecast": {
+                "left": 194.390625,
+                "right": 432,
+                "top": 378.21875,
+                "bottom": 429.421875,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 448,
+                "right": 685.609375,
+                "top": 378.21875,
+                "bottom": 429.421875,
+                "fullyVisible": true
+              }
+            }
+          },
+          "later": {
+            "forecast": "39.3%",
+            "observed": "29.0%",
+            "bounds": {
+              "forecast": {
+                "left": 754.390625,
+                "right": 992,
+                "top": 414.046875,
+                "bottom": 465.25,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 1008,
+                "right": 1245.609375,
+                "top": 414.046875,
+                "bottom": 465.25,
+                "fullyVisible": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "320x720": {
+      "pass": {
+        "tab_presses_to_choice": 5,
+        "natural_scroll_y": 676,
+        "values": {
+          "challenge": {
+            "forecast": "42.3%",
+            "observed": "40.0%",
+            "bounds": {
+              "forecast": {
+                "left": 28.796875,
+                "right": 153.203125,
+                "top": 314.359375,
+                "bottom": 352.59375,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 166.796875,
+                "right": 291.203125,
+                "top": 314.359375,
+                "bottom": 352.59375,
+                "fullyVisible": true
+              }
+            }
+          },
+          "later": {
+            "forecast": "39.3%",
+            "observed": "29.0%",
+            "bounds": {
+              "forecast": {
+                "left": 28.796875,
+                "right": 153.203125,
+                "top": 495.71875,
+                "bottom": 533.953125,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 166.796875,
+                "right": 291.203125,
+                "top": 495.71875,
+                "bottom": 533.953125,
+                "fullyVisible": true
+              }
+            }
+          }
+        }
+      },
+      "challenge": {
+        "tab_presses_to_choice": 4,
+        "natural_scroll_y": 676,
+        "values": {
+          "challenge": {
+            "forecast": "42.3%",
+            "observed": "40.0%",
+            "bounds": {
+              "forecast": {
+                "left": 28.796875,
+                "right": 153.203125,
+                "top": 334.234375,
+                "bottom": 372.46875,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 166.796875,
+                "right": 291.203125,
+                "top": 334.234375,
+                "bottom": 372.46875,
+                "fullyVisible": true
+              }
+            }
+          },
+          "later": {
+            "forecast": "39.3%",
+            "observed": "29.0%",
+            "bounds": {
+              "forecast": {
+                "left": 28.796875,
+                "right": 153.203125,
+                "top": 515.59375,
+                "bottom": 553.828125,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 166.796875,
+                "right": 291.203125,
+                "top": 515.59375,
+                "bottom": 553.828125,
+                "fullyVisible": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "768x1024": {
+      "pass": {
+        "tab_presses_to_choice": 5,
+        "natural_scroll_y": 525,
+        "values": {
+          "challenge": {
+            "forecast": "42.3%",
+            "observed": "40.0%",
+            "bounds": {
+              "forecast": {
+                "left": 48.3125,
+                "right": 195.359375,
+                "top": 339.671875,
+                "bottom": 377.109375,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 211.359375,
+                "right": 358.40625,
+                "top": 339.671875,
+                "bottom": 377.109375,
+                "fullyVisible": true
+              }
+            }
+          },
+          "later": {
+            "forecast": "39.3%",
+            "observed": "29.0%",
+            "bounds": {
+              "forecast": {
+                "left": 409.59375,
+                "right": 556.640625,
+                "top": 339.671875,
+                "bottom": 377.109375,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 572.640625,
+                "right": 719.6875,
+                "top": 339.671875,
+                "bottom": 377.109375,
+                "fullyVisible": true
+              }
+            }
+          }
+        }
+      },
+      "challenge": {
+        "tab_presses_to_choice": 4,
+        "natural_scroll_y": 525,
+        "values": {
+          "challenge": {
+            "forecast": "42.3%",
+            "observed": "40.0%",
+            "bounds": {
+              "forecast": {
+                "left": 48.3125,
+                "right": 195.359375,
+                "top": 339.671875,
+                "bottom": 377.109375,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 211.359375,
+                "right": 358.40625,
+                "top": 339.671875,
+                "bottom": 377.109375,
+                "fullyVisible": true
+              }
+            }
+          },
+          "later": {
+            "forecast": "39.3%",
+            "observed": "29.0%",
+            "bounds": {
+              "forecast": {
+                "left": 409.59375,
+                "right": 556.640625,
+                "top": 339.671875,
+                "bottom": 377.109375,
+                "fullyVisible": true
+              },
+              "observed": {
+                "left": 572.640625,
+                "right": 719.6875,
+                "top": 339.671875,
+                "bottom": 377.109375,
+                "fullyVisible": true
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "screenshots": {
+    "phone-390x844-01-choice.png": {
+      "width": 390,
+      "height": 844,
+      "sha256": "2d3d258e364bf0f3545548b325011ff98a5d2c06751664ad7d9cc2b8fa34c4a2"
+    },
+    "phone-390x844-02-results.png": {
+      "width": 390,
+      "height": 844,
+      "sha256": "1b3f0347ced3338785973d51bed39783e6a19f0ec61ce1a8b2c32db555e11036"
+    },
+    "desktop-1440x960-01-choice.png": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "db3651ec81035520c8aefd584496d71d9ef3604e3f422176a2e0fe702d4175ef"
+    },
+    "desktop-1440x960-02-results.png": {
+      "width": 1440,
+      "height": 960,
+      "sha256": "4b9c4ddbe7082e8487c20e4c11cff6f0a141075983078a1a99d53a1f82c90fe4"
+    }
+  },
+  "files_sha256": {
+    "index.html": "f7dea3562e3142b9cc4d4c4a0cf15fca456300a8412e85124a0715343d53bcb8",
+    "abs-replay.html": "10623c4dbd97ab680842a90d5071e75422777b3b247ea5f2f0f260010710f649",
+    "abs-replay.css": "bd9cee1afcf955e9001f495a6aadc79c71d2d5bac6194276ff3703331012ca28",
+    "abs-replay.js": "093c837aeb09a632f684b61237efcf034fc8ef4d8273706ec4b0e29a8689ba8b",
+    "abs-replay-data.js": "076ef5d4a8a2d580d77c18a1db430e1de60dda3bc0fc4a46faca661da920cc96",
+    "abs-waiting.js": "631a5ffbafbe033e6f830bddd50af0823aa231de19f9208cb0ff325f09d1debe",
+    "case.json": "a80a65cf972c07ec1882fac77e6350f934ed2e62695413955983c924e72771e6",
+    "forecast_result.json": "9ad600d9d952625e07260e631628e4fc8c69917d0dd2c9afb82060fcb018c97b",
+    "comparable-waits.json": "b8cabd877468a4306e252bb527b21f8de3ded0067e66d6eae815a1a76f7545a4",
+    "waiting.json": "a625a3096aacafdf08942a0e3f82baeccbea1bd6682ca3282e820912ee4a2716",
+    "decisions.css": "e62d120f0a3853056e7f576ea3dd08694a17bead0156d0d76f4cc33275f16e30"
+  }
+}

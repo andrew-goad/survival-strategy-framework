@@ -1,0 +1,12 @@
+{
+  "question": "After a Grey’s Anatomy season finale, how long until the next season premieres?",
+  "entry": "Original U.S. ABC airdate of the last numbered regular episode of a season.",
+  "event": "First U.S. ABC broadcast of the next season’s regular episode one.",
+  "censor": "The calendar cutoff arrives before the next season premiere airs.",
+  "unit": "calendar days",
+  "horizon": 133,
+  "id_col": "season_id",
+  "duration_col": "days_observed",
+  "event_col": "premiered",
+  "predictors": []
+}

@@ -1,0 +1,8 @@
+{
+  "cohort": 19,
+  "agreed_original_airdates": 38,
+  "checked_first_and_full_records": 38,
+  "TVmaze_episode_feed": "https://api.tvmaze.com/shows/67/episodes",
+  "corroboration": "https://en.wikipedia.org/wiki/List_of_Grey%27s_Anatomy_episodes#Series_overview",
+  "method": "Independently transcribed season-level series overview rows; compare 19 finale and 19 premiere dates to aggregated TVmaze numbered regular episodes. Featured dates also corroborated by original ABC/Disney press notices."
+}

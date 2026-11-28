@@ -1,0 +1,159 @@
+{
+  "sample": "First three games in MLB's September 15, 2026 schedule listing",
+  "games": [
+    {
+      "game": 824466,
+      "date": "2026-09-15",
+      "feed": "https://statsapi.mlb.com/api/v1.1/game/824466/feed/live",
+      "source_sha256": "8c6c3e7e368bd56806b62708545de4594445f4bce5c02b18655c1c40ed437738",
+      "teams": {
+        "away": {
+          "team": "LAD",
+          "team_id": 119,
+          "pitches_thrown": 123,
+          "overturned": 0,
+          "confirmed": 1,
+          "remaining": 1
+        },
+        "home": {
+          "team": "CIN",
+          "team_id": 113,
+          "pitches_thrown": 158,
+          "overturned": 0,
+          "confirmed": 2,
+          "remaining": 0
+        }
+      },
+      "summary": {
+        "pitches": 281,
+        "decisions": {
+          "confirmed": 3,
+          "no-inventory": 29,
+          "non-take": 122,
+          "presumed-pass": 127
+        },
+        "one_remaining": {
+          "confirmed": 1,
+          "presumed-pass": 15
+        },
+        "called_pitches": 159,
+        "proxy_reviewed": 3,
+        "proxy_disagrees_with_abs": 0,
+        "disagreeing_pitch_ids": []
+      }
+    },
+    {
+      "game": 822925,
+      "date": "2026-09-15",
+      "feed": "https://statsapi.mlb.com/api/v1.1/game/822925/feed/live",
+      "source_sha256": "9bac55935a47146a918e956fd2467ca601b4a2a5c3debcb2457425b0a51cb484",
+      "teams": {
+        "away": {
+          "team": "ATH",
+          "team_id": 133,
+          "pitches_thrown": 108,
+          "overturned": 1,
+          "confirmed": 0,
+          "remaining": 2
+        },
+        "home": {
+          "team": "TB",
+          "team_id": 139,
+          "pitches_thrown": 117,
+          "overturned": 0,
+          "confirmed": 1,
+          "remaining": 1
+        }
+      },
+      "summary": {
+        "pitches": 225,
+        "decisions": {
+          "confirmed": 1,
+          "non-take": 112,
+          "overturned": 1,
+          "presumed-pass": 111
+        },
+        "one_remaining": {
+          "presumed-pass": 41
+        },
+        "called_pitches": 113,
+        "proxy_reviewed": 2,
+        "proxy_disagrees_with_abs": 1,
+        "disagreeing_pitch_ids": [
+          "d26ca386-e0b7-3a31-b4eb-516672eba60a"
+        ]
+      }
+    },
+    {
+      "game": 824384,
+      "date": "2026-09-15",
+      "feed": "https://statsapi.mlb.com/api/v1.1/game/824384/feed/live",
+      "source_sha256": "17bfcd36e53ae2e81add0177580374bb9f8d01234146727678ee14724f9d7367",
+      "teams": {
+        "away": {
+          "team": "CWS",
+          "team_id": 145,
+          "pitches_thrown": 135,
+          "overturned": 5,
+          "confirmed": 2,
+          "remaining": 0
+        },
+        "home": {
+          "team": "CLE",
+          "team_id": 114,
+          "pitches_thrown": 184,
+          "overturned": 2,
+          "confirmed": 1,
+          "remaining": 1
+        }
+      },
+      "summary": {
+        "pitches": 319,
+        "decisions": {
+          "confirmed": 3,
+          "non-take": 140,
+          "overturned": 7,
+          "presumed-pass": 169
+        },
+        "one_remaining": {
+          "confirmed": 1,
+          "overturned": 3,
+          "presumed-pass": 67
+        },
+        "called_pitches": 179,
+        "proxy_reviewed": 10,
+        "proxy_disagrees_with_abs": 3,
+        "disagreeing_pitch_ids": [
+          "1cbd624e-79ad-37ac-8936-c3d11f911d48",
+          "542ccd8a-da0d-3786-b2f4-d59d6315fc59",
+          "7563a73d-a9a1-3ab6-9372-3389ecf9dd8d"
+        ]
+      }
+    }
+  ],
+  "total": {
+    "pitches": 825,
+    "decisions": {
+      "confirmed": 7,
+      "no-inventory": 29,
+      "non-take": 374,
+      "overturned": 8,
+      "presumed-pass": 407
+    },
+    "one_remaining": {
+      "confirmed": 2,
+      "overturned": 3,
+      "presumed-pass": 123
+    },
+    "called_pitches": 451,
+    "proxy_reviewed": 15,
+    "proxy_disagrees_with_abs": 4,
+    "disagreeing_pitch_ids": [
+      "d26ca386-e0b7-3a31-b4eb-516672eba60a",
+      "1cbd624e-79ad-37ac-8936-c3d11f911d48",
+      "542ccd8a-da0d-3786-b2f4-d59d6315fc59",
+      "7563a73d-a9a1-3ab6-9372-3389ecf9dd8d"
+    ]
+  },
+  "csv_sha256": "bc86bb753d5bc6f295282586e31d27cde3f819c2f8cadc03609e682d07150d9f"
+}

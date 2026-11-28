@@ -1,0 +1,367 @@
+{
+  "title": "The scoreless clock",
+  "question": "How long does a Thanksgiving NFL game stay scoreless?",
+  "intro": "Follow the first points in every Thanksgiving Thursday NFL game from 2015 through 2026. Stop the clock at the first-quarter whistle, then reopen the full scoring record.",
+  "entry": "Kickoff of each completed Thanksgiving Thursday NFL regular-season game, with the score 0–0.",
+  "event": "First official score by either team, at the scoring-summary clock.",
+  "censor": "Game remains 0–0 when the first quarter ends.",
+  "unit": "Game-clock minutes in the chart, exact seconds in the data",
+  "cutoff": "End of Q1, 15:00 elapsed. A score on the quarter’s final play belongs to Q1.",
+  "metrics": [
+    {
+      "label": "Thanksgiving games",
+      "value": "35",
+      "detail": "12 seasons, 2015–2026"
+    },
+    {
+      "label": "Median time to first score",
+      "value": "5:34",
+      "detail": "Minutes and seconds after kickoff"
+    },
+    {
+      "label": "Still 0–0 after Q1",
+      "value": "4 of 35",
+      "detail": "11.4% right-censored at the whistle"
+    }
+  ],
+  "chart": {
+    "title": "The share of games still at 0–0",
+    "x_label": "Game-clock minutes since kickoff",
+    "y_label": "Share still scoreless",
+    "input_units_per_chart_unit": 60,
+    "unit": "game-clock minutes",
+    "series": [
+      {
+        "name": "Full-game reveal",
+        "points": [
+          [
+            0,
+            1.0
+          ],
+          [
+            0.983333,
+            0.9714285714285714
+          ],
+          [
+            1.933333,
+            0.9428571428571428
+          ],
+          [
+            2.733333,
+            0.9142857142857143
+          ],
+          [
+            3.0,
+            0.8857142857142857
+          ],
+          [
+            3.25,
+            0.8571428571428571
+          ],
+          [
+            3.383333,
+            0.8285714285714286
+          ],
+          [
+            3.533333,
+            0.8
+          ],
+          [
+            3.816667,
+            0.7714285714285715
+          ],
+          [
+            3.85,
+            0.7428571428571429
+          ],
+          [
+            3.883333,
+            0.7142857142857143
+          ],
+          [
+            4.333333,
+            0.6857142857142857
+          ],
+          [
+            4.433333,
+            0.6571428571428571
+          ],
+          [
+            4.966667,
+            0.6285714285714286
+          ],
+          [
+            4.983333,
+            0.6
+          ],
+          [
+            5.266667,
+            0.5714285714285714
+          ],
+          [
+            5.283333,
+            0.5428571428571428
+          ],
+          [
+            5.35,
+            0.5142857142857142
+          ],
+          [
+            5.566667,
+            0.4857142857142857
+          ],
+          [
+            5.8,
+            0.45714285714285713
+          ],
+          [
+            5.833333,
+            0.42857142857142855
+          ],
+          [
+            6.166667,
+            0.4
+          ],
+          [
+            6.5,
+            0.37142857142857144
+          ],
+          [
+            7.766667,
+            0.34285714285714286
+          ],
+          [
+            7.85,
+            0.3142857142857143
+          ],
+          [
+            7.9,
+            0.2857142857142857
+          ],
+          [
+            8.1,
+            0.2571428571428571
+          ],
+          [
+            8.266667,
+            0.22857142857142856
+          ],
+          [
+            9.516667,
+            0.2
+          ],
+          [
+            9.666667,
+            0.17142857142857143
+          ],
+          [
+            12.833333,
+            0.14285714285714285
+          ],
+          [
+            14.233333,
+            0.11428571428571428
+          ],
+          [
+            15.466667,
+            0.08571428571428572
+          ],
+          [
+            20.95,
+            0.05714285714285714
+          ],
+          [
+            26.0,
+            0.02857142857142857
+          ],
+          [
+            28.066667,
+            0.0
+          ]
+        ]
+      },
+      {
+        "name": "End-of-Q1 view",
+        "points": [
+          [
+            0,
+            1.0
+          ],
+          [
+            0.983333,
+            0.9714285714285714
+          ],
+          [
+            1.933333,
+            0.9428571428571428
+          ],
+          [
+            2.733333,
+            0.9142857142857143
+          ],
+          [
+            3.0,
+            0.8857142857142857
+          ],
+          [
+            3.25,
+            0.8571428571428571
+          ],
+          [
+            3.383333,
+            0.8285714285714286
+          ],
+          [
+            3.533333,
+            0.8
+          ],
+          [
+            3.816667,
+            0.7714285714285715
+          ],
+          [
+            3.85,
+            0.7428571428571429
+          ],
+          [
+            3.883333,
+            0.7142857142857143
+          ],
+          [
+            4.333333,
+            0.6857142857142857
+          ],
+          [
+            4.433333,
+            0.6571428571428571
+          ],
+          [
+            4.966667,
+            0.6285714285714286
+          ],
+          [
+            4.983333,
+            0.6
+          ],
+          [
+            5.266667,
+            0.5714285714285714
+          ],
+          [
+            5.283333,
+            0.5428571428571428
+          ],
+          [
+            5.35,
+            0.5142857142857142
+          ],
+          [
+            5.566667,
+            0.4857142857142857
+          ],
+          [
+            5.8,
+            0.45714285714285713
+          ],
+          [
+            5.833333,
+            0.42857142857142855
+          ],
+          [
+            6.166667,
+            0.4
+          ],
+          [
+            6.5,
+            0.37142857142857144
+          ],
+          [
+            7.766667,
+            0.34285714285714286
+          ],
+          [
+            7.85,
+            0.3142857142857143
+          ],
+          [
+            7.9,
+            0.2857142857142857
+          ],
+          [
+            8.1,
+            0.2571428571428571
+          ],
+          [
+            8.266667,
+            0.22857142857142856
+          ],
+          [
+            9.516667,
+            0.2
+          ],
+          [
+            9.666667,
+            0.17142857142857143
+          ],
+          [
+            12.833333,
+            0.14285714285714285
+          ],
+          [
+            14.233333,
+            0.11428571428571428
+          ],
+          [
+            15.0,
+            0.11428571428571428
+          ]
+        ]
+      }
+    ]
+  },
+  "case": {
+    "title": "Buffalo’s touchdown came 28 seconds too late for the first-quarter view",
+    "text": "Kansas City at Buffalo, November 26, 2026. The first-quarter record contributes 15 scoreless minutes. The full game supplies an observed event 28 seconds later, when James Cook scored on a five-yard run. Buffalo won 13–10.",
+    "timeline": [
+      {
+        "label": "Opening kickoff",
+        "detail": "The game enters at 0–0."
+      },
+      {
+        "label": "End Q1 · 15:00 elapsed",
+        "detail": "Both teams have zero points. Record 900 seconds, event 0."
+      },
+      {
+        "label": "Q2 · 14:32 remaining",
+        "detail": "Cook scores. The full-game record has 928 seconds, event 1."
+      }
+    ]
+  },
+  "limitations": [
+    "All four games that were scoreless at the cutoff later scored in Q2. Those later scores appear only in the full-game view.",
+    "A scoring-summary timestamp records the score when awarded. Ties share the same elapsed second. An upheld defensive or special-teams score counts.",
+    "Repeated teams and holiday scheduling shape this small descriptive sample. The game clock excludes stoppages and halftime."
+  ],
+  "sources": [
+    {
+      "label": "NFL · 2026 Thanksgiving final scores",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-12"
+    },
+    {
+      "label": "NFL · Chiefs–Bills official gamebook",
+      "url": "https://static.www.nfl.com/image/upload/v1795753954/gamecenter/abbf321b-4feb-11f1-abca-2c54536568a9.pdf"
+    },
+    {
+      "label": "Buffalo Bills · scoring summary",
+      "url": "https://www.buffalobills.com/game-day/2026/reg-week12/chiefs-at-bills/scoring-summary"
+    },
+    {
+      "label": "ESPN · quarter scores and scoring clock",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873082"
+    },
+    {
+      "label": "NFL · rulebook, Rule 4",
+      "url": "https://operations.nfl.com/the-rules/nfl-rulebook/"
+    }
+  ]
+}

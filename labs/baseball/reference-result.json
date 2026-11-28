@@ -1,0 +1,40 @@
+{
+  "source_sha256": "945c570d516ad84f44f316156c81fac59164ad98cec37aa5c05644f3aa8e2201",
+  "five_innings": {
+    "records": 71,
+    "events": 66,
+    "censored": 5,
+    "horizon": 10,
+    "unit": "half-innings",
+    "max_observed_time": 10,
+    "at_risk_before_horizon": 6,
+    "event_free_at_horizon": 0.07042253521126761,
+    "median_event_time": 2,
+    "event_probability_by_horizon": 0.9295774647887324
+  },
+  "full_game": {
+    "records": 71,
+    "events": 71,
+    "censored": 0,
+    "horizon": 10,
+    "unit": "half-innings",
+    "max_observed_time": 13,
+    "at_risk_before_horizon": 6,
+    "event_free_at_horizon": 0.07042253521126761,
+    "median_event_time": 2,
+    "event_probability_by_horizon": 0.9295774647887324
+  },
+  "first_inning": 37,
+  "worked_game": [
+    {
+      "game_id": "487633",
+      "halves": 10,
+      "scored": 0
+    },
+    {
+      "game_id": "487633",
+      "halves": 13,
+      "scored": 1
+    }
+  ]
+}

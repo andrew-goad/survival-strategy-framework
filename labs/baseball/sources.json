@@ -1,0 +1,78 @@
+{
+  "provider": "MLB Stats API",
+  "games_sha256": "945c570d516ad84f44f316156c81fac59164ad98cec37aa5c05644f3aa8e2201",
+  "annual_responses": [
+    {
+      "season": 2015,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2015&gameTypes=W&hydrate=linescore",
+      "response_sha256": "271686b7a48c728a37a7d69afbb446571dd83ecdf14f41c99ae863e9c29de828",
+      "final_games": 5
+    },
+    {
+      "season": 2016,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2016&gameTypes=W&hydrate=linescore",
+      "response_sha256": "5f08e6308c8cef0fb16cdce7c2e9e70efddad2c74a9c8fb8e543e2e72b9b7580",
+      "final_games": 7
+    },
+    {
+      "season": 2017,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2017&gameTypes=W&hydrate=linescore",
+      "response_sha256": "c56b56beb77c7e891a77df0079771120df222bf85d4899c0ad788815bf19d307",
+      "final_games": 7
+    },
+    {
+      "season": 2018,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2018&gameTypes=W&hydrate=linescore",
+      "response_sha256": "eb45a6d64d69a8163194045b8b9ca515ae7a7bc5f01f09d479754c6e5efb4cf4",
+      "final_games": 5
+    },
+    {
+      "season": 2019,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2019&gameTypes=W&hydrate=linescore",
+      "response_sha256": "ff0d40db1612fd83228395d4bc056c256aeba7176cad91d5a22d45789a48dd2a",
+      "final_games": 7
+    },
+    {
+      "season": 2020,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2020&gameTypes=W&hydrate=linescore",
+      "response_sha256": "8684e7d0cf976c93f2dcfd2313aa4180393cdda90fc315a5038f8b06d6b6ba9b",
+      "final_games": 6
+    },
+    {
+      "season": 2021,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2021&gameTypes=W&hydrate=linescore",
+      "response_sha256": "0e99a91995d7a1bb738a24e6d301aa84e59ed368861811d5d8127f1b7245f31c",
+      "final_games": 6
+    },
+    {
+      "season": 2022,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2022&gameTypes=W&hydrate=linescore",
+      "response_sha256": "549950b2b0972aa156cf49a7fb676998c8f340326bb1e138a988efb12dd76600",
+      "final_games": 6
+    },
+    {
+      "season": 2023,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2023&gameTypes=W&hydrate=linescore",
+      "response_sha256": "fc75a6bab7c67a4c2f4b3c16ff7fce2f2a5d1ff7e698403373c4ec140bcb02e8",
+      "final_games": 5
+    },
+    {
+      "season": 2024,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2024&gameTypes=W&hydrate=linescore",
+      "response_sha256": "1f89af908d78619d832d86bc0193b666478ee6996722b6023cb93a41f0a00a71",
+      "final_games": 5
+    },
+    {
+      "season": 2025,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2025&gameTypes=W&hydrate=linescore",
+      "response_sha256": "bc0770a6c0874c73004cdaf69b889a5057d9b4343a940d06629336b7baf4d985",
+      "final_games": 7
+    },
+    {
+      "season": 2026,
+      "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2026&gameTypes=W&hydrate=linescore",
+      "response_sha256": "5fbbd2df2944ef27f9f3bfe6df48fdbd4de20b1d819a329422a912a402b1f694",
+      "final_games": 5
+    }
+  ]
+}

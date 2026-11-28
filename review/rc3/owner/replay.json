@@ -1,0 +1,137 @@
+{
+  "entry": "Run-Showcase.ps1",
+  "platform": "Linux",
+  "powershell": "7.7.0",
+  "python": "3.12.14",
+  "observational_replays": [
+    {
+      "lab": "treasury",
+      "data": "episodes.csv",
+      "subjects": 25,
+      "observed_events": 25,
+      "censored": 0,
+      "horizon": 20.0,
+      "horizon_event_free": 0.15999999999999998,
+      "median": 5.0
+    },
+    {
+      "lab": "treasury",
+      "data": "episodes_2023.csv",
+      "subjects": 23,
+      "observed_events": 22,
+      "censored": 1,
+      "horizon": 20.0,
+      "horizon_event_free": 0.17391304347826086,
+      "median": 5.0
+    },
+    {
+      "lab": "politics",
+      "data": "cohort.csv",
+      "subjects": 20,
+      "observed_events": 20,
+      "censored": 0,
+      "horizon": 60.0,
+      "horizon_event_free": 0.6499999999999999,
+      "median": 66.0
+    },
+    {
+      "lab": "politics",
+      "data": "cohort-2020-10-15.csv",
+      "subjects": 19,
+      "observed_events": 18,
+      "censored": 1,
+      "horizon": 60.0,
+      "horizon_event_free": 0.7222222222222222,
+      "median": 69.0
+    },
+    {
+      "lab": "sports",
+      "data": "cohort.csv",
+      "subjects": 35,
+      "observed_events": 31,
+      "censored": 4,
+      "horizon": 900.0,
+      "horizon_event_free": 0.11428571428571424,
+      "median": 334.0
+    },
+    {
+      "lab": "baseball",
+      "data": "cohort.csv",
+      "subjects": 71,
+      "observed_events": 66,
+      "censored": 5,
+      "horizon": 10.0,
+      "horizon_event_free": 0.07042253521126761,
+      "median": 2.0
+    },
+    {
+      "lab": "baseball",
+      "data": "full-game.csv",
+      "subjects": 71,
+      "observed_events": 71,
+      "censored": 0,
+      "horizon": 10.0,
+      "horizon_event_free": 0.07042253521126761,
+      "median": 2.0
+    },
+    {
+      "lab": "sports",
+      "data": "full_game_reveal.csv",
+      "subjects": 35,
+      "observed_events": 35,
+      "censored": 0,
+      "horizon": 900,
+      "horizon_event_free": 0.11428571428571424,
+      "median": 334.0
+    },
+    {
+      "lab": "television",
+      "data": "cohort.csv",
+      "subjects": 19,
+      "observed_events": 18,
+      "censored": 1,
+      "horizon": 133,
+      "horizon_event_free": 0.10526315789473684,
+      "median": 133.0
+    },
+    {
+      "lab": "television",
+      "data": "full_reveal.csv",
+      "subjects": 19,
+      "observed_events": 19,
+      "censored": 0,
+      "horizon": 133,
+      "horizon_event_free": 0.10526315789473684,
+      "median": 133.0
+    },
+    {
+      "lab": "dexter",
+      "data": "cohort.csv",
+      "subjects": 6,
+      "observed_events": 4,
+      "censored": 2,
+      "horizon": 48,
+      "horizon_event_free": 0.6666666666666667,
+      "median": 84.0
+    },
+    {
+      "lab": "dexter",
+      "data": "cohort-episode-95.csv",
+      "subjects": 6,
+      "observed_events": 3,
+      "censored": 3,
+      "horizon": 48,
+      "horizon_event_free": 0.6666666666666667,
+      "median": 84.0
+    }
+  ],
+  "device_reference_exact": true,
+  "model_outputs": {
+    "comparison.html": "d779164db6c990cf7c5e313e33807d7fb0e5fb55b02aeb522c633dd26798eb05",
+    "result.json": "2f2b1f5ea434b8c4e5c714fe2310f9060f1fc66229ab3366f7386ae4ba841e11",
+    "predictions.csv": "695c17084a56801f5c9f649008b2e3393d7243fd6149e9dab5fdf18abe8ab4f8"
+  },
+  "model_subjects": 180,
+  "prior_outputs_preserved_after_collision": true,
+  "invalid_flag_combination_wrong_lab_no_predictors_rejected": true
+}

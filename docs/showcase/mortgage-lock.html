@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lock the mortgage rate or wait? · Survival Strategy Framework</title>
+<meta name="description" content="Make two mortgage decisions using the rates a buyer could see that day. Change the deadline and see the difference in monthly dollars.">
+<link rel="stylesheet" href="showcase.css"><link rel="stylesheet" href="mortgage-lock.css">
+<script src="../../labs/mortgage_lock/replay-data.js" defer></script><script src="mortgage-lock.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#buyer-1">Skip to the mortgage decision</a>
+<header class="portfolio-bar"><div class="portfolio-row">
+<a class="portfolio-brand" href="index.html"><span class="portfolio-monogram" aria-hidden="true">AG</span>Andrew R. Goad<span class="portfolio-project">Survival Strategy Framework</span></a>
+<details class="portfolio-contents" id="mortgage-menu"><summary>Contents</summary>
+<nav aria-label="Study contents"><a href="#buyer-1">Make the first decision</a><a href="#signal">Test the Treasury signal</a><a href="#sources">Check the dates and dollars</a><a href="index.html">Framework home</a></nav>
+</details></div></header>
+<main>
+<section class="mortgage-hero" id="buyer-1" aria-labelledby="first-title"><div class="wrap mortgage-grid">
+<div class="buyer-copy"><p class="eyebrow">Household finance · Historical replay</p>
+<h1 id="first-title">Lock the mortgage rate or wait?</h1>
+<p class="buyer-lede">You close on a house in <span data-weeks>four weeks</span>. The average 30-year mortgage rate is <strong>6.35%</strong>, and the yield on the 10-year Treasury has fallen. Would you lock today or wait for another quarter-point drop?</p>
+<p class="buyer-note">Use the weekly U.S. average as a stand-in for a quote. Your lender could offer a different rate.</p></div>
+<div id="sheet-1"></div></div>
+<noscript><p class="wrap basic-message">Turn on JavaScript to make both choices and change the deadline. You can also <a href="../../labs/mortgage_lock/README.md">read the historical replay and calculations</a>.</p></noscript></section>
+<section class="mortgage-outcome" id="outcome-1" aria-labelledby="result-title-1" hidden></section>
+<section class="second-buyer" id="buyer-2" aria-labelledby="second-title" hidden><div class="wrap mortgage-grid">
+<div class="buyer-copy"><p class="eyebrow">A second buyer · September 19, 2024</p>
+<h2 id="second-title" tabindex="-1">Would you wait for the next quarter point?</h2>
+<p class="buyer-lede">Now you’re buying at <strong>6.09%</strong>. You have <span data-weeks>four weeks</span> before closing. The Treasury yield is still lower than it was four weeks ago. Would you make the same choice?</p>
+<p class="buyer-note">This buyer starts fresh. Only rates published through September 19 are visible when you choose.</p></div>
+<div id="sheet-2"></div></div></section>
+<section class="mortgage-outcome" id="outcome-2" aria-labelledby="result-title-2" hidden></section>
+<section class="mortgage-method" id="signal" aria-labelledby="signal-title"><div class="wrap"><div class="method-intro">
+<p class="eyebrow">Test the signal</p><h2 id="signal-title">Did falling Treasury yields help predict a better mortgage rate?</h2>
+<p>Start with whether mortgage rates rose or fell over the last four releases. A second forecast also uses the direction of Treasury yields. Test both on the same later weeks. Each buyer has four weekly releases to see a quarter-point drop.</p>
+</div><div id="pilot-results"></div></div></section>
+<section class="mortgage-sources" id="sources" aria-labelledby="sources-title"><div class="wrap source-grid"><div>
+<h2 id="sources-title">Check the dates and dollars.</h2>
+<p>The wait starts on the day Freddie Mac publishes its weekly average. Check the next one to four weekly readings, depending on your closing deadline. Stop at the first rate at least 0.25 percentage points below the starting rate. If none qualifies, use the final reading. An actual closing can fall between releases.</p>
+<p>For the Treasury clue, compare the last recorded 10-year yield through the day before each mortgage release with the reading available four weeks earlier. The source gives dates for the readings. The study did not reconstruct their exact publication times.</p>
+</div><div><h3>What does the payment include?</h3>
+<p>Each example uses a $350,000 loan with a fixed rate and 360 monthly payments. The dollars shown cover principal and interest, rounded to the nearest dollar. We calculate the difference before rounding either payment. Taxes, insurance and lender fees are separate.</p>
+<p class="source-links"><a href="../../labs/mortgage_lock/README.md">Open the study and reproduce the results</a><a href="../../labs/mortgage_lock/origins.csv" download>Download the weekly study rows (CSV)</a><a href="../../labs/mortgage_lock/replay.json">Inspect the two rate paths and forecast scores</a><a href="https://www.freddiemac.com/pmms/pmms_archives">Freddie Mac survey archive</a><a href="https://fred.stlouisfed.org/series/MORTGAGE30US">Weekly mortgage observations</a><a href="https://fred.stlouisfed.org/series/DGS10">Daily 10-year Treasury observations</a><a href="index.html#treasury">Explore the Treasury yield-curve history</a></p>
+</div></div></section>
+</main><footer class="mortgage-footer"><div class="wrap"><a href="index.html#field-studies">Return to the four stories</a></div></footer>
+<template id="buyer-sheet"><div class="rate-sheet">
+<p class="rate-date"></p>
+<div class="quote-line"><div><span>Mortgage rate today</span><strong class="origin-rate"></strong></div><div><span>Monthly payment</span><strong class="origin-payment"></strong></div></div>
+<p class="sheet-loan">$350,000 borrowed for 30 years · Principal and interest</p>
+<p class="treasury-clue"></p>
+<label class="deadline-row"><span>Time until closing</span><select><option value="1">1 weekly release</option><option value="2">2 weekly releases</option><option value="3">3 weekly releases</option><option value="4" selected>4 weekly releases</option></select></label>
+<p class="choice-rule"></p>
+<div class="mortgage-choices" role="group" aria-label="Choose what to do"><button type="button" data-choice="lock" aria-pressed="false"></button><button type="button" data-choice="wait" aria-pressed="false">Wait for a drop</button></div></div></template>
+<template id="outcome-template"><div class="wrap result-grid"><div>
+<p class="eyebrow result-choice"></p><h2 class="result-title" tabindex="-1"></h2><p class="result-explanation"></p>
+<dl class="payment-compare"><div><dt>Lock at the start</dt><dd class="lock-dollars"></dd></div><div><dt>Follow the waiting rule</dt><dd class="wait-dollars"></dd></div></dl>
+<p class="payment-difference"></p></div>
+<div class="result-trace"><figure><figcaption>Weekly mortgage rate versus your target</figcaption><div class="chart-slot"></div>
+<p class="chart-key"><span>Published average</span><span>Target rate</span></p></figure>
+<details class="rate-detail"><summary>See the dates and rates</summary><table><thead><tr><th scope="col">Date</th><th scope="col">Rate</th><th scope="col">Decision point</th></tr></thead><tbody></tbody></table></details></div>
+<div class="result-next"></div></div></template>
+</body></html>

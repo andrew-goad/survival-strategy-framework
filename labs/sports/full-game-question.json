@@ -1,0 +1,12 @@
+{
+  "question": "How long does a Thanksgiving NFL game stay scoreless?",
+  "entry": "Kickoff of each completed Thanksgiving Thursday NFL regular-season game, with the score 0–0.",
+  "event": "First official score by either team, at the scoring-summary clock.",
+  "censor": "Follow to game end. Every included completed game has an observed first score.",
+  "unit": "game-clock seconds",
+  "horizon": 900,
+  "id_col": "game_id",
+  "duration_col": "seconds_observed",
+  "event_col": "scored",
+  "predictors": []
+}

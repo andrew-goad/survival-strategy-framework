@@ -1,0 +1,12 @@
+{
+  "question": "How long after opening does a support ticket reach its first resolution?",
+  "entry": "A newly opened ticket enters on its opening date, before any resolution.",
+  "event": "First recorded resolution on or before the March 31, 2025 study cutoff.",
+  "censor": "The last verified open date through March 31, 2025 when no earlier resolution was observed.",
+  "unit": "days",
+  "horizon": 10,
+  "id_col": "ticket_id",
+  "duration_col": "elapsed_days",
+  "event_col": "resolved",
+  "predictors": []
+}

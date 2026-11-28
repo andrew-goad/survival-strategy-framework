@@ -1,0 +1,158 @@
+{
+  "game_pk": 824695,
+  "at_bat_number": 49,
+  "pitch_number": 4,
+  "play_id": "b21e7051-d486-3b66-bd09-9d40c72302f9",
+  "before": {
+    "date": "2026-04-10",
+    "park": "Wrigley Field",
+    "away": "Pittsburgh Pirates",
+    "home": "Chicago Cubs",
+    "inning": 7,
+    "half": "top",
+    "outs": 1,
+    "bases": "empty",
+    "base_mask": 0,
+    "balls": 0,
+    "strikes": 2,
+    "score": {
+      "PIT": 2,
+      "CHC": 0
+    },
+    "batter": "Nick Gonzales",
+    "pitcher": "Caleb Thielbar",
+    "catcher": "Carson Kelly",
+    "umpire": "Roberto Ortiz",
+    "original_call": "strike",
+    "pitch_type": "Four-Seam Fastball",
+    "team": "PIT",
+    "stock": 1,
+    "opposing_stock": 2,
+    "prior_pittsburgh_challenges": [
+      {
+        "pa": 40,
+        "pitch": 2,
+        "inning": 6,
+        "half": "bottom",
+        "challenger": "Joey Bart",
+        "batter": "Alex Bregman",
+        "pitcher": "Carmen Mlodzinski",
+        "before_count": "1–0",
+        "original_call": "ball",
+        "official_call": "strike",
+        "ruling": "overturned",
+        "stock_before": 2,
+        "stock_after": 2
+      },
+      {
+        "pa": 45,
+        "pitch": 3,
+        "inning": 6,
+        "half": "bottom",
+        "challenger": "Joey Bart",
+        "batter": "Matt Shaw",
+        "pitcher": "Mason Montgomery",
+        "before_count": "0–2",
+        "original_call": "ball",
+        "official_call": "ball",
+        "ruling": "confirmed",
+        "stock_before": 2,
+        "stock_after": 1
+      }
+    ],
+    "count_values": {
+      "ball_expected_runs": 0.22,
+      "strike_expected_runs": 0.1,
+      "potential_gain_runs": 0.12
+    }
+  },
+  "reveal": {
+    "signal": "Gonzales started to signal, then tried to withdraw. Ortiz accepted the initial request.",
+    "ruling": "overturned",
+    "official_call": "ball",
+    "post_count": "1–2",
+    "pirates_remaining": 1,
+    "speed_mph": 93.6,
+    "mlb_reported_inches_outside": 1.3,
+    "tracking": {
+      "plate_x": 0.9343551437273276,
+      "plate_z": 2.2109007514644103,
+      "sz_bot": 1.539566929,
+      "sz_top": 3.05062336,
+      "units": "feet",
+      "perspective": "catcher",
+      "plane": "middle of the plate",
+      "half_plate_inches": 8.5,
+      "assumed_ball_radius_inches": 1.45,
+      "estimated_edge_inches_outside": 1.262262
+    },
+    "later_pitches_in_pa": 4,
+    "pa_result": "Flyout",
+    "fielder": "Ian Happ",
+    "final_score": {
+      "PIT": 2,
+      "CHC": 0
+    }
+  },
+  "later": {
+    "scope": "Observed regulation sequence after the successful review",
+    "total_pitches": 87,
+    "pittsburgh_adverse_takes_with_inventory": 27,
+    "pittsburgh_issued_challenges": 0,
+    "presumed_passes": 27,
+    "higher_potential_count": 12,
+    "same_potential_count": 2,
+    "correctable_proxy_count": 0,
+    "higher_and_correctable_proxy_count": 0,
+    "nearest_later_margin_to_estimated_zone_boundary_inches": 1.390558,
+    "final_pirates_remaining": 1,
+    "regulation_outcome": "regulation ended without a later qualifying pitch",
+    "highest_potential": {
+      "pa": 62,
+      "pitch": 7,
+      "id": "cc4499b3-1b75-343b-98ac-f6d8a64fb3d5",
+      "inning": 8,
+      "half": "bottom",
+      "outs": 2,
+      "base_mask": 1,
+      "before_count": "3–2",
+      "original_call": "ball",
+      "batter": "Carson Kelly",
+      "pitcher": "Gregory Soto",
+      "potential_gain_runs": 0.44,
+      "estimated_edge_inches_outside": 2.214803,
+      "estimated_correctable": false
+    },
+    "interpretation": "Eligibility on passed pitches and their potential corrections are inferred. A pass on the original strike three would have ended this plate appearance immediately."
+  },
+  "evidence": {
+    "ordered_pitches": 298,
+    "ledger_csv_sha256": "19bca4748122ba50104e8f2a6e6a4235f37337954e397c2d9c7b50a4650308e9"
+  },
+  "sources": [
+    {
+      "name": "MLB reporting on the signal and measured location",
+      "url": "https://www.mlb.com/pirates/news/nick-gonzales-tries-to-take-back-abs-challenge-but-wins-anyway"
+    },
+    {
+      "name": "Official Gameday play-by-play",
+      "url": "https://www.mlb.com/gameday/824695/final/play-by-play"
+    },
+    {
+      "name": "Official Gameday JSON",
+      "url": "https://statsapi.mlb.com/api/v1.1/game/824695/feed/live"
+    },
+    {
+      "name": "Statcast Search field definitions",
+      "url": "https://baseballsavant.mlb.com/csv-docs"
+    },
+    {
+      "name": "2026 Statcast archive used for this replay",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/mlb_statcast/mlb_statcast_2026.csv.gz"
+    },
+    {
+      "name": "Tom Tango’s historical run-expectancy table",
+      "url": "https://tangotiger.com/images/uploads/re288_recursive.png"
+    }
+  ]
+}

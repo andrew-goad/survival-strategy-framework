@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "analysis": "Time to first zero contractual receivable",
+  "source": {
+    "commit": "d89a9ae1d0ecb3aaa655862e7e343532e33c773d",
+    "url": "https://github.com/andrew-goad/merchant-sales-based-financing-strategy-simulator/tree/d89a9ae1d0ecb3aaa655862e7e343532e33c773d/research-site/evidence",
+    "study": "750 · Local GUI Take 4",
+    "cutoffDay": 120,
+    "largeStudy": "25,000 · AWS GUI",
+    "manifestSha256": "7b56d3ac019423afb84e1ec4d8c61c5977d27f22ee75526b11b1094148450ce8",
+    "inputSha256": {
+      "application_paths.csv": "78914df09810c771c20afca5ff89d715374c5495ae38fcfecd39fe8cb06204de",
+      "funding_pairs.csv": "4fd76ad41c812661086e103beeb5eb96d96633013e9e9b59a1225e2c661f2a37",
+      "jointly_funded_terms_and_payoff.csv": "bd7379fee002350ff38b88f2633ba919cf0b2c62cf9e264bd16740279c64cf4f",
+      "merchant_000462.csv": "c749bb0551ad535f169b557839c1bc1e4c77663994ebfad37c3e4e8245dd7ec9",
+      "merchant_000499_stress_sales.csv": "a3aff94da36281342fb08816af93aa7c2749717cf52b3304687cdd63f9e82359",
+      "funded_paths_25000.csv": "cac56271aff85d1c6c73d9082346c1533335902b48e331b3c73c56940ae06d1f"
+    }
+  },
+  "selection": {
+    "local": {
+      "applications": 750,
+      "baselineFunded": 115,
+      "stressFunded": 35,
+      "paired": 35,
+      "matchingTerms": 34
+    },
+    "large": {
+      "baseline": {
+        "funded": 3337,
+        "open": 176
+      },
+      "stress": {
+        "funded": 1005,
+        "open": 43
+      },
+      "paired": {
+        "funded": 1005,
+        "baselineOpen": 36,
+        "stressOpen": 43
+      }
+    }
+  },
+  "matchingTerms": {
+    "n": 34,
+    "baseline": {
+      "medianDay": 47,
+      "restrictedMeanDays": 47.35294117647059,
+      "paid": 34,
+      "open": 0
+    },
+    "stress": {
+      "medianDay": 47,
+      "restrictedMeanDays": 48.088235294117645,
+      "paid": 33,
+      "open": 1
+    }
+  },
+  "dailyTraceIds": [
+    "M000462",
+    "M000499"
+  ],
+  "scope": "Synthetic scenario comparison. Large-study exposure is observed at day 120. Exact payoff times in this exhibit cover the Local Take 4 pairs only.",
+  "resultSha256": "e21c10c11d4272812c4443ab0bdf58e7e17685cace722d9945531211d79eb0ea",
+  "browserSha256": "ce1913cd142f2151a88e6c039fe44498cf659681dfbf02a9650bcf478e8cc01e"
+}

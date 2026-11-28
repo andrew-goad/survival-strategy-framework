@@ -1,0 +1,37 @@
+{
+  "cutoff": "2025-03-31",
+  "source_records": 10,
+  "model_rows": 4,
+  "risk_at_day_10": 3,
+  "s_10": "2/3",
+  "viewport_checks": [
+    {
+      "width": 320,
+      "chart_records_validated": 4,
+      "local_links_valid": true,
+      "overflow": false,
+      "js_errors": []
+    },
+    {
+      "width": 390,
+      "chart_records_validated": 4,
+      "local_links_valid": true,
+      "overflow": false,
+      "js_errors": []
+    },
+    {
+      "width": 1024,
+      "chart_records_validated": 4,
+      "local_links_valid": true,
+      "overflow": false,
+      "js_errors": []
+    },
+    {
+      "width": 1440,
+      "chart_records_validated": 4,
+      "local_links_valid": true,
+      "overflow": false,
+      "js_errors": []
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "kind": "matched_survival_comparison",
+  "contract": {
+    "question": "How long do commissioned devices operate before a first service interruption?",
+    "entry": "Each device enters on its commissioning date, while operating.",
+    "event": "First service interruption recorded after commissioning.",
+    "censor": "Observation ends while the device is still observed to be operating without an interruption.",
+    "unit": "days",
+    "horizon": 30.0,
+    "id_col": "device_id",
+    "duration_col": "days_observed",
+    "event_col": "interrupted",
+    "predictors": [
+      "baseline_load",
+      "age_at_install"
+    ]
+  },
+  "cohort": {
+    "subjects": 180,
+    "events": 96,
+    "censored": 84,
+    "at_risk_before_horizon": 111
+  },
+  "design": {
+    "folds": 5,
+    "seed": 42,
+    "split": "ID-sorted subjects; shuffled KFold. One held-out prediction per subject.",
+    "prediction": "P(T > horizon). Cox, AFT and forest use the same declared entry predictors; KM uses training outcomes only.",
+    "parameters": {
+      "cox_ridge_penalty": 0.1,
+      "weibull_ridge_penalty": 0.001,
+      "forest": {
+        "n_estimators": 64,
+        "max_depth": 6,
+        "min_samples_leaf": 5,
+        "max_features": "sqrt",
+        "random_state": 42,
+        "n_jobs": 1,
+        "max_samples": "min(1800, training fold size)"
+      }
+    },
+    "scoring": "Training reverse-KM IPCW. Case: observed event by h, weighted by 1/G(T-). Control: follow-up beyond h, weighted by 1/G(h). Early censoring, including at h, contributes zero Brier loss. Divide by all subjects.",
+    "summary": "Fold-size-weighted mean of the five held-out scores. Calibration gap is mean predicted event-free probability minus held-out Kaplan\u2013Meier. Dynamic AUC requires cases and controls in every fold.",
+    "scope": "Independent subjects, one right-censored event, exchangeable random folds and entry-time predictors. A temporal, repeated-subject, competing-risk or intervention study requires a different validation design."
+  },
+  "models": [
+    {
+      "id": "km",
+      "label": "Kaplan\u2013Meier",
+      "brier": 0.22252702406339028,
+      "dynamic_auc": 0.5,
+      "mean_predicted_event_free": 0.6771466993625525,
+      "observed_event_free": 0.6777329774805071,
+      "calibration_gap": -0.0005862781179546195
+    },
+    {
+      "id": "cox",
+      "label": "Penalized Cox",
+      "brier": 0.21443787208853532,
+      "dynamic_auc": 0.6167496792346259,
+      "mean_predicted_event_free": 0.6794471944751985,
+      "observed_event_free": 0.6777329774805071,
+      "calibration_gap": 0.0017142169946913176
+    },
+    {
+      "id": "aft",
+      "label": "Weibull AFT",
+      "brier": 0.21454027324304425,
+      "dynamic_auc": 0.61754823053397,
+      "mean_predicted_event_free": 0.6937114860207089,
+      "observed_event_free": 0.6777329774805071,
+      "calibration_gap": 0.015978508540201747
+    },
+    {
+      "id": "forest",
+      "label": "Random survival forest",
+      "brier": 0.2364446373308138,
+      "dynamic_auc": 0.5131198898781525,
+      "mean_predicted_event_free": 0.665293982201605,
+      "observed_event_free": 0.6777329774805071,
+      "calibration_gap": -0.012438995278902132
+    }
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "train": 144,
+      "test": 36,
+      "train_events": 78,
+      "test_events": 18,
+      "test_cases_by_horizon": 13,
+      "test_controls_past_horizon": 19,
+      "test_censored_by_horizon": 4,
+      "train_censor_survival_at_horizon": 0.8848021173119905,
+      "models": {
+        "km": {
+          "brier": 0.23667757779405488,
+          "dynamic_auc": 0.5,
+          "mean_predicted_event_free": 0.6906754619526154,
+          "observed_event_free": 0.6219481605351173,
+          "calibration_gap": 0.06872730141749817
+        },
+        "cox": {
+          "brier": 0.23223495242990058,
+          "dynamic_auc": 0.5651427503113579,
+          "mean_predicted_event_free": 0.6636947140780011,
+          "observed_event_free": 0.6219481605351173,
+          "calibration_gap": 0.04174655354288381
+        },
+        "aft": {
+          "brier": 0.23299203785995307,
+          "dynamic_auc": 0.5651427503113579,
+          "mean_predicted_event_free": 0.6586035384899058,
+          "observed_event_free": 0.6219481605351173,
+          "calibration_gap": 0.03665537795478857
+        },
+        "forest": {
+          "brier": 0.24386589483578314,
+          "dynamic_auc": 0.5265494062080108,
+          "mean_predicted_event_free": 0.6510619836058992,
+          "observed_event_free": 0.6219481605351173,
+          "calibration_gap": 0.02911382307078192
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "train": 144,
+      "test": 36,
+      "train_events": 73,
+      "test_events": 23,
+      "test_cases_by_horizon": 13,
+      "test_controls_past_horizon": 21,
+      "test_censored_by_horizon": 2,
+      "train_censor_survival_at_horizon": 0.8666615859346777,
+      "models": {
+        "km": {
+          "brier": 0.24657817622882203,
+          "dynamic_auc": 0.5,
+          "mean_predicted_event_free": 0.6891066039094483,
+          "observed_event_free": 0.6337448559670783,
+          "calibration_gap": 0.05536174794237003
+        },
+        "cox": {
+          "brier": 0.246812983433588,
+          "dynamic_auc": 0.5328660654237171,
+          "mean_predicted_event_free": 0.6984041047638848,
+          "observed_event_free": 0.6337448559670783,
+          "calibration_gap": 0.06465924879680651
+        },
+        "aft": {
+          "brier": 0.2510374005379807,
+          "dynamic_auc": 0.536858821920438,
+          "mean_predicted_event_free": 0.716373050131055,
+          "observed_event_free": 0.6337448559670783,
+          "calibration_gap": 0.08262819416397671
+        },
+        "forest": {
+          "brier": 0.26682317211738016,
+          "dynamic_auc": 0.526163281281613,
+          "mean_predicted_event_free": 0.6925142654361873,
+          "observed_event_free": 0.6337448559670783,
+          "calibration_gap": 0.058769409469109024
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "train": 144,
+      "test": 36,
+      "train_events": 76,
+      "test_events": 20,
+      "test_cases_by_horizon": 13,
+      "test_controls_past_horizon": 20,
+      "test_censored_by_horizon": 3,
+      "train_censor_survival_at_horizon": 0.8762337850812298,
+      "models": {
+        "km": {
+          "brier": 0.2390819731973252,
+          "dynamic_auc": 0.5,
+          "mean_predicted_event_free": 0.6895039622452568,
+          "observed_event_free": 0.6279132023179642,
+          "calibration_gap": 0.06159075992729257
+        },
+        "cox": {
+          "brier": 0.23038778878151023,
+          "dynamic_auc": 0.6309109794996366,
+          "mean_predicted_event_free": 0.669088468984922,
+          "observed_event_free": 0.6279132023179642,
+          "calibration_gap": 0.04117526666695781
+        },
+        "aft": {
+          "brier": 0.23288024219130873,
+          "dynamic_auc": 0.6309109794996366,
+          "mean_predicted_event_free": 0.6748721562467432,
+          "observed_event_free": 0.6279132023179642,
+          "calibration_gap": 0.046958953928779024
+        },
+        "forest": {
+          "brier": 0.26680124056753834,
+          "dynamic_auc": 0.5099559028401754,
+          "mean_predicted_event_free": 0.6590929895102797,
+          "observed_event_free": 0.6279132023179642,
+          "calibration_gap": 0.03117978719231551
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "train": 144,
+      "test": 36,
+      "train_events": 80,
+      "test_events": 16,
+      "test_cases_by_horizon": 6,
+      "test_controls_past_horizon": 27,
+      "test_censored_by_horizon": 3,
+      "train_censor_survival_at_horizon": 0.8698098659976029,
+      "models": {
+        "km": {
+          "brier": 0.18155340314846527,
+          "dynamic_auc": 0.5,
+          "mean_predicted_event_free": 0.6387091906785601,
+          "observed_event_free": 0.8307291666666669,
+          "calibration_gap": -0.19201997598810672
+        },
+        "cox": {
+          "brier": 0.16188434970304394,
+          "dynamic_auc": 0.6685591963672661,
+          "mean_predicted_event_free": 0.659183340619395,
+          "observed_event_free": 0.8307291666666669,
+          "calibration_gap": -0.17154582604727187
+        },
+        "aft": {
+          "brier": 0.15199205017950035,
+          "dynamic_auc": 0.6685591963672661,
+          "mean_predicted_event_free": 0.6861192407380416,
+          "observed_event_free": 0.8307291666666669,
+          "calibration_gap": -0.1446099259286252
+        },
+        "forest": {
+          "brier": 0.19244210534216308,
+          "dynamic_auc": 0.43284212186429555,
+          "mean_predicted_event_free": 0.640802552695496,
+          "observed_event_free": 0.8307291666666669,
+          "calibration_gap": -0.18992661397117083
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "train": 144,
+      "test": 36,
+      "train_events": 77,
+      "test_events": 19,
+      "test_cases_by_horizon": 11,
+      "test_controls_past_horizon": 20,
+      "test_censored_by_horizon": 5,
+      "train_censor_survival_at_horizon": 0.8914453945638046,
+      "models": {
+        "km": {
+          "brier": 0.20874398994828403,
+          "dynamic_auc": 0.5,
+          "mean_predicted_event_free": 0.6777382780268818,
+          "observed_event_free": 0.674329501915709,
+          "calibration_gap": 0.003408776111172851
+        },
+        "cox": {
+          "brier": 0.20086928609463398,
+          "dynamic_auc": 0.6862694045711512,
+          "mean_predicted_event_free": 0.7068653439297893,
+          "observed_event_free": 0.674329501915709,
+          "calibration_gap": 0.03253584201408033
+        },
+        "aft": {
+          "brier": 0.20379963544647833,
+          "dynamic_auc": 0.6862694045711512,
+          "mean_predicted_event_free": 0.7325894444977986,
+          "observed_event_free": 0.674329501915709,
+          "calibration_gap": 0.05825994258208966
+        },
+        "forest": {
+          "brier": 0.21229077379120442,
+          "dynamic_auc": 0.5700887371966673,
+          "mean_predicted_event_free": 0.6829981197601627,
+          "observed_event_free": 0.674329501915709,
+          "calibration_gap": 0.008668617844453719
+        }
+      }
+    }
+  ],
+  "input_sha256": "7173e8b733981bb14ab76590961d2bba12758ba272843f666cfd3c09e548401a",
+  "config_sha256": "ba507d796d229a2257ba8d8a745cd524e9ce3879be821c972fdb20369d89e401",
+  "implementation_sha256": {
+    "compare_models.py": "57afce474ea61ce45b0c781f50f76874523afc2e260eb5eab53a9ccc11947872",
+    "run_question.py": "427bd60d53a5e0446f7ff950f42527ef93d9872cdb0de1350aeb13b9f5deb7a8",
+    "render_comparison.py": "7a94b4adadeef46820b3198c3a4014411bb96bdaac6b2d6e63022b981ecf556e",
+    "src/ipcw.py": "c8d990e862dad86cc19d9d2bcceefa4f5e48760023307a2a2f422b2e0bdc181c"
+  },
+  "package_versions": {
+    "scikit-survival": "0.28.0",
+    "scikit-learn": "1.9.1",
+    "lifelines": "0.30.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "predictions_sha256": "243585236385c96790f7addfbf497ed9871f39aa57193af66c1e93d09215356d",
+  "comparison_html_sha256": "16b67d6fc1e6f4a91c12f7f441874f503d4a8fca7286651b2b51ca4e8a279ce5"
+}

@@ -1,0 +1,12 @@
+{
+  "games": 35,
+  "all_nflverse_dates_and_final_score_pairs_match": true,
+  "ESPN_first_score_clock_and_Q1_box_matches": 35,
+  "events": 31,
+  "right_censored": 4,
+  "median_seconds": 334,
+  "all_censored_games_revealed_in_Q2": true,
+  "full_scored": 35,
+  "nflverse_source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+  "nflverse_snapshot_sha256": "aeb6907efa8fdfde9bcb1a213ece00c05bccaf0585a0e2a91f258da11e687f78"
+}

@@ -1,0 +1,61 @@
+{
+  "football": {
+    "years": [
+      2015,
+      2026
+    ],
+    "thanksgiving_scoreboards": 12,
+    "eligible_games": 35,
+    "membership_cross_check": "12 ESPN date schedules and nflverse regular-season records on the fourth Thursday in November, Eastern game date",
+    "seconds_and_events_cross_check": "Earliest confirmed scoring play from drive play-by-play, quarter score and final scores independently matched to facts and both framework CSVs for every game.",
+    "q1": {
+      "events": 31,
+      "censored": 4,
+      "still_scoreless": "4/35",
+      "median_seconds": 334
+    },
+    "full_game": {
+      "events": 35,
+      "maximum_first_score_seconds": 1684
+    },
+    "2020": {
+      "games_played_on_thanksgiving": 2,
+      "baltimore_at_pittsburgh_played": "2020-12-02",
+      "nfl_source": "https://www.nfl.com/news/ravens-steelers-game-on-wednesday-maurkice-pouncey-on-covid-list"
+    },
+    "2026_chiefs_bills": {
+      "game_id": "401873082",
+      "q1_seconds_and_event": [
+        900,
+        0
+      ],
+      "full_seconds_and_event": [
+        928,
+        1
+      ],
+      "official_gamebook_first_score": "Q2 14:32 remaining; James Cook 5-yard rush. Final KC 10, BUF 13.",
+      "gamebook_url": "https://static.www.nfl.com/image/upload/v1795753954/gamecenter/abbf321b-4feb-11f1-abca-2c54536568a9.pdf",
+      "gamebook_sha256": "176802e3d77ebc23452f8cf686a8b4f361658315498d4d19b242227c2dc3ad8f"
+    },
+    "sha256": {
+      "game_facts.csv": "1336c894a8d3f303f3007e2f858a03c97b0cda0055c85cb0fe8144fcb9968571",
+      "cohort.csv": "6c5c477a7a63762adaaf8a3928e8284e35d24e516ac2ef3c10d6afb876a70fdf",
+      "full_game_reveal.csv": "cbd50942f2852e87ecb614c931fa77dcf101d136a5fd4a263c04f6bd1dcd2dc1"
+    }
+  },
+  "baseball": {
+    "raw_annual_MLB_responses_verified": 12,
+    "matched_final_games": 71,
+    "two_terminal_views_and_final_scores_match_all": true,
+    "five_inning_events": 66,
+    "still_scoreless_after_five": 5,
+    "median_first_scoring_half": 2,
+    "censored_games_and_revealed_first_scoring_half": {
+      "487633": 13,
+      "526514": 12,
+      "563410": 12,
+      "715719": 11,
+      "748534": 13
+    }
+  }
+}

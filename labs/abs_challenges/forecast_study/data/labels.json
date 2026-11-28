@@ -1,0 +1,67 @@
+{
+  "source_sha256": "89ce1fe59f64c08360d43815bf2114d5e351bb8aba99a422a61e18d39eae4bc7",
+  "ledger_sha256": "623bcf409ab31add9d84f5a2122aeba701a8312bbedcba3a23c4b1e436989f2a",
+  "games_in_source": 2422,
+  "landmarks": 95251,
+  "counts": {
+    "ending": {
+      "higher_value": 36005,
+      "regulation_end": 38690,
+      "exhausted": 20536,
+      "indeterminate_tracking": 20
+    },
+    "target": {
+      "1": 36005,
+      "0": 59226,
+      "": 20
+    },
+    "target_zone_small010": {
+      "1": 36204,
+      "0": 59027,
+      "": 20
+    },
+    "target_zone_large010": {
+      "1": 36033,
+      "0": 59198,
+      "": 20
+    },
+    "target_narrow": {
+      "1": 34872,
+      "0": 60359,
+      "": 20
+    },
+    "target_wide": {
+      "1": 37338,
+      "0": 57893,
+      "": 20
+    },
+    "target_zone_small025": {
+      "1": 36341,
+      "0": 58890,
+      "": 20
+    },
+    "target_zone_large025": {
+      "1": 36165,
+      "0": 59066,
+      "": 20
+    },
+    "target_strict025": {
+      "1": 33013,
+      "0": 62218,
+      "": 20
+    },
+    "target_permissive025": {
+      "1": 39167,
+      "0": 56064,
+      "": 20
+    },
+    "target_lower": {
+      "1": 36005,
+      "0": 59246
+    },
+    "target_upper": {
+      "1": 36025,
+      "0": 59226
+    }
+  }
+}

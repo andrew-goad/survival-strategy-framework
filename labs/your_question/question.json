@@ -1,0 +1,12 @@
+{
+  "question": "How long do commissioned devices operate before a first service interruption?",
+  "entry": "Each device enters on its commissioning date, while operating.",
+  "event": "First service interruption recorded after commissioning.",
+  "censor": "Observation ends while the device is still observed to be operating without an interruption.",
+  "unit": "days",
+  "horizon": 30,
+  "id_col": "device_id",
+  "duration_col": "days_observed",
+  "event_col": "interrupted",
+  "predictors": ["baseline_load", "age_at_install"]
+}

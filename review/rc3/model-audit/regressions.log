@@ -1,0 +1,10 @@
+test_cohort_and_every_held_out_score (test_portable_models.PortableComparisonTests.test_cohort_and_every_held_out_score) ... ok
+test_permutation_and_custom_column_names (test_portable_models.PortableComparisonTests.test_permutation_and_custom_column_names) ... ok
+test_predictors_copying_outcomes_and_flat_fold (test_portable_models.PortableComparisonTests.test_predictors_copying_outcomes_and_flat_fold) ... ok
+test_rejected_inputs_and_existing_results (test_portable_models.PortableComparisonTests.test_rejected_inputs_and_existing_results) ... ok
+test_tied_censoring_reference (test_portable_models.PortableComparisonTests.test_tied_censoring_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 13.029s
+
+OK

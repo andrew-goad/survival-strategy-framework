@@ -171,10 +171,13 @@ import hashlib
 import importlib.metadata
 import json
 import platform
+import math
+import uuid
+from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
 import sys
 import traceback
 import warnings
-from dataclasses import asdict, dataclass, field, is_dataclass
+from dataclasses import asdict, dataclass, field, is_dataclass, replace
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Literal, Mapping, Sequence
@@ -234,7 +237,8 @@ from reportlab.platypus import (
 # ENGINE CONSTANTS AND VISUAL TOKENS
 # ==================================================================================================
 
-ENGINE_RELEASE = "2026.07-mainline"
+ENGINE_RELEASE = "2026.11-rc4"
+ENGINE_FILE_SHA256 = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 
 # Report colors intentionally mirror the broader portfolio's restrained dark technical aesthetic.
 COLOR_BACKGROUND = "#07131A"
@@ -322,6 +326,12 @@ class FrameworkConfig:
     # Output governance.
     output_root: Path = Path("outputs")
     save_input_snapshot: bool = True
+    # A capacity counts individuals, including at tied scores. If omitted the risk quantile sets it.
+    target_capacity: int | None = None
+    unavailable_at_scoring: tuple[str, ...] = ()
+    generator_seed: int | None = None
+    # RC1: report the actual dataset for both shipped demos and caller-supplied runs.
+    data_source_label: str = "User-supplied time-to-event records"
 
 
 @dataclass(frozen=True)
@@ -502,7 +512,7 @@ class RunArtifacts:
     acceptance_status: str
     power_point: Path
     technical_pdf: Path
-    manifest: Mapping[str, str]
+    manifest: Mapping[str, Any]
 
 # ==================================================================================================
 # GENERIC UTILITY FUNCTIONS
@@ -533,8 +543,8 @@ def to_jsonable(value: Any) -> Any:
         return [to_jsonable(item) for item in value]
     if isinstance(value, (np.integer,)):
         return int(value)
-    if isinstance(value, (np.floating,)):
-        return float(value)
+    if isinstance(value, (float, np.floating)):
+        return float(value) if math.isfinite(value) else None
     if isinstance(value, (np.bool_,)):
         return bool(value)
     if isinstance(value, datetime):
@@ -544,8 +554,10 @@ def to_jsonable(value: Any) -> Any:
 
 def write_json(path: Path, payload: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", encoding="utf-8") as stream:
-        json.dump(to_jsonable(payload), stream, indent=2, sort_keys=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    with temporary.open("w", encoding="utf-8") as stream:
+        json.dump(to_jsonable(payload), stream, indent=2, sort_keys=True, allow_nan=False)
+    temporary.replace(path)
 
 
 def package_versions() -> dict[str, str]:
@@ -568,20 +580,24 @@ def package_versions() -> dict[str, str]:
     return versions
 
 
-def dataframe_fingerprint(df: pd.DataFrame, id_col: str) -> str:
-    """Creates a stable SHA-256 fingerprint for the run input.
+def canonicalize_input(df: pd.DataFrame, id_col: str) -> pd.DataFrame:
+    """Use the governed identifier for ordering, independent of caller row labels."""
+    return df.sort_values(id_col, kind="stable").reset_index(drop=True)
 
-    Sorting by the governed ID prevents a harmless row-order change from producing a different
-    fingerprint. The fingerprint is lineage evidence; it is not a cryptographic privacy control.
-    """
-    ordered = df.sort_values(id_col).reset_index(drop=True)
-    hashed = pd.util.hash_pandas_object(ordered, index=False).values.tobytes()
-    return hashlib.sha256(hashed).hexdigest()
+
+def dataframe_fingerprint(df: pd.DataFrame, id_col: str) -> str:
+    """Bind the ordered names, dtypes and ID-sorted values to the same input identity."""
+    ordered = canonicalize_input(df, id_col)
+    schema = [(str(column), str(dtype)) for column, dtype in ordered.dtypes.items()]
+    digest = hashlib.sha256(json.dumps(schema, ensure_ascii=False).encode("utf-8"))
+    digest.update(b"\0")
+    digest.update(pd.util.hash_pandas_object(ordered, index=False).values.astype("<u8").tobytes())
+    return digest.hexdigest()
 
 
 def create_run_directory(config: FrameworkConfig, fingerprint: str) -> tuple[str, Path]:
-    timestamp = utc_now().strftime("%Y%m%dT%H%M%SZ")
-    run_id = f"{timestamp}_{fingerprint[:8]}"
+    timestamp = utc_now().strftime("%Y%m%dT%H%M%S%fZ")
+    run_id = f"{timestamp}_{fingerprint[:8]}_{uuid.uuid4().hex[:8]}"
     run_directory = config.output_root / safe_slug(config.project_name) / run_id
     (run_directory / "charts").mkdir(parents=True, exist_ok=False)
     return run_id, run_directory
@@ -687,41 +703,40 @@ def ipcw_brier_score(
     events: Sequence[int],
     predicted_survival: Sequence[float],
     horizon: float,
+    *,
+    training_durations: Sequence[float] | None = None,
+    training_events: Sequence[int] | None = None,
 ) -> float:
-    """Calculates an inverse-probability-of-censoring weighted Brier score.
+    """Use training-fold censoring for validation, or same-cohort weights for descriptive use.
 
-    Why IPCW is needed:
-    A subject censored before the evaluation horizon has an unknown event status at that horizon.
-    The censoring distribution is therefore estimated with a Kaplan-Meier model and used to weight
-    observable cases. This is more defensible than treating censored-before-horizon records as known
-    non-events or silently discarding them.
+    An unsupported horizon returns NaN. A zero censoring probability cannot be repaired
+    with a numerical floor, because the corresponding event-free outcome is unobserved.
     """
     duration = np.asarray(durations, dtype=float)
     event = np.asarray(events, dtype=int)
     prediction = np.asarray(predicted_survival, dtype=float)
-
-    censor_km = KaplanMeierFitter()
-    censor_km.fit(duration, event_observed=1 - event)
-
-    epsilon = 1e-8
-    g_horizon = max(float(np.asarray(censor_km.predict(horizon)).reshape(-1)[0]), epsilon)
-    contributions = np.zeros(len(duration), dtype=float)
-
-    event_before = (duration <= horizon) & (event == 1)
-    still_observed = duration > horizon
-
-    for index in np.where(event_before)[0]:
-        time_before_event = max(float(np.nextafter(duration[index], -np.inf)), 0.0)
-        g_event = max(
-            float(np.asarray(censor_km.predict(time_before_event)).reshape(-1)[0]),
-            epsilon,
-        )
-        contributions[index] = (prediction[index] ** 2) / g_event
-
-    contributions[still_observed] = ((1.0 - prediction[still_observed]) ** 2) / g_horizon
-    # Subjects censored before the horizon receive zero contribution because their horizon status is
-    # not observable under the IPCW formulation.
-    return float(np.mean(contributions))
+    if (training_durations is None) != (training_events is None):
+        raise ValueError("Supply both training duration and event vectors.")
+    reference = duration if training_durations is None else np.asarray(training_durations, dtype=float)
+    reference_event = event if training_events is None else np.asarray(training_events, dtype=int)
+    if not np.any(reference > horizon) or not np.any(duration > horizon):
+        return float("nan")
+    # Reverse Kaplan-Meier: at tied times, remove observed failures before censorings.
+    times, codes, counts = np.unique(reference, return_inverse=True, return_counts=True)
+    failures = np.bincount(codes, weights=reference_event, minlength=len(times))
+    risk = np.cumsum(counts[::-1])[::-1] - failures
+    censor_rate = np.divide(counts - failures, risk, out=np.zeros_like(risk), where=risk > 0)
+    survival = np.r_[1.0, np.cumprod(1.0 - censor_rate)]
+    g_horizon = survival[np.searchsorted(times, horizon, side="right")]
+    cases = (duration <= horizon) & (event == 1)
+    controls = duration > horizon
+    # Under event-first ties a failure is known before the censoring jump at its time.
+    g_cases = survival[np.searchsorted(times, duration[cases], side="left")]
+    if g_horizon <= 0 or np.any(g_cases <= 0):
+        return float("nan")
+    errors = np.sum(prediction[cases] ** 2 / g_cases)
+    errors += np.sum((1.0 - prediction[controls]) ** 2 / g_horizon)
+    return float(errors / len(duration))
 
 
 def modeled_direction(
@@ -933,6 +948,7 @@ def generate_synthetic_retention_data(
         data["support_tickets_90d"] * data["support_resolution_days"]
     )
     data["onboarding_completion_sq"] = data["onboarding_completion"] ** 2
+    data.attrs["retention_generator_seed"] = int(seed)
 
     return data
 
@@ -945,6 +961,7 @@ def build_default_retention_config(output_root: Path = Path("outputs")) -> Frame
     """Returns the public synthetic-retention demonstration contract."""
     return FrameworkConfig(
         project_name="Survival Strategy Framework - Synthetic Retention Demo",
+        data_source_label="Generated synthetic customer retention histories",
         duration_col="months_observed",
         event_col="attrition_event",
         id_col="customer_id",
@@ -1166,6 +1183,7 @@ def validate_survival_input(
     df: pd.DataFrame,
     config: FrameworkConfig,
     scenarios: Sequence[ScenarioDefinition],
+    *, for_scoring: bool = False,
 ) -> ValidationResult:
     """Validates the complete analytical contract before segmentation or model fitting.
 
@@ -1183,7 +1201,33 @@ def validate_survival_input(
         result.add("ERROR", "Dataset", "ROW_COUNT", "Input dataset contains no rows.")
         return result
 
+    if df.columns.duplicated().any():
+        result.add("ERROR", "Dataset", "Columns", "Column names must be unique.")
+        return result
+    if len({config.id_col, config.duration_col, config.event_col}) != 3:
+        result.add("ERROR", "Configuration", "Outcome fields", "ID, duration and event must be distinct.")
+    if not scenarios:
+        result.add("ERROR", "Scenario", "Scenario_Name", "At least one strategy or control is required.")
+    if config.target_capacity is not None and (
+        isinstance(config.target_capacity, bool) or not isinstance(config.target_capacity, (int, np.integer))
+        or not 1 <= config.target_capacity <= len(df)
+    ):
+        result.add("ERROR", "Configuration", "target_capacity", "Capacity must be a whole number from one to the population size.")
+    unavailable = {config.id_col, config.duration_col, config.event_col, *config.unavailable_at_scoring}
+
+    def unavailable_source(feature: str) -> bool:
+        return feature in unavailable or any(
+            unavailable_source(source) for source in engineered_feature_sources(feature) or ()
+        )
+
+    for role, fields in [("model", config.model_features), ("persona", config.segmentation_features)]:
+        if not fields or len(fields) != len(set(fields)):
+            result.add("ERROR", "Feature Contract", role, "Provide a nonempty collection of unique predictors.")
+        for name in fields:
+            if unavailable_source(name):
+                result.add("ERROR", "Feature Availability", name, f"{role} predictor uses an ID, outcome or unavailable input.")
     required_columns = {
+        *config.profile_features,
         config.id_col,
         config.duration_col,
         config.event_col,
@@ -1234,6 +1278,8 @@ def validate_survival_input(
         result.add("ERROR", "Configuration", "neutral_scenario_tolerance", "Must be positive.")
 
     scenario_names = [scenario.name for scenario in scenarios]
+    if any(not name.strip() or name in {"Time", "Baseline Target Cohort"} for name in scenario_names):
+        result.add("ERROR", "Scenario", "Scenario_Name", "Scenario names must be nonblank and distinct from reserved output columns.")
     if len(set(scenario_names)) != len(scenario_names):
         result.add("ERROR", "Scenario", "Scenario_Name", "Scenario names must be unique.")
 
@@ -1263,6 +1309,10 @@ def validate_survival_input(
         return result
 
     # Governed ID validation.
+    ids = df[config.id_col]
+    if (not pd.api.types.is_numeric_dtype(ids) and
+        not ids.dropna().map(lambda value: isinstance(value, str) and bool(value.strip())).all()):
+        result.add("ERROR", "Identifier", config.id_col, "Use consistent numeric or nonblank string identifiers.")
     if df[config.id_col].isna().any():
         result.add("ERROR", "Identifier", config.id_col, "ID contains missing values.")
     if df[config.id_col].duplicated().any():
@@ -1339,6 +1389,10 @@ def validate_survival_input(
 
     # Feature validation. This release requires numeric / Boolean inputs.
     all_features = list(dict.fromkeys((*config.model_features, *config.segmentation_features)))
+    # The raw DataFrame entry point also catches renamed exact copies of outcomes or IDs.
+    # Availability of unrelated entry-time features still depends on operator-supplied lineage.
+    forbidden_values = {name: pd.to_numeric(df[name], errors="coerce").to_numpy()
+                        for name in unavailable if name in df} if not for_scoring else {}
     for feature in all_features:
         series = df[feature]
         if not (pd.api.types.is_numeric_dtype(series) or pd.api.types.is_bool_dtype(series)):
@@ -1351,15 +1405,24 @@ def validate_survival_input(
             continue
 
         numeric = pd.to_numeric(series, errors="coerce")
+        for source, values in forbidden_values.items():
+            if np.array_equal(numeric.to_numpy(), values):
+                result.add("ERROR", "Feature Availability", feature, f"Predictor duplicates {source!r}. Supply a measurement known at entry.")
+                break
         missing_ratio = float(numeric.isna().mean())
         if missing_ratio > 0:
             result.add("ERROR", "Feature Contract", feature, f"Feature contains {missing_ratio:.2%} missing values.")
         if not np.isfinite(numeric.fillna(0).to_numpy()).all():
             result.add("ERROR", "Feature Contract", feature, "Feature contains infinite values.")
-        if numeric.nunique(dropna=True) <= 1:
+        if not for_scoring and numeric.nunique(dropna=True) <= 1:
             result.add("ERROR", "Feature Contract", feature, "Feature has zero variance.")
         elif missing_ratio > config.high_missingness_warning:
             result.add("WARNING", "Feature Contract", feature, "Feature missingness exceeds review threshold.")
+
+    for name in set(config.profile_features).difference(all_features):
+        field = df[name]
+        if not pd.api.types.is_numeric_dtype(field) or not np.isfinite(field.to_numpy(dtype=float, na_value=np.nan)).all():
+            result.add("ERROR", "Profile", name, "Profile fields must be finite and numeric.")
 
     # Engineered-feature consistency is checked before any scenario is applied.
     for feature in config.model_features:
@@ -1404,6 +1467,10 @@ def validate_survival_input(
                     scenario.name,
                     f"Engineered field '{change.feature}' may not be changed directly; change its base feature(s).",
                 )
+            try:
+                rounding_bounds(change)
+            except ValueError as exc:
+                result.add("ERROR", "Scenario", scenario.name, str(exc))
             if change.operation not in {"multiply", "add", "replace"}:
                 result.add("ERROR", "Scenario", scenario.name, f"Unsupported operation '{change.operation}'.")
             if (
@@ -1491,7 +1558,9 @@ def fit_personas(df: pd.DataFrame, config: FrameworkConfig) -> PersonaArtifacts:
     profiles = grouped.agg(
         Record_Count=(config.id_col, "count"),
         Event_Rate=(config.event_col, "mean"),
+        # Preserve the legacy column for callers. Both fields describe observed follow-up.
         Median_Duration=(config.duration_col, "median"),
+        Median_Observed_Followup=(config.duration_col, "median"),
     ).reset_index()
 
     profile_features = config.profile_features or config.segmentation_features
@@ -1638,6 +1707,7 @@ def cross_validate_cox_model(
     information into the validation fold. The out-of-fold survival predictions are subsequently used
     for calibration evidence and IPCW Brier scores.
     """
+    df = canonicalize_input(df, config.id_col)
     splitter = StratifiedKFold(
         n_splits=config.cross_validation_folds,
         shuffle=config.cross_validation_shuffle,
@@ -1725,6 +1795,7 @@ def cross_validate_cox_model(
                     config.duration_col: validation_duration,
                     config.event_col: validation_event,
                     "CV_Fold": fold_number,
+                    "CV_Training_Rows": len(train_df),
                     "OOF_Partial_Hazard": validation_hazard,
                 }
             )
@@ -1806,47 +1877,56 @@ def build_calibration_evidence(
 
     metric_rows: list[dict[str, Any]] = []
     group_rows: list[dict[str, Any]] = []
-    brier_values: list[tuple[float, float]] = []
+    duration_values = predictions[config.duration_col].to_numpy(dtype=float)
+    event_values = predictions[config.event_col].to_numpy(dtype=int)
+    fold_ids = predictions["CV_Fold"].to_numpy()
+    folds = [fold_ids == i for i in range(1, config.cross_validation_folds + 1)]
+    complete = (
+        all(np.any(mask) for mask in folds)
+        and sum(mask.sum() for mask in folds) == len(predictions)
+    )
+    if "CV_Training_Rows" in predictions:
+        complete = complete and all(
+            (predictions.loc[mask, "CV_Training_Rows"] == (~mask).sum()).all() for mask in folds
+        )
 
     for horizon in sorted(set(config.calibration_horizons)):
         survival_column = f"OOF_Survival_At_{horizon_token(horizon)}"
         predicted = pd.to_numeric(predictions[survival_column], errors="raise")
-        observed = km_survival_at_horizon(
-            predictions[config.duration_col],
-            predictions[config.event_col],
-            horizon,
+        # Each held-out record is scored using only the censoring distribution of the
+        # training rows for its own model. Require every fold so the estimate keeps its denominator.
+        fold_scores = [
+            ipcw_brier_score(
+                duration_values[mask], event_values[mask], predicted.to_numpy()[mask], horizon,
+                training_durations=duration_values[~mask], training_events=event_values[~mask],
+            ) for mask in folds
+        ] if complete else []
+        supported = complete and bool(np.isfinite(fold_scores).all())
+        support_reason = "" if supported else (
+            "Incomplete out-of-fold coverage." if not complete else
+            "One or more folds lack positive censoring support or follow-up beyond the horizon."
         )
-        brier = ipcw_brier_score(
-            predictions[config.duration_col],
-            predictions[config.event_col],
-            predicted,
-            horizon,
-        )
-        brier_values.append((horizon, brier))
-
-        duration_values = pd.to_numeric(
-            predictions[config.duration_col], errors="raise"
-        )
-        event_values = pd.to_numeric(
-            predictions[config.event_col], errors="raise"
-        ).astype(int)
+        brier = float(np.average(fold_scores, weights=[mask.sum() for mask in folds])) if supported else np.nan
+        observed = km_survival_at_horizon(duration_values, event_values, horizon) if supported else np.nan
         metric_rows.append(
             {
                 "Horizon": float(horizon),
                 "Time_Unit": config.time_unit_label,
                 "At_Risk_At_Horizon": int((duration_values >= horizon).sum()),
                 "Observed_Events_By_Horizon": int(
-                    ((duration_values <= horizon) & event_values.eq(1)).sum()
+                    ((duration_values <= horizon) & (event_values == 1)).sum()
                 ),
                 "Censored_By_Horizon": int(
-                    ((duration_values <= horizon) & event_values.eq(0)).sum()
+                    ((duration_values <= horizon) & (event_values == 0)).sum()
                 ),
                 "Overall_Predicted_Survival": float(predicted.mean()),
                 "Overall_Observed_KM_Survival": float(observed),
                 "Calibration_Difference": float(predicted.mean() - observed),
                 "Absolute_Calibration_Error": float(abs(predicted.mean() - observed)),
                 "IPCW_Brier_Score": float(brier),
-                "Brier_Score_Method": "IPCW",
+                "Brier_Score_Method": "Training-fold reverse Kaplan-Meier IPCW: G(T-) for failures; G(h) for controls",
+                "Horizon_Supported": supported,
+                "Support_Reason": support_reason,
             }
         )
 
@@ -1855,11 +1935,12 @@ def build_calibration_evidence(
             sort=True,
         ):
             group_predicted = pd.to_numeric(group[survival_column], errors="raise")
+            group_supported = supported and bool((group[config.duration_col] > horizon).any())
             group_observed = km_survival_at_horizon(
                 group[config.duration_col],
                 group[config.event_col],
                 horizon,
-            )
+            ) if group_supported else np.nan
             group_duration = pd.to_numeric(group[config.duration_col], errors="raise")
             group_event = pd.to_numeric(group[config.event_col], errors="raise").astype(int)
             group_rows.append(
@@ -1868,6 +1949,7 @@ def build_calibration_evidence(
                     "Time_Unit": config.time_unit_label,
                     "Calibration_Group_Order": int(group_order),
                     "Calibration_Risk_Group": str(group_name),
+                    "Horizon_Supported": group_supported,
                     "Record_Count": int(len(group)),
                     "Event_Count": int(group_event.sum()),
                     "At_Risk_At_Horizon": int((group_duration >= horizon).sum()),
@@ -1889,36 +1971,33 @@ def build_calibration_evidence(
     metrics = pd.DataFrame(metric_rows)
     by_group = pd.DataFrame(group_rows)
 
-    horizon_array = np.asarray([item[0] for item in brier_values], dtype=float)
-    brier_array = np.asarray([item[1] for item in brier_values], dtype=float)
-    if len(horizon_array) > 1 and float(horizon_array.max() - horizon_array.min()) > 0:
-        integration = getattr(np, "trapezoid", None)
-        if integration is None:  # Compatibility with older NumPy releases.
-            integration = np.trapz
-        integrated_brier = float(
-            integration(brier_array, horizon_array)
-            / (horizon_array.max() - horizon_array.min())
-        )
-    else:
-        integrated_brier = float(brier_array[0])
-
-    max_group_error = (
-        float(by_group["Absolute_Calibration_Error"].max())
-        if not by_group.empty
-        else np.nan
-    )
-    metrics["Integrated_Brier_Score"] = integrated_brier
-    metrics["Integrated_Brier_Score_Scope"] = (
-        "Trapezoidal average across configured horizons; not a full continuous-time IBS."
-    )
-    metrics["Integration_Horizon_Min"] = float(horizon_array.min())
-    metrics["Integration_Horizon_Max"] = float(horizon_array.max())
+    horizons = metrics["Horizon"].to_numpy()
+    scores = metrics["IPCW_Brier_Score"].to_numpy()
+    # Integrate only over adjacent supported points. A singleton has no interval and an
+    # unsupported internal point cannot be bridged by joining its two neighbors.
+    pairs = np.isfinite(scores[:-1]) & np.isfinite(scores[1:])
+    left, right = horizons[:-1][pairs], horizons[1:][pairs]
+    integrated = np.nan
+    if pairs.any():
+        interval_scores = (scores[:-1][pairs] + scores[1:][pairs]) / 2
+        integrated = float(np.average(interval_scores, weights=right - left))
+    included = np.r_[pairs, False] | np.r_[False, pairs]
+    metrics["Included_In_Integration"] = included
+    metrics["Integrated_Brier_Score"] = np.where(included, integrated, np.nan)
+    metrics["Integrated_Brier_Score_Scope"] = "Trapezoidal average over adjacent supported out-of-fold horizons."
+    metrics["Integration_Intervals"] = ", ".join(f"{a:g}–{b:g}" for a, b in zip(left, right))
+    metrics["Integration_Horizon_Min"] = left.min() if pairs.any() else np.nan
+    metrics["Integration_Horizon_Max"] = right.max() if pairs.any() else np.nan
+    grouped = by_group.groupby("Horizon")
+    horizon_error = metrics["Horizon"].map(grouped["Absolute_Calibration_Error"].max())
+    all_groups = metrics["Horizon"].map(grouped["Horizon_Supported"].all())
+    max_group_error = horizon_error.max()
+    metrics["Horizon_Max_Group_Absolute_Calibration_Error"] = horizon_error
     metrics["Max_Group_Absolute_Calibration_Error"] = max_group_error
     metrics["Calibration_Review_Threshold"] = config.calibration_review_threshold
-    metrics["Calibration_Status"] = np.where(
-        max_group_error <= config.calibration_review_threshold,
-        "PASS",
-        "REVIEW",
+    metrics["Calibration_Status"] = np.select(
+        [~metrics["Horizon_Supported"], all_groups & (horizon_error <= config.calibration_review_threshold)],
+        ["UNSUPPORTED", "PASS"], default="REVIEW",
     )
     return metrics, by_group
 
@@ -2138,7 +2217,7 @@ def fit_cox_model(df: pd.DataFrame, config: FrameworkConfig) -> CoxModelArtifact
             "CV_Max_Concordance": float(cv_values.max()) if not cv_values.empty else np.nan,
             "CV_Status": "PASS" if cv_pass.all() and len(cv_values) == config.cross_validation_folds else "REVIEW",
             "Integrated_Brier_Score": (
-                float(calibration_metrics["Integrated_Brier_Score"].iloc[0])
+                float(calibration_metrics["Integrated_Brier_Score"].max())
                 if "Integrated_Brier_Score" in calibration_metrics.columns
                 else np.nan
             ),
@@ -2148,6 +2227,14 @@ def fit_cox_model(df: pd.DataFrame, config: FrameworkConfig) -> CoxModelArtifact
                 else np.nan
             ),
             "Calibration_Status": "PASS" if calibration_valid else "REVIEW",
+            "Brier_Integration_Intervals": calibration_metrics.get(
+                "Integration_Intervals", pd.Series([""])
+            ).iloc[0],
+            "Unsupported_Calibration_Horizons": ", ".join(
+                f"{h:g}" for h in calibration_metrics.loc[
+                    calibration_metrics["Calibration_Status"].eq("UNSUPPORTED"), "Horizon"
+                ]
+            ),
             "PH_Global_Status": ph_global_status,
             "Partial_AIC": float(cph.AIC_partial_),
             "Log_Likelihood": float(cph.log_likelihood_),
@@ -2180,6 +2267,18 @@ def fit_cox_model(df: pd.DataFrame, config: FrameworkConfig) -> CoxModelArtifact
 # POPULATION RISK SCORING AND GOVERNED TARGET-COHORT SELECTION
 # ==================================================================================================
 
+def ranked_target_index(scores: pd.Series, ids: pd.Series, count: int) -> pd.Index:
+    """Rank high-to-low, breaking an exact score tie by ascending governed ID."""
+    if not scores.index.equals(ids.index) or not scores.index.is_unique:
+        raise ValueError("Risk scores and entity IDs require an identical, unique row index.")
+    if not np.isfinite(scores.to_numpy(dtype=float)).all() or not 0 <= count <= len(ids):
+        raise ValueError("Ranking requires finite risk scores and a feasible capacity.")
+    ranked = pd.DataFrame({"risk": scores, "entity": ids}).sort_values(
+        ["risk", "entity"], ascending=[False, True], kind="stable"
+    )
+    return ranked.index[:count]
+
+
 def score_and_stratify_population(
     df: pd.DataFrame,
     personas: PersonaArtifacts,
@@ -2208,26 +2307,27 @@ def score_and_stratify_population(
         pct=True,
     )
 
-    q25 = float(scored["Partial_Hazard"].quantile(0.25))
-    target_threshold = float(scored["Partial_Hazard"].quantile(config.risk_quantile))
-    target_label = f"High Risk (Top {1.0 - config.risk_quantile:.0%})"
-
+    # Decimal arithmetic avoids rounding 25 integer slots up to 26 for a decimal quantile.
+    slots = config.target_capacity or math.ceil(Decimal(len(scored)) * (1 - Decimal(str(config.risk_quantile))))
+    selected = ranked_target_index(scored["Partial_Hazard"], scored[config.id_col], slots)
+    remaining = scored.drop(index=selected)
+    benchmark_count = min(len(remaining), math.ceil(len(scored) / 4))
+    benchmark = ranked_target_index(-remaining["Partial_Hazard"], remaining[config.id_col], benchmark_count)
+    target_label = f"High Risk (Top {1.0 - config.risk_quantile:.0%})" if config.target_capacity is None else f"High Risk ({slots:,} slots)"
+    target_threshold = float(scored.loc[selected, "Partial_Hazard"].min())
     scored["Risk_Tier"] = "Mid Risk"
-    scored.loc[scored["Partial_Hazard"] <= q25, "Risk_Tier"] = "Benchmark (Bottom 25%)"
-    scored.loc[
-        scored["Partial_Hazard"] >= target_threshold,
-        "Risk_Tier",
-    ] = target_label
-    scored["Target_Cohort_Flag"] = (
-        scored["Partial_Hazard"] >= target_threshold
-    ).astype(int)
+    scored.loc[benchmark, "Risk_Tier"] = "Benchmark (Bottom 25%)"
+    scored.loc[selected, "Risk_Tier"] = target_label
+    scored["Target_Cohort_Flag"] = scored.index.isin(selected).astype(int)
 
     profile_features = config.profile_features or config.segmentation_features
     grouped = scored.groupby("Risk_Tier", sort=False)
     risk_profiles = grouped.agg(
         Record_Count=(config.id_col, "count"),
         Event_Rate=(config.event_col, "mean"),
+        # Preserve the legacy column for callers. Both fields describe observed follow-up.
         Median_Duration=(config.duration_col, "median"),
+        Median_Observed_Followup=(config.duration_col, "median"),
         Mean_Partial_Hazard=("Partial_Hazard", "mean"),
     ).reset_index()
     feature_means = grouped[list(profile_features)].mean().reset_index()
@@ -2289,9 +2389,13 @@ def run_ph_sensitivity_analysis(
         model_artifacts.model_scaler,
     )
     baseline_target_ids = set(risk_artifacts.target_cohort[config.id_col].astype(str))
-    baseline_cindex = float(
-        model_artifacts.fit_metadata.iloc[0]["Apparent_Concordance_Index"]
-    )
+    horizon = float(config.evaluation_horizon)
+    duration = source_df[config.duration_col]
+    events = source_df[config.event_col]
+    primary_survival = model_artifacts.model.predict_survival_function(
+        transformed_full, times=[horizon]
+    ).iloc[0].reindex(source_df.index)
+    baseline_cindex = float(concordance_index(duration, primary_survival, events))
     primary_summary = (
         primary_scenario_summary.copy()
         if primary_scenario_summary is not None
@@ -2301,10 +2405,10 @@ def run_ph_sensitivity_analysis(
         primary_summary.loc[
             primary_summary["Scenario_Type"].eq("IMPROVEMENT")
         ]
-        .sort_values("Improvement_Rank")["Scenario_Name"]
+        .sort_values(["Survival_Probability_Uplift", "Scenario_Name"], ascending=[False, True])["Scenario_Name"]
         .astype(str)
         .tolist()
-        if not primary_summary.empty and "Improvement_Rank" in primary_summary.columns
+        if not primary_summary.empty and "Survival_Probability_Uplift" in primary_summary.columns
         else []
     )
     rows: list[dict[str, Any]] = []
@@ -2369,12 +2473,17 @@ def run_ph_sensitivity_analysis(
 
             prediction_frame = transformed_full.loc[:, sensitivity_features].copy()
             prediction_frame[strata_column] = source_df[feature].astype(str)
-            sensitivity_hazard = np.asarray(
-                sensitivity_model.predict_partial_hazard(prediction_frame)
-            ).reshape(-1)
-            threshold = float(np.quantile(sensitivity_hazard, config.risk_quantile))
+            # Partial hazards omit stratum-specific baselines and cannot be ranked across
+            # renewal groups. lifelines may return subjects grouped by stratum: align their IDs.
+            if (duration.groupby(source_df[feature]).max() <= horizon).any():
+                raise ValueError("Evaluation horizon lacks follow-up in at least one stratum.")
+            sensitivity_survival = sensitivity_model.predict_survival_function(
+                prediction_frame, times=[horizon]
+            ).iloc[0].reindex(source_df.index)
+            sensitivity_cindex = float(concordance_index(duration, sensitivity_survival, events))
+            chosen = ranked_target_index(-sensitivity_survival, source_df[config.id_col], len(baseline_target_ids))
             sensitivity_ids = set(
-                source_df.loc[sensitivity_hazard >= threshold, config.id_col].astype(str)
+                source_df.loc[chosen, config.id_col].astype(str)
             )
             intersection = len(baseline_target_ids.intersection(sensitivity_ids))
             union = len(baseline_target_ids.union(sensitivity_ids))
@@ -2384,11 +2493,7 @@ def run_ph_sensitivity_analysis(
             # business scenario ranking survives a reasonable alternative PH treatment.
             scenario_reductions: dict[str, float] = {}
             if scenarios_config:
-                sensitivity_baseline = prediction_frame.loc[risk_artifacts.target_index]
-                sensitivity_baseline_hazard = np.asarray(
-                    sensitivity_model.predict_partial_hazard(sensitivity_baseline)
-                ).reshape(-1)
-                sensitivity_baseline_mean = float(sensitivity_baseline_hazard.mean())
+                sensitivity_baseline_mean = float(sensitivity_survival.loc[risk_artifacts.target_index].mean())
 
                 for scenario in scenarios_config:
                     if scenario.scenario_type != "IMPROVEMENT":
@@ -2415,24 +2520,16 @@ def run_ph_sensitivity_analysis(
                         :, sensitivity_features
                     ].copy()
                     sensitivity_scenario[strata_column] = scenario_df[feature].astype(str)
-                    scenario_hazard = np.asarray(
-                        sensitivity_model.predict_partial_hazard(
-                            sensitivity_scenario.loc[risk_artifacts.target_index]
-                        )
-                    ).reshape(-1)
-                    scenario_reductions[scenario.name] = (
-                        (sensitivity_baseline_mean - float(scenario_hazard.mean()))
-                        / sensitivity_baseline_mean
-                        if sensitivity_baseline_mean != 0
-                        else np.nan
+                    scenario_survival = sensitivity_model.predict_survival_function(
+                        sensitivity_scenario.loc[risk_artifacts.target_index], times=[horizon]
                     )
+                    scenario_reductions[scenario.name] = float(scenario_survival.iloc[0].mean()) - sensitivity_baseline_mean
 
             sensitivity_order = [
                 name
                 for name, _ in sorted(
                     scenario_reductions.items(),
-                    key=lambda item: item[1],
-                    reverse=True,
+                    key=lambda item: (-item[1], item[0]),
                 )
             ]
             common_names = [
@@ -2479,12 +2576,14 @@ def run_ph_sensitivity_analysis(
                     **base,
                     "Sensitivity_Method": "STRATIFIED_COXPH",
                     "Fit_Status": "PASS",
-                    "Apparent_Concordance_Index": float(
-                        sensitivity_model.concordance_index_
-                    ),
-                    "Concordance_Delta": float(
-                        sensitivity_model.concordance_index_ - baseline_cindex
-                    ),
+                    "Evaluation_Horizon": horizon,
+                    "Risk_Basis": "Absolute event risk at the configured horizon",
+                    "Concordance_Basis": "Apparent Harrell C: same subjects and admissible pairs, ranked by horizon survival",
+                    "Primary_Apparent_Concordance_Index": baseline_cindex,
+                    "Apparent_Concordance_Index": sensitivity_cindex,
+                    "Concordance_Delta": sensitivity_cindex - baseline_cindex,
+                    "Scenario_Rank_Basis": "Absolute survival probability change at the configured horizon",
+                    "Sensitivity_Scenario_Survival_Changes": json.dumps(scenario_reductions, sort_keys=True),
                     "Target_Cohort_Overlap_Rate": (
                         intersection / len(baseline_target_ids)
                         if baseline_target_ids
@@ -2623,6 +2722,29 @@ def sync_engineered_dependencies(
 # GENERIC SAME-COHORT SCENARIO SIMULATION
 # ==================================================================================================
 
+def rounding_bounds(change: FeatureChange) -> tuple[float | None, float | None]:
+    """Find representable grid limits inside a bounded scenario domain before rounding."""
+    lower, upper = change.lower_bound, change.upper_bound
+    if not isinstance(change.value, (float, int, np.number)) or not math.isfinite(change.value):
+        raise ValueError("Scenario values must be finite numbers.")
+    for bound in (lower, upper):
+        if bound is not None and (not isinstance(bound, (float, int, np.number)) or not math.isfinite(bound)):
+            raise ValueError("Scenario values and bounds must be finite.")
+    if lower is not None and upper is not None and lower > upper:
+        raise ValueError("Lower bound exceeds upper bound.")
+    if change.round_digits is not None:
+        if not isinstance(change.round_digits, (int, np.integer)) or isinstance(change.round_digits, bool):
+            raise ValueError("round_digits must be an integer.")
+        step = Decimal(1).scaleb(-int(change.round_digits))
+        if lower is not None:
+            lower = float((Decimal(str(lower)) / step).to_integral_value(rounding=ROUND_CEILING) * step)
+        if upper is not None:
+            upper = float((Decimal(str(upper)) / step).to_integral_value(rounding=ROUND_FLOOR) * step)
+        if lower is not None and upper is not None and lower > upper:
+            raise ValueError("No rounded value exists inside the configured bounds.")
+    return lower, upper
+
+
 def apply_feature_change(
     df: pd.DataFrame,
     row_index: pd.Index,
@@ -2644,13 +2766,16 @@ def apply_feature_change(
     else:
         raise ValueError(f"Unsupported scenario operation: {change.operation}")
 
+    lower, upper = rounding_bounds(change)
     changed = unconstrained.copy()
-    if change.lower_bound is not None:
-        changed = changed.clip(lower=change.lower_bound)
-    if change.upper_bound is not None:
-        changed = changed.clip(upper=change.upper_bound)
     if change.round_digits is not None:
         changed = changed.round(change.round_digits)
+    if lower is not None or upper is not None:
+        changed = changed.clip(lower=lower, upper=upper)
+    if (not np.isfinite(changed.to_numpy()).all()
+        or (change.lower_bound is not None and changed.lt(change.lower_bound).any())
+        or (change.upper_bound is not None and changed.gt(change.upper_bound).any())):
+        raise ValueError(f"Scenario {scenario.name} generated invalid {change.feature} values.")
 
     result.loc[row_index, change.feature] = changed
     difference = changed - baseline
@@ -2820,7 +2945,7 @@ def simulate_scenarios(
         )
         dependency_frames.append(dependency_audit)
 
-        scenario_validation = validate_survival_input(scenario_df, config, scenarios=())
+        scenario_validation = validate_survival_input(scenario_df, config, scenarios=(scenario,), for_scoring=True)
         scenario_validation.raise_for_errors()
 
         scenario_matrix_all = transform_model_features(
@@ -2998,7 +3123,7 @@ def plot_risk_tier_kaplan_meier(
     kmf = KaplanMeierFitter()
 
     tier_order = [
-        f"High Risk (Top {1.0 - config.risk_quantile:.0%})",
+        *data.loc[data["Target_Cohort_Flag"].eq(1), "Risk_Tier"].unique(),
         "Mid Risk",
         "Benchmark (Bottom 25%)",
     ]
@@ -3128,6 +3253,8 @@ def plot_calibration_evidence(
     axis.plot([0, 1], [0, 1], linestyle="--", color=COLOR_LIGHT_GRAY, linewidth=1.2, label="Ideal")
 
     palette = [COLOR_CYAN, COLOR_GOLD, COLOR_TEAL, COLOR_GREEN, COLOR_RED]
+    if "Horizon_Supported" in calibration_by_group:
+        calibration_by_group = calibration_by_group.loc[calibration_by_group["Horizon_Supported"]]
     if calibration_by_group.empty:
         axis.text(0.5, 0.5, "Calibration evidence unavailable", ha="center", va="center", color=COLOR_WHITE)
     else:
@@ -3316,7 +3443,7 @@ def build_executive_narrative(
         f"{target_count:,} records for same-cohort sensitivity testing. {scenario_text} The run "
         f"concluded {acceptance_status}; proportional-hazards evidence was classified {ph_status}. "
         f"These outputs are model-based sensitivity evidence from demonstration data, not causal "
-        f"treatment effects, production retention forecasts, or realized financial outcomes."
+        f"treatment effects or realized financial outcomes."
     )
 
 
@@ -3351,7 +3478,7 @@ def _ppt_add_title(slide: Any, title: str, subtitle: str | None = None) -> None:
 def _ppt_add_footer(slide: Any) -> None:
     footer_box = slide.shapes.add_textbox(Inches(0.55), Inches(7.08), Inches(12.2), Inches(0.25))
     frame = footer_box.text_frame
-    frame.text = "Public demonstration data | Illustrative scenarios | Not a production retention forecast"
+    frame.text = "Survival Strategy Framework | Model-based scenario estimates"
     paragraph = frame.paragraphs[0]
     paragraph.alignment = PP_ALIGN.CENTER
     paragraph.font.name = "Arial"
@@ -3489,16 +3616,17 @@ def export_executive_powerpoint(
     _ppt_add_title(
         slide,
         "Survival Strategy Framework",
-        "From time-to-event data to governed intervention evidence",
+        "Time-to-event predictions and same-cohort scenario comparisons",
     )
     body = slide.shapes.add_textbox(Inches(0.9), Inches(1.55), Inches(11.6), Inches(4.5))
     text_frame = body.text_frame
     text_frame.word_wrap = True
+    scenario_types = ", ".join(sorted(scenarios.summary["Scenario_Type"].str.lower().unique()))
     bullets = [
         "Separate persona discovery from CoxPH risk modeling.",
         "Validate discrimination with stratified K-fold out-of-sample scoring.",
-        "Select a model-derived top-quartile target cohort.",
-        "Apply control, favorable, and adverse scenarios to the same governed IDs.",
+        f"Select {len(risk.target_cohort):,} records using the configured model-risk ranking.",
+        f"Score the same target IDs under {len(scenarios.summary)} configured scenarios ({scenario_types}).",
         "Rebuild interactions and squared terms before re-scoring.",
         "Archive calibration, PH review, scenario controls, and stakeholder evidence.",
     ]
@@ -3527,7 +3655,7 @@ def export_executive_powerpoint(
         prs,
         "Same-Cohort Predicted Survival",
         plots.baseline_vs_scenario,
-        "CoxPH-predicted survival for identical target IDs under control, favorable, and stress scenarios.",
+        "CoxPH-predicted event-free probabilities for identical target IDs across the configured scenarios.",
     )
 
     # Slide 5 — Scenario comparison table only. Splitting the chart prevents clipping.
@@ -3546,7 +3674,7 @@ def export_executive_powerpoint(
         prs,
         "Relative Hazard Movement",
         plots.scenario_comparison,
-        "Positive values indicate modeled hazard reduction; negative values indicate adverse stress movement.",
+        "Positive values indicate lower modeled hazard relative to baseline. Negative values indicate higher hazard.",
     )
 
     # Slide 7 — Cross-validation and calibration evidence.
@@ -3587,8 +3715,8 @@ def export_executive_powerpoint(
         8.15,
         3.15,
         2.15,
-        f"{metadata['Integrated_Brier_Score']:.3f}",
-        "Integrated Brier score",
+        format_float(metadata["Integrated_Brier_Score"], 3) or "Unavailable",
+        f"Brier average ({metadata['Brier_Integration_Intervals'] or 'no interval'} {config.time_unit_label})",
         RGBColor(86, 194, 113),
     )
     _ppt_add_kpi_card(
@@ -3609,18 +3737,19 @@ def export_executive_powerpoint(
 
     metadata = model.fit_metadata.iloc[0]
     improvement_rows = scenarios.summary[scenarios.summary["Scenario_Type"].eq("IMPROVEMENT")]
-    eligible_rows = (
-        improvement_rows
-        if not improvement_rows.empty
-        else scenarios.summary[~scenarios.summary["Scenario_Type"].eq("CONTROL")]
-    )
-    best = eligible_rows.sort_values(
-        "Relative_Hazard_Reduction", ascending=False
-    ).iloc[0]
-    _ppt_add_kpi_card(slide, 0.65, 1.30, 2.35, f"{len(risk.scored_data):,}", "Synthetic records", RGBColor(32, 215, 229))
+    if improvement_rows.empty:
+        # Technical sensitivities and stresses have no intervention ranking.
+        first_value, first_label = str(len(scenarios.summary)), "Configured scenarios"
+        second_value, second_label = "0", "Improvement scenarios"
+    else:
+        best = improvement_rows.sort_values("Improvement_Rank").iloc[0]
+        first_value, first_label = f"{best['Relative_Hazard_Reduction']:.1%}", "Best modeled hazard reduction"
+        second_value = f"{best['Survival_Uplift_Percentage_Points']:.1f} pp"
+        second_label = f"Survival uplift at {config.evaluation_horizon:g} {config.time_unit_label}"
+    _ppt_add_kpi_card(slide, 0.65, 1.30, 2.35, f"{len(risk.scored_data):,}", "Records analyzed", RGBColor(32, 215, 229))
     _ppt_add_kpi_card(slide, 3.05, 1.30, 2.35, f"{len(risk.target_cohort):,}", "Target-cohort records", RGBColor(32, 215, 229))
-    _ppt_add_kpi_card(slide, 5.45, 1.30, 2.35, f"{best['Relative_Hazard_Reduction']:.1%}", "Best modeled hazard reduction", RGBColor(86, 194, 113))
-    _ppt_add_kpi_card(slide, 7.85, 1.30, 2.35, f"{best['Survival_Uplift_Percentage_Points']:.1f} pp", f"Survival uplift at {config.evaluation_horizon:g} {config.time_unit_label}", RGBColor(86, 194, 113))
+    _ppt_add_kpi_card(slide, 5.45, 1.30, 2.35, first_value, first_label, RGBColor(86, 194, 113))
+    _ppt_add_kpi_card(slide, 7.85, 1.30, 2.35, second_value, second_label, RGBColor(86, 194, 113))
     _ppt_add_kpi_card(slide, 10.25, 1.30, 2.35, acceptance_status, "Run acceptance", RGBColor(217, 164, 65))
 
     narrative_box = slide.shapes.add_textbox(Inches(0.8), Inches(2.75), Inches(11.8), Inches(1.65))
@@ -3635,7 +3764,7 @@ def export_executive_powerpoint(
     boundary_frame = boundary_box.text_frame
     boundaries = [
         "Modeled sensitivity — not causal treatment effect.",
-        "Synthetic demonstration data — no PII.",
+        f"Source: {config.data_source_label}.",
         "No booked revenue, realized ROI, or production forecast is claimed.",
         "Production use requires domain calibration, monitoring, and model-risk approval.",
     ]
@@ -3816,7 +3945,17 @@ def export_technical_pdf(
     story.append(reportlab_table_from_df(model.cross_validation_results, max_rows=20, font_size=7))
 
     story.append(Paragraph("5. Out-of-Fold Calibration Metrics", styles["EvidenceHeading"]))
-    story.append(reportlab_table_from_df(model.calibration_metrics, max_rows=20, font_size=6.5))
+    calibration_table = model.calibration_metrics.filter(items=[
+        "Horizon", "At_Risk_At_Horizon", "IPCW_Brier_Score", "Overall_Predicted_Survival",
+        "Overall_Observed_KM_Survival", "Calibration_Status",
+    ])
+    story.append(reportlab_table_from_df(calibration_table, max_rows=20, font_size=6.5))
+    story.append(Paragraph(
+        f"Adjacent supported Brier intervals ({config.time_unit_label}): "
+        f"{model.fit_metadata.iloc[0]['Brier_Integration_Intervals'] or 'none'}. "
+        "Unsupported horizons contribute no calibration estimate or prediction-error score.",
+        styles["BodyText"],
+    ))
     story.append(Spacer(1, 7))
     story.append(RLImage(str(plots.calibration), width=4.7 * inch, height=3.8 * inch))
 
@@ -3909,7 +4048,7 @@ def export_technical_pdf(
 
     story.append(Paragraph("16. Interpretation Boundaries", styles["EvidenceHeading"]))
     boundaries = [
-        "The analysis uses synthetic or public demonstration data.",
+        f"Data source: {config.data_source_label}.",
         "Scenario movement is modeled sensitivity, not causal treatment effect.",
         "Partial hazard is relative risk, not an event probability.",
         "Apparent concordance is in-sample; cross-validation is reported separately.",
@@ -4012,20 +4151,22 @@ def verify_substantive_reproducibility(
         "Overall_Observed_KM_Survival",
         "IPCW_Brier_Score",
     ]
-    first_calibration = model.calibration_metrics[calibration_columns].sort_values("Horizon")
-    second_calibration = second_model.calibration_metrics[calibration_columns].sort_values("Horizon")
-    calibration_difference = float(
-        np.nanmax(
-            np.abs(
-                first_calibration.select_dtypes(include=[np.number]).to_numpy()
-                - second_calibration.select_dtypes(include=[np.number]).to_numpy()
-            )
-        )
+    first_calibration = model.calibration_metrics.sort_values("Horizon").reset_index(drop=True)
+    second_calibration = second_model.calibration_metrics.sort_values("Horizon").reset_index(drop=True)
+    support_columns = ["Horizon_Supported", "Calibration_Status", "Included_In_Integration", "Integration_Intervals"]
+    required_evidence = set(calibration_columns + support_columns)
+    calibration_repeated = (
+        first_calibration.shape == second_calibration.shape
+        and required_evidence.issubset(first_calibration)
+        and required_evidence.issubset(second_calibration)
+        and first_calibration[support_columns].equals(second_calibration[support_columns])
+        and np.allclose(first_calibration[calibration_columns], second_calibration[calibration_columns],
+                        rtol=0, atol=1e-10, equal_nan=True)
     )
     record(
         "Calibration evidence reproducible",
-        calibration_difference <= 1e-10,
-        f"Maximum absolute calibration difference: {calibration_difference:.3e}.",
+        calibration_repeated,
+        "Compared every horizon's support, integration intervals, missingness and numerical estimates.",
     )
 
     ph_columns = [
@@ -4168,6 +4309,22 @@ def verify_substantive_reproducibility(
     return pd.DataFrame(rows)
 
 
+def complete_target_grid(
+    scores: pd.DataFrame, target_ids: pd.Series, scenario_names: Sequence[str], id_col: str,
+) -> bool:
+    """Every configured scenario must score every governed target exactly once."""
+    if (not len(scenario_names) or not len(target_ids) or target_ids.isna().any()
+        or target_ids.duplicated().any() or len(set(scenario_names)) != len(scenario_names)
+        or not {id_col, "Scenario_Name"}.issubset(scores.columns)):
+        return False
+    if len(scores) != len(target_ids) * len(scenario_names) or scores.duplicated(["Scenario_Name", id_col]).any():
+        return False
+    return (
+        scores["Scenario_Name"].isin(scenario_names).all()
+        and scores[id_col].isin(target_ids).all()
+    )
+
+
 def run_acceptance_checks(
     df: pd.DataFrame,
     config: FrameworkConfig,
@@ -4177,6 +4334,7 @@ def run_acceptance_checks(
     scenarios: ScenarioArtifacts,
     reproducibility_checks: pd.DataFrame,
     report_paths: Sequence[Path] = (),
+    configured_scenarios: Sequence[ScenarioDefinition] | None = None,
 ) -> pd.DataFrame:
     """Creates PASS / REVIEW / FAIL evidence for the complete framework run."""
     checks: list[dict[str, Any]] = []
@@ -4195,17 +4353,18 @@ def run_acceptance_checks(
         f"{len(risk.target_cohort):,} records selected at quantile {config.risk_quantile:.2f}.",
     )
 
-    expected_ids = set(risk.target_cohort[config.id_col].astype(str))
-    consistent_ids = True
-    if not scenarios.target_scores.empty:
-        for _, group in scenarios.target_scores.groupby("Scenario_Name"):
-            if set(group[config.id_col].astype(str)) != expected_ids:
-                consistent_ids = False
-                break
+    names = ([scenario.name for scenario in configured_scenarios]
+             if configured_scenarios is not None else scenarios.summary["Scenario_Name"].tolist())
+    target_ids = risk.target_cohort[config.id_col]
+    observed_names = scenarios.summary["Scenario_Name"].tolist()
+    consistent_ids = (
+        sorted(observed_names) == sorted(names)
+        and complete_target_grid(scenarios.target_scores, target_ids, names, config.id_col)
+    )
     add(
         "Same target cohort across scenarios",
         "PASS" if consistent_ids else "FAIL",
-        "Every scenario score table was compared with the identical baseline target IDs.",
+        f"Expected {len(names):,} scenarios × {len(target_ids):,} unique targets; found {len(scenarios.target_scores):,} score rows.",
     )
 
     dependency_pass = (
@@ -4327,7 +4486,8 @@ def run_acceptance_checks(
         "PASS" if calibration_status == "PASS" else "REVIEW",
         (
             f"Maximum group absolute calibration error: "
-            f"{model.fit_metadata.iloc[0]['Max_Group_Absolute_Calibration_Error']:.2%}."
+            f"{model.fit_metadata.iloc[0]['Max_Group_Absolute_Calibration_Error']:.2%}. "
+            f"Unsupported horizons: {model.fit_metadata.iloc[0]['Unsupported_Calibration_Horizons'] or 'none'}."
         ),
     )
 
@@ -4542,12 +4702,22 @@ def archive_run_tables(
     (run_directory / "executive_narrative.txt").write_text(narrative, encoding="utf-8")
 
 
-def build_manifest(run_directory: Path) -> dict[str, str]:
-    return {
-        path.relative_to(run_directory).as_posix(): str(path.resolve())
-        for path in sorted(run_directory.rglob("*"))
-        if path.is_file()
-    }
+def file_digest(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def build_manifest(run_directory: Path) -> dict[str, Any]:
+    files = {}
+    for path in sorted(run_directory.rglob("*")):
+        if path.is_symlink():
+            raise ValueError(f"Unexpected symbolic link in run evidence: {path.name}")
+        if path.is_file() and path != run_directory / "artifact_manifest.json":
+            files[path.relative_to(run_directory).as_posix()] = {"size_bytes": path.stat().st_size, "sha256": file_digest(path)}
+    return {"format": "survival-run-manifest-v2", "files": files}
 
 
 # ==================================================================================================
@@ -4565,8 +4735,30 @@ def run_survival_strategy_framework(
     validation_frame = validation_result.to_frame()
 
     fingerprint = dataframe_fingerprint(df, config.id_col)
+    source_types = {str(col): str(dtype) for col, dtype in df.dtypes.items()}
+    origin_seed = df.attrs.get("retention_generator_seed")
+    if origin_seed is not None:
+        if config.generator_seed is not None and config.generator_seed != origin_seed:
+            raise ValueError("Declared generator seed disagrees with the generated dataframe provenance.")
+        config = replace(config, generator_seed=origin_seed)
+    df = canonicalize_input(df, config.id_col)
+    df[config.duration_col] = pd.to_numeric(df[config.duration_col], errors="raise")
+    df[config.event_col] = pd.to_numeric(df[config.event_col], errors="raise").astype(int)
     run_id, run_directory = create_run_directory(config, fingerprint)
+    state_file = run_directory / "run_state.json"
+    write_json(state_file, {"run_id": run_id, "state": "RUNNING"})
+    try:
+        return _execute_validated_run(df, config, scenarios, validation_frame, fingerprint, source_types, run_id, run_directory)
+    except BaseException as exc:
+        # Even a keyboard interruption should leave recognizable, ineligible partial evidence.
+        write_json(state_file, {"run_id": run_id, "state": "FAILED", "exception_type": type(exc).__name__, "reason": str(exc)})
+        raise
 
+
+def _execute_validated_run(
+    df: pd.DataFrame, config: FrameworkConfig, scenarios: Sequence[ScenarioDefinition],
+    validation_frame: pd.DataFrame, fingerprint: str, source_types: dict[str, str], run_id: str, run_directory: Path,
+) -> RunArtifacts:
     personas = fit_personas(df, config)
     model = fit_cox_model(df, config)
     risk = score_and_stratify_population(df, personas, model, config)
@@ -4599,6 +4791,7 @@ def run_survival_strategy_framework(
         risk,
         scenario_artifacts,
         reproducibility_checks,
+        configured_scenarios=scenarios,
     )
     acceptance_status = derive_acceptance_status(acceptance_checks)
     narrative = build_executive_narrative(
@@ -4658,6 +4851,7 @@ def run_survival_strategy_framework(
         scenario_artifacts,
         reproducibility_checks,
         report_paths=(power_point, technical_pdf),
+        configured_scenarios=scenarios,
     )
     acceptance_status = derive_acceptance_status(acceptance_checks)
     narrative = build_executive_narrative(
@@ -4715,6 +4909,18 @@ def run_survival_strategy_framework(
         "run_timestamp_utc": utc_now(),
         "project_name": config.project_name,
         "input_fingerprint_sha256": fingerprint,
+        "source_column_dtypes": source_types,
+        "analysis_input_fingerprint_sha256": dataframe_fingerprint(df, config.id_col),
+        "engine_file_sha256": ENGINE_FILE_SHA256,
+        "configuration_sha256": file_digest(run_directory / "framework_config.json"),
+        "scenario_definitions_sha256": file_digest(run_directory / "scenario_definitions.json"),
+        "generator_seed": config.generator_seed,
+        "cohort_tie_break": "Descending fitted risk, then ascending governed ID",
+        "capacity_requested": config.target_capacity,
+        "capacity_realized": len(risk.target_cohort),
+        "realized_target_share": len(risk.target_cohort) / len(df),
+        "target_cutoff_risk": risk.target_threshold,
+        "entities_tied_at_cutoff": int(risk.scored_data["Partial_Hazard"].eq(risk.target_threshold).sum()),
         "row_count": len(df),
         "event_count": int(df[config.event_col].sum()),
         "event_rate": float(df[config.event_col].mean()),
@@ -4734,7 +4940,11 @@ def run_survival_strategy_framework(
         "apparent_concordance_index": float(metadata["Apparent_Concordance_Index"]),
         "cv_mean_concordance": float(metadata["CV_Mean_Concordance"]),
         "cv_sd_concordance": float(metadata["CV_SD_Concordance"]),
-        "integrated_brier_score": float(metadata["Integrated_Brier_Score"]),
+        "integrated_brier_score": (
+            float(metadata["Integrated_Brier_Score"]) if pd.notna(metadata["Integrated_Brier_Score"]) else None
+        ),
+        "brier_integration_intervals": str(metadata["Brier_Integration_Intervals"]),
+        "unsupported_calibration_horizons": str(metadata["Unsupported_Calibration_Horizons"]),
         "ph_global_status": str(metadata["PH_Global_Status"]),
         "persona_silhouette_score": float(personas.quality_metrics.iloc[0]["Silhouette_Score"]),
         "persona_stability_mean_ari": float(personas.quality_metrics.iloc[0]["Stability_Mean_ARI"]),
@@ -4745,6 +4955,10 @@ def run_survival_strategy_framework(
     }
     write_json(run_directory / "run_metadata.json", run_metadata)
 
+    write_json(run_directory / "run_state.json", {
+        "run_id": run_id, "state": "FAILED" if acceptance_status == "FAIL" else "COMPLETE",
+        "acceptance_status": acceptance_status,
+    })
     manifest = build_manifest(run_directory)
     write_json(run_directory / "artifact_manifest.json", manifest)
 
@@ -4785,6 +4999,7 @@ def build_rossi_smoke_test(
 
     config = FrameworkConfig(
         project_name="Survival Strategy Framework - Rossi Technical Smoke Test",
+        data_source_label="Rossi public recidivism follow-up (lifelines)",
         duration_col="week",
         event_col="arrest",
         id_col="subject_id",
@@ -5010,7 +5225,7 @@ def main() -> int:
                 n_records=args.records,
                 seed=args.seed,
             )
-            config = build_default_retention_config(args.output_root)
+            config = replace(build_default_retention_config(args.output_root), generator_seed=args.seed)
             scenarios = build_default_retention_scenarios()
         else:
             data, config, scenarios = build_rossi_smoke_test(args.output_root)
@@ -5046,7 +5261,7 @@ def main() -> int:
         print("\nAcceptance checks:")
         print(artifacts.acceptance_checks.to_string(index=False))
         print("\nBoundary: modeled sensitivity, not causal or production impact.")
-        return 0
+        return 2 if artifacts.acceptance_status == "FAIL" else 0
 
     except Exception as exc:
         print("\nPIPELINE FAILED", file=sys.stderr)

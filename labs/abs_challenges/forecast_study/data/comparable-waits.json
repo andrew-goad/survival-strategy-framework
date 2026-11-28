@@ -1,0 +1,46 @@
+{
+  "cohort": {
+    "test_start": "2026-04-11",
+    "test_end": "2026-05-31",
+    "initial_inning": 7,
+    "initial_call": "strike",
+    "initial_decision": "pass",
+    "challenges_remaining": 1,
+    "value_runs_min_inclusive": 0.1,
+    "value_runs_max_exclusive": 0.2,
+    "follow_through_inning": 9
+  },
+  "waits": {
+    "total": 479,
+    "games": 262,
+    "first_better": 139,
+    "last_challenge_lost_first": 138,
+    "regulation_ended_first": 202,
+    "unknown": 0
+  },
+  "first_better_by_wait": {
+    "evidence": {
+      "official_overturn": 57,
+      "tracking_inferred": 82
+    },
+    "team_role": {
+      "batting": 78,
+      "fielding": 61
+    },
+    "inning": {
+      "7": 33,
+      "8": 70,
+      "9": 36
+    }
+  },
+  "distinct_first_better_pitches": {
+    "total": 99,
+    "games": 89,
+    "official_overturn": 40,
+    "tracking_inferred": 59
+  },
+  "source_sha256": {
+    "takes.csv.gz": "89ce1fe59f64c08360d43815bf2114d5e351bb8aba99a422a61e18d39eae4bc7",
+    "landmarks.csv.gz": "623bcf409ab31add9d84f5a2122aeba701a8312bbedcba3a23c4b1e436989f2a"
+  }
+}

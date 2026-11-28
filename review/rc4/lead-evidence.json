@@ -1,0 +1,53 @@
+{
+  "merchant": {
+    "landmark": 30,
+    "horizon": 60,
+    "paths": 3157,
+    "merchants": 2464,
+    "observed_payoffs": 1576,
+    "mean_observed": 0.49920810896420653,
+    "pace_expected_count": 1872,
+    "excess_expected_payoffs": 296,
+    "models": {
+      "calibrated_pace": {
+        "brier": 0.073307,
+        "mean_predicted_payoff": 0.593069
+      },
+      "pace_cox": {
+        "brier": 0.12105,
+        "mean_predicted_payoff": 0.605448
+      },
+      "pace_trend_variability_cox": {
+        "brier": 0.088085,
+        "mean_predicted_payoff": 0.578919
+      },
+      "training_km": {
+        "brier": 0.25,
+        "mean_predicted_payoff": 0.5
+      }
+    },
+    "day60_expanded_minus_pace_brier_paired_interval": [
+      0.0088,
+      0.020566
+    ]
+  },
+  "retention": {
+    "eligible": 1875,
+    "shared_ids": 0,
+    "rules": {
+      "risk_first": {
+        "people": 250,
+        "modeled_difference_percentage_points": 0.3748,
+        "first_id": "CUST-0006573",
+        "ordered_ids_sha256": "5957fa6ee98cf6fdbefda3c896d2380414681b478b21175eaaba489f13650191"
+      },
+      "modeled_change_first": {
+        "people": 250,
+        "modeled_difference_percentage_points": 14.56183,
+        "first_id": "CUST-0001704",
+        "ordered_ids_sha256": "abe92006572b70f9759bb5bf6c96dd23b0bc34b69f5a1566ac59043c118a915f"
+      }
+    },
+    "interpretation": "Full-fit synthetic scenario. Incremental response to actual outreach requires a controlled pilot."
+  }
+}

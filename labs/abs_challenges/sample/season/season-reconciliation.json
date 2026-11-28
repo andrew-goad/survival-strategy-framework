@@ -1,0 +1,21 @@
+{
+  "schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2026&gameTypes=R&fields=dates,date,games,gamePk,gameType,status,abstractGameState",
+  "counters": "https://statsapi.mlb.com/api/v1.1/game/{}/feed/live?fields=gameData,game,pk,absChallenges,hasChallenges,away,home,usedSuccessful,usedFailed",
+  "season": 2026,
+  "final_games": 2430,
+  "complete_game_counters": 2426,
+  "missing_game_counters": [
+    823669,
+    823745,
+    825093,
+    825094
+  ],
+  "overturned": 5686,
+  "confirmed": 4872,
+  "attempts": 10558,
+  "leaderboard_overturned": 5686,
+  "leaderboard_confirmed": 4871,
+  "leaderboard_attempts": 10557,
+  "complete_match": false,
+  "game_csv_sha256": "1553815129610d677f85031e55d8356d798bcf6430d8051a1cbd8e05d1b21c47"
+}

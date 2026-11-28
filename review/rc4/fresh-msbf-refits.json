@@ -1,0 +1,67 @@
+{
+  "system": "Linux",
+  "python": "3.12.14",
+  "versions": {
+    "pandas": "2.2.3",
+    "lifelines": "0.30.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.3.5"
+  },
+  "inputs": {
+    "750 Local DBeaver": {
+      "archive": "MSBF_POWER_BI_R26_PARALLEL_HANDOFF_20260902.zip",
+      "member": "carrier/raw/r26/m2_5_r26.csv",
+      "daily_ledger_sha256": "6af0e3adc50ff7ea4b1dbd6288816dfa9ffe78b232a5e729ce01e981e0d8a307",
+      "archive_sha256_before": "53fd448b61b15b1e61ebd34e778cb00364169145c541467ea2a453cd1a9ec467",
+      "raw_path_days": 15600,
+      "funded_paths": 130,
+      "eligible_paths": 100,
+      "archive_sha256_after": "53fd448b61b15b1e61ebd34e778cb00364169145c541467ea2a453cd1a9ec467"
+    },
+    "2500 AWS PowerShell": {
+      "archive": "MSBF_2500_REVIEW_PREP_R1_20261114.zip",
+      "member": "MSBF2500_R1/binding/raw_staging/raw/r26/m2_5_r26.csv",
+      "daily_ledger_sha256": "72b3acc529923ebf06647f05471fbfb8b94852ba4d255a466004b7cd39a7c6ea",
+      "archive_sha256_before": "602b3993dc75e5690654da2a9256c99a57aa03e662a70336e8b8fd9d266dc6bc",
+      "raw_path_days": 51480,
+      "funded_paths": 429,
+      "eligible_paths": 327,
+      "archive_sha256_after": "602b3993dc75e5690654da2a9256c99a57aa03e662a70336e8b8fd9d266dc6bc"
+    },
+    "25000 AWS GUI": {
+      "archive": "MSBF_25K_Capture_Inputs_20261120_120618.zip",
+      "member": "R1FactDailyMonitoring.csv",
+      "daily_ledger_sha256": "55cb4b80440ce6d6586e8b871057d313f71623cbced750cfc01845ff92083355",
+      "archive_sha256_before": "4143d99f8a3717c28b57e9653a608976130f0751a7127e27ed88c1d556dcc68a",
+      "raw_path_days": 521040,
+      "funded_paths": 4342,
+      "eligible_paths": 3157,
+      "archive_sha256_after": "4143d99f8a3717c28b57e9653a608976130f0751a7127e27ed88c1d556dcc68a"
+    }
+  },
+  "reports": {
+    "2500 AWS PowerShell": {
+      "helper": "day30.py",
+      "exit": 0,
+      "elapsed_seconds": 2.5,
+      "stdout": "Completed day-30 study on 100 training and 327 held-out eligible paths",
+      "sha256": "f09976a4ad8a7a0eabe9acd75e5416fbdf659277bf40100efbe1568d9399c250",
+      "archived_sha256": "f09976a4ad8a7a0eabe9acd75e5416fbdf659277bf40100efbe1568d9399c250",
+      "byte_identical": true
+    },
+    "25000 AWS GUI": {
+      "helper": "day30_25k.py",
+      "exit": 0,
+      "elapsed_seconds": 8.97,
+      "stdout": "Verified 521,040 daily records; assessed 3,157 landmark paths",
+      "sha256": "a0b5f20291a6b1c0ec95e8aed7077cca50cfa34e6a689fda32ab9fbe6d60e54d",
+      "archived_sha256": "a0b5f20291a6b1c0ec95e8aed7077cca50cfa34e6a689fda32ab9fbe6d60e54d",
+      "byte_identical": true
+    }
+  },
+  "public_endpoints": {
+    "path": "labs/msbf/data/funded_paths_25000.csv",
+    "sha256_before": "cac56271aff85d1c6c73d9082346c1533335902b48e331b3c73c56940ae06d1f",
+    "sha256_after": "cac56271aff85d1c6c73d9082346c1533335902b48e331b3c73c56940ae06d1f"
+  }
+}

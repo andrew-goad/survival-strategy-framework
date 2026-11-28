@@ -1,0 +1,41 @@
+{
+  "source_count": 20,
+  "terminal_outcomes": {
+    "confirmed": 16,
+    "rejected": 1,
+    "returned": 1,
+    "withdrawn": 2
+  },
+  "day_60_states": {
+    "confirmed": 5,
+    "pending": 13,
+    "withdrawn": 2
+  },
+  "runs": {
+    "2022-12-31": {
+      "submissions": 20,
+      "observed": 20,
+      "risk_set_day_60": 13,
+      "pending_at_day_60_exact": "13/20",
+      "km_median_days": 66,
+      "verified_distinct_times": 19
+    },
+    "2020-10-15": {
+      "submissions": 19,
+      "observed": 18,
+      "risk_set_day_60": 13,
+      "pending_at_day_60_exact": "13/18",
+      "km_median_days": 69,
+      "verified_distinct_times": 18
+    }
+  },
+  "sha256": {
+    "senate-list.html": "c52dbe7b52ac3b7b1825427598e68a230ef62bbc541676420b060be35faab5ad",
+    "senate-floor.html": "38889b0fdcedc3deaebb795728a2f412ac6cdb26ff0b46fd78241c5eb248f652",
+    "nominations.csv": "3ab6fa426c575b68e1bbb16ca47639ee5483f73a23ea3b72681368c47d8fc6c0",
+    "cohort.csv": "0192aead3a17059463f56c77efbd71430e00a3b48c547dc807dd640b9c3cb407",
+    "cohort-2020-10-15.csv": "24bd0b1afa11a881b723dc920013fa8b46d180570c917b923139cd0afde62343",
+    "question.json": "58035c7ac5df6e67f526174d62cc25fc6b3d0cda69ded0193658a8cd76a8722c",
+    "exhibit.json": "2001babe79ca404bf2ec5f68c120806544caac74a90c28d3e888eb25313456c2"
+  }
+}

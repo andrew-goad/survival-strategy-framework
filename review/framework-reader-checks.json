@@ -1,0 +1,36 @@
+{
+  "runtime": "Chromium 149.0.7827.55 via Playwright on Linux",
+  "mode": "Local files; desktop and mobile viewports with touch emulated at widths 320 and 390",
+  "verified_widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "checks": {
+    "javaScriptErrors": 0,
+    "externalRequests": 0,
+    "missingLinks": 0,
+    "observedKMRiskSetMonths": 11,
+    "riskModelsByHorizon": 15,
+    "customCsvBrowserAndPythonWeekFour": 0.375,
+    "unsupportedHorizonWithheld": true,
+    "duplicateSubjectRejected": true,
+    "bookmarkedMerchant": "M000499"
+  },
+  "source_sha256": {
+    "case-curves.js": "393a30ac654c9f9a3c6b5cf08f91c7870d6ea4d5d8236be52fc648bd64185d5c",
+    "case-figures.css": "c109a67d7edae76f425c6298bd920c8deb88a103ac3a723717cb675d58173384",
+    "case-figures.js": "d627d2934808e8efdf2c49e780f26ffecdf4465584d60f02a9ecb5926f37ad22",
+    "forecast-data.js": "1b7b720a8014172562aa38ef94950604058edaa1d68de48c19c3816179cbae15",
+    "framework-charts.css": "4733da45589a5153c6826df59d3657286ec8dbb1fe5bfcf6ef2f5cd2d2148237",
+    "framework-charts.js": "47fbdfcef97f0a7fcc4c5831b36c159e6fbf6fca095573805ca41ede6fdbf192",
+    "index.html": "f3c65887ed1c539b840c9a263d0539994d601b4b1e6156dbbd93192fc3e944cc",
+    "msbf-data.js": "ce1913cd142f2151a88e6c039fe44498cf659681dfbf02a9650bcf478e8cc01e",
+    "msbf-receipt.json": "4c0721c1ff773f5934177bbc66659ada0789035091e3ebd271b9944d7d264f4c",
+    "question-studio.css": "89cbda1d8401d8c2bba0ef6aab75bf09604be173ccd94fa9e0137767668c184f",
+    "question-studio.js": "c4f01acbf378947e4d1738ffd7362c3de5f044610ddc7b5eda51b95c946944e4",
+    "showcase.css": "aba12ba664eaff496359d781507262b36dc8869c1defad2a5db74449c9780c83",
+    "showcase.js": "526e39acd1301ed78d5c7ba27cd6378c4cad813a9c2c77e5f7953065a526629c"
+  }
+}

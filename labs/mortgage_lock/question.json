@@ -1,0 +1,12 @@
+{
+  "question": "How many weekly mortgage releases pass before the 30-year average first falls a quarter percentage point?",
+  "entry": "Each starting week enters immediately after its mortgage average is published, with four prior and four subsequent releases in the study.",
+  "event": "A later published 30-year mortgage average is at least 0.25 percentage points below that starting week's average.",
+  "censor": "The fourth subsequent release arrives with the average still above the target at every observation.",
+  "unit": "weekly releases",
+  "horizon": 4,
+  "id_col": "origin",
+  "duration_col": "releases_seen",
+  "event_col": "hit",
+  "predictors": []
+}
