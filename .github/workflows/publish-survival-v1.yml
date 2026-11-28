@@ -1,0 +1,76 @@
+name: Publish approved Survival Strategy Framework v1.0.0
+
+on:
+  push:
+    branches: [publication/v1.0.0]
+
+permissions: {}
+
+concurrency:
+  group: survival-strategy-framework-v1-publication
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.repository == 'andrew-goad/survival-strategy-framework'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      workflow_pages: ${{ steps.mode.outputs.workflow_pages }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify source and upload the four release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B publication/publish.py
+      - name: Identify configured Pages deployment mode
+        id: mode
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          mode="$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type 2>/dev/null || true)"
+          if [[ "$mode" == workflow ]]; then
+            echo 'workflow_pages=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'workflow_pages=false' >> "$GITHUB_OUTPUT"
+            echo 'Pages is branch-based or the API could not verify workflow mode. Inspect the public Pages state separately.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Stage the verified Pages site
+        if: steps.mode.outputs.workflow_pages == 'true'
+        shell: bash
+        run: |
+          source="$(cat publication/source.sha)"
+          git archive "$source" > "$RUNNER_TEMP/approved-source.tar"
+          mkdir "$RUNNER_TEMP/approved-source"
+          tar -xf "$RUNNER_TEMP/approved-source.tar" -C "$RUNNER_TEMP/approved-source"
+          python3 "$RUNNER_TEMP/approved-source/tools/stage_pages.py" \
+            --archive publication/assets/Survival_Strategy_Four_Stories.zip \
+            --sha256 5bdc915e6e043afc04eaeb60d14fc3793857676f440b5341af8c0e642bf0c015 \
+            --output "$RUNNER_TEMP/pages-ready"
+      - name: Upload GitHub Pages artifact
+        if: steps.mode.outputs.workflow_pages == 'true'
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: ${{ runner.temp }}/pages-ready
+          include-hidden-files: true
+
+  deploy:
+    needs: release
+    if: needs.release.outputs.workflow_pages == 'true'
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy staged Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
