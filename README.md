@@ -4,7 +4,7 @@ Two simulated businesses repay a share of their daily sales. On day 30, they eac
 
 [Make your forecast, then see what happened](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/index.html#day30)
 
-Andrew R. Goad built this Python framework to answer questions about **when something happens**. Try the two businesses first. After the reveal, check whether you would use the same clue to plan for 3,157 repayment histories.
+Andrew R. Goad built this Python framework to answer questions about **when something happens**. Try the two businesses first. After the reveal, check whether you would use the same clue to plan for 3,157 repayment histories from the [merchant financing study](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#25000/outcomes).
 
 ## Make three more decisions
 
