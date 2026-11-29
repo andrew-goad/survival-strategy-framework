@@ -59,6 +59,8 @@ Give each subject one row with an ID, elapsed time greater than zero and an even
 
 In [the browser workbench](docs/showcase/index.html#apply), select your file and match its columns. Save **cohort.csv** and **question.json** together in a local working folder. Use their actual paths in place of the sample paths below. Use pseudonymous IDs when sharing examples. Model predictions and some output tables retain subject-level IDs. Choose a new output folder for each run.
 
+When editing **question.json** by hand, give each property one value. To compare day 5 with day 10, save two question files with one `horizon` each and run them in separate output folders. If a property is repeated, the runner names it so you can correct the file before it creates results.
+
 ```powershell
 ./Run-Showcase.ps1 -Lab YourQuestion -Python $py -Config ./question.json -Data ./cohort.csv -OutputDirectory ./runs/my-study
 ```

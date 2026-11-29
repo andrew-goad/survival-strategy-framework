@@ -68,8 +68,8 @@ def main():
                    "--data", str(data), "--output", str(dest)]
         if args.fit:
             command.append("--fit")
-        subprocess.run(command, check=True)
-        return
+        # The study adapter already prints its actionable diagnostic.
+        return subprocess.run(command).returncode
     dest.parent.mkdir(parents=True, exist_ok=True)
     # A distinct staging leaf allows an atomic directory rename on both Windows and Linux.
     with tempfile.TemporaryDirectory(prefix=".survival-stage-", dir=dest.parent) as temporary:
@@ -97,4 +97,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

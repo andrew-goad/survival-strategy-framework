@@ -81,6 +81,46 @@ class OwnQuestionTests(unittest.TestCase):
             with self.subTest(changes=changes), self.assertRaises(ValueError):
                 app.read_contract(json.dumps(self.contract | changes).encode())
 
+    def test_ticket_deadline_changes_only_when_the_analyst_selects_one(self):
+        example = LAB / "input-example"
+        question = json.loads((example / "question.json").read_bytes())
+        question.pop("horizon")
+        prefix = json.dumps(question)[:-1]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            config = root / "question.json"
+            for horizon, expected in [(5, 1.0), (10, 2 / 3)]:
+                with self.subTest(horizon=horizon):
+                    config.write_text(json.dumps(question | {"horizon": horizon}), encoding="utf-8")
+                    result = app.run(config, example / "tickets.csv", root / f"day-{horizon}")
+                    self.assertAlmostEqual(result["kaplan_meier"]["event_free_at_horizon"], expected)
+            for first, second in [(5, 10), (10, 5), (5, 5)]:
+                with self.subTest(first=first, second=second):
+                    config.write_text(prefix + f', "horizon": {first}, "horizon": {second}}}', encoding="utf-8")
+                    output = root / "rejected"
+                    with self.assertRaisesRegex(ValueError, "Duplicate question property 'horizon'.*Keep one"):
+                        app.run(config, example / "tickets.csv", output)
+                    self.assertFalse(output.exists())
+
+    def test_launcher_forwards_the_question_error(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            config = root / "question.json"
+            config.write_text('{"horizon": 10, "horizon": 5}', encoding="utf-8")
+            output = root / "results"
+            cli = LAB.parents[1] / "tools" / "run_showcase.py"
+            run = subprocess.run([sys.executable, str(cli), "--config", str(config),
+                                  "--data", str(LAB / "input-example" / "tickets.csv"),
+                                  "--output-directory", str(output)], capture_output=True, text=True)
+            self.assertNotEqual(run.returncode, 0)
+            self.assertIn("Duplicate question property 'horizon'", run.stderr)
+            self.assertNotIn("Traceback", run.stderr)
+            self.assertFalse(output.exists())
+
+    def test_question_property_names_are_checked_after_json_decoding(self):
+        with self.assertRaisesRegex(ValueError, "Duplicate question property 'unit'"):
+            app.read_contract(br'{"unit": "days", "u\u006eit": "hours"}')
+
     def test_shipped_example_output_and_preservation(self):
         with tempfile.TemporaryDirectory() as folder:
             output = Path(folder)/"my question"

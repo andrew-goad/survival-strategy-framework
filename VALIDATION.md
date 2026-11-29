@@ -1,5 +1,9 @@
 # Validation record
 
+## v1.0.1 question-file verification
+
+The release companion identifies the tested operator and contains the two ambiguous question files, both single-deadline controls, CLI and PowerShell results, and the regression-suite result. Use the companion from the same release as the operator. The four-ticket controls exercise the different estimates produced by five and ten days. Earlier study and browser receipts below belong to their named editions.
+
 ## v1.0.0 publication corrections
 
 The final validation download identifies the new operator ZIP and the exact two-page PDF linked from the owner review. Use **IDENTITY.json** in that download and **SHA256SUMS.txt** beside the release assets. The PDF is 347,275 bytes with SHA-256 `9b08a68efff0f020c35d8148165194a584e6256cd923fda90e76e4db12249d7d`. The earlier package identities below document their own builds.
