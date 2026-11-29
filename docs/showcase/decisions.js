@@ -60,12 +60,16 @@
       const excess = expected - day60.observedPaid;
       const paceExpected = Math.round(study.testN * forecasts.pace.probability);
       const pastExpected = Math.round(study.testN * forecasts.benchmark.probability);
+      const paceGap = paceExpected - day60.observedPaid;
+      document.getElementById("pace-gap").textContent = paceGap === 0
+        ? "Payment pace forecast exactly as many payoffs as occurred."
+        : "Payment pace forecast " + count.format(Math.abs(paceGap)) +
+          (paceGap > 0 ? " more" : " fewer") + " payoffs than occurred.";
       const plan = id === "pace" ? "" : "Your plan was " + count.format(Math.abs(excess)) +
         (excess >= 0 ? " above" : " below") + " the observed total. ";
       document.getElementById("payoff-verdict").textContent = plan +
         "Payment pace worked best for predicting who would finish. It predicted " + count.format(paceExpected) +
-        " full payoffs. We saw " + count.format(day60.observedPaid) + ", or " +
-        count.format(paceExpected - day60.observedPaid) + " fewer than planned. The past rate came within " +
+        " full payoffs across the portfolio. The past rate came within " +
         count.format(Math.abs(pastExpected - day60.observedPaid)) + " of the total while giving every business the same chance.";
     }
     document.getElementById("forecast-choice").addEventListener("change", event => renderPayoff(event.target.value, true));
