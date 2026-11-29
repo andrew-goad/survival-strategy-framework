@@ -30,8 +30,18 @@ def finite_number(value, label):
     return result
 
 
+def unique_question_fields(pairs):
+    # Check each JSON object before conversion to a dict can discard an earlier value.
+    fields = {}
+    for name, value in pairs:
+        if name in fields:
+            raise ValueError(f"Duplicate question property {name!r}. Keep one value for this property.")
+        fields[name] = value
+    return fields
+
+
 def read_contract(content):
-    contract = json.loads(content.decode("utf-8-sig"))
+    contract = json.loads(content.decode("utf-8-sig"), object_pairs_hook=unique_question_fields)
     if not isinstance(contract, dict):
         raise ValueError("The question file must contain a JSON object.")
     for key in TEXT_FIELDS:
