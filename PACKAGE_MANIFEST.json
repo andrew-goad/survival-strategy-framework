@@ -100,8 +100,8 @@
       "sha256": "051af438fc3d75d1fd6a57dca17f461312eb2d5aeb98a580bfa43d79ed2d360b"
     },
     "docs/showcase/decisions.js": {
-      "bytes": 6002,
-      "sha256": "03d2936618e7021b7dde7c944a8663d46ec04bcc07e39439adbf25d95a10ba32"
+      "bytes": 6013,
+      "sha256": "ec5aee7bae3165a49beccdf55d2305867c824ce265e8d5b837f4af7595900a82"
     },
     "docs/showcase/dexter.html": {
       "bytes": 13155,
@@ -148,8 +148,8 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 29701,
-      "sha256": "f8fea52e57189b28f6c18579cd1c45362edfb246f586bc17839a3f4dbc94b31b"
+      "bytes": 30848,
+      "sha256": "00fd609cd8f277c24c7e69019c504308f02e348b713a1cc51b0766e9a14871e4"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
@@ -576,8 +576,8 @@
       "sha256": "a0b5f20291a6b1c0ec95e8aed7077cca50cfa34e6a689fda32ab9fbe6d60e54d"
     },
     "labs/msbf_forecast/two_merchants/README.md": {
-      "bytes": 3958,
-      "sha256": "b410bfed17defbd8aeca2949ff3bbc9cfdd51e1c462f844a1253ebfe4aed0280"
+      "bytes": 4500,
+      "sha256": "226d8ed7520aaf981ddeaf8a944b6bbc432d9f2eaaad1048161d5be99f749656"
     },
     "labs/msbf_forecast/two_merchants/cases.js": {
       "bytes": 2427,
