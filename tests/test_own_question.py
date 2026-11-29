@@ -102,6 +102,21 @@ class OwnQuestionTests(unittest.TestCase):
                         app.run(config, example / "tickets.csv", output)
                     self.assertFalse(output.exists())
 
+    def test_launcher_forwards_the_question_error(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            config = root / "question.json"
+            config.write_text('{"horizon": 10, "horizon": 5}', encoding="utf-8")
+            output = root / "results"
+            cli = LAB.parents[1] / "tools" / "run_showcase.py"
+            run = subprocess.run([sys.executable, str(cli), "--config", str(config),
+                                  "--data", str(LAB / "input-example" / "tickets.csv"),
+                                  "--output-directory", str(output)], capture_output=True, text=True)
+            self.assertNotEqual(run.returncode, 0)
+            self.assertIn("Duplicate question property 'horizon'", run.stderr)
+            self.assertNotIn("Traceback", run.stderr)
+            self.assertFalse(output.exists())
+
     def test_question_property_names_are_checked_after_json_decoding(self):
         with self.assertRaisesRegex(ValueError, "Duplicate question property 'unit'"):
             app.read_contract(br'{"unit": "days", "u\u006eit": "hours"}')
