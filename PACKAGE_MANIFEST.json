@@ -1,7 +1,7 @@
 {
   "distribution": "Survival Strategy Framework | GitHub source",
   "public_base": "620991e428942b0cc09faaafc111670ad35deca2",
-  "file_count": 346,
+  "file_count": 347,
   "files": {
     ".github/workflows/source-manifest.yml": {
       "bytes": 344,
@@ -16,8 +16,8 @@
       "sha256": "d82b0976582d4863c6a28def142dc4a100d7d58c31d6d22980d1ab191b627308"
     },
     "CHANGELOG.md": {
-      "bytes": 16073,
-      "sha256": "c70175486209d7cbfc58b93e8f6097573f678f244645eeabddcc3702e60a5bb8"
+      "bytes": 16402,
+      "sha256": "b7673427a2f2d5f4785092127de90278a22e5f6572a3d0bb46a6f012c3b2d862"
     },
     "LICENSE": {
       "bytes": 1071,
@@ -29,23 +29,23 @@
     },
     "README.md": {
       "bytes": 3829,
-      "sha256": "28ee35c593431f21f487aa8f39f52757dbdfb4c7c95c33da72b5aed6142dce49"
+      "sha256": "d87d8009ea35d2ec999419e39cab667ed23fa1adfde48a20da9002548460f56e"
     },
     "README.offline.md": {
       "bytes": 2727,
       "sha256": "80f715196b6e505f6c36e3325d0695de6b65a8d7b35cbd09a74247a729b498ee"
     },
     "RUNBOOK.md": {
-      "bytes": 23007,
-      "sha256": "c4ffe77751fc0833cb1ed79aae23ed5e63a8dcf94eb7d4fe1a8eed84cd6ba55e"
+      "bytes": 23299,
+      "sha256": "0b3f68a18f5a453be107b521db9f0d4f7b89057011ee6ebc1905c13e16948e49"
     },
     "Run-Showcase.ps1": {
       "bytes": 1085,
       "sha256": "6057f8530bad49000695fabca3ddd6f1de9c7e6ec958324869c15392b6484791"
     },
     "VALIDATION.md": {
-      "bytes": 29638,
-      "sha256": "06d21d4950756accee2fb65d22c3fcaa28d7b0c6a669749fe3ac7981d3c3e3d4"
+      "bytes": 30088,
+      "sha256": "03445ba2abfe1cc7d558e2296c4e2df9eae86f4f7e0c58a3947f179405a77456"
     },
     "docs/AI_COLLABORATION.md": {
       "bytes": 3639,
@@ -840,8 +840,8 @@
       "sha256": "7a94b4adadeef46820b3198c3a4014411bb96bdaac6b2d6e63022b981ecf556e"
     },
     "labs/your_question/run_question.py": {
-      "bytes": 12130,
-      "sha256": "427bd60d53a5e0446f7ff950f42527ef93d9872cdb0de1350aeb13b9f5deb7a8"
+      "bytes": 12521,
+      "sha256": "97b251181fa074989efdb210517e4f4050e3ca7cb384e4d28bdf041bb9651c33"
     },
     "notebooks/retention_lab.ipynb": {
       "bytes": 7101,
@@ -1024,16 +1024,20 @@
       "sha256": "b9cdd6908ae6fcd33254dccd6d350d3427fc162eab92311762069121270ba57a"
     },
     "release/PUBLISH.md": {
-      "bytes": 5819,
-      "sha256": "3996dc02f58c11f6ce8dc5a249eeb04133c74717f493a8cd231061d5e25d3e22"
+      "bytes": 2794,
+      "sha256": "50caa3c4f6ffdca4ac45f362dac72f1d15098f8dc6883af18502f083acfc0222"
     },
     "release/README.github.md": {
-      "bytes": 3133,
-      "sha256": "63abbb7867c54d971eb711e4a2e08eeba6f0eaf13c510f012ac3e8c9560fd480"
+      "bytes": 3829,
+      "sha256": "d87d8009ea35d2ec999419e39cab667ed23fa1adfde48a20da9002548460f56e"
     },
     "release/RELEASE_NOTES.md": {
-      "bytes": 4076,
-      "sha256": "2ab6617a8062ba790a807a45b5a98ea95d7e3e6f7ea562519edb3cc7be7972df"
+      "bytes": 4873,
+      "sha256": "cfdb082f6bbb5aa0642ab56cc3d740eb8cf0b13d1d0743601c9bd90f2eabd4e1"
+    },
+    "release/build_operator.py": {
+      "bytes": 2485,
+      "sha256": "da04ca0985c0f5264fccc55350bba9350adae8e8bae1a706fdb63b51fdf5664c"
     },
     "release/prepare_source.py": {
       "bytes": 4007,
@@ -1312,8 +1316,8 @@
       "sha256": "9a4c6c6a88c59ff7453470e412c5a683a37ddd0bddcac12ea8c609ef3a60d33e"
     },
     "tests/test_own_question.py": {
-      "bytes": 6124,
-      "sha256": "328cc2b08b6bfe60b3b6c73f9adb7a803d0dad4fc737d12c9069025139ccc48d"
+      "bytes": 8580,
+      "sha256": "bc23fb4b03b214b558ed35b0f79749ad7670bd75e8b4405abd07a9f59e30ce24"
     },
     "tests/test_payoff_lab.py": {
       "bytes": 6777,
@@ -1372,8 +1376,8 @@
       "sha256": "01982938b9811fa5d0cbbf9a1fb8cde9df79580c47005634c750e2e424f2c85d"
     },
     "tools/run_showcase.py": {
-      "bytes": 5443,
-      "sha256": "341432b8a65e0faa59b5301f53adad6717edd5a608cdb0fd96172f3812215f44"
+      "bytes": 5514,
+      "sha256": "592e75d7ccb7ad4b0a79fd2bf61359ab068f0f4a23e4b910dce6dbe1cd095eee"
     },
     "tools/source_manifest.py": {
       "bytes": 1521,
@@ -1388,5 +1392,6 @@
       "sha256": "a7000d06e2b50ae93f074902b67d9396f94e2cd3c02757c32ce5f73f20075310"
     }
   },
-  "operator_sha256": "5bdc915e6e043afc04eaeb60d14fc3793857676f440b5341af8c0e642bf0c015"
+  "operator_sha256": "65f68df49769b19c20ca890a30a2f43e3001501697f585c9b60255e84ebcc489",
+  "version": "1.0.1"
 }

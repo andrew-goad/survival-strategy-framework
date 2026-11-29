@@ -22,7 +22,7 @@ For a larger example, compare four forecasts for 180 simulated devices. Each met
 
 ## Run or configure a study
 
-[Download the verified v1.0.0 operator ZIP](https://github.com/andrew-goad/survival-strategy-framework/releases/download/v1.0.0/Survival_Strategy_Four_Stories.zip). Open **index.html** from the extracted release to read the stories offline. To analyze a spreadsheet, start with the [software and setup instructions](RUNBOOK.md), then use the [input and parameter reference](docs/PARAMETERS.md) to choose the event, time units and forecast deadline. For an overview of the downloadable files, see the [release notes](release/RELEASE_NOTES.md).
+[Download the verified v1.0.1 operator ZIP](https://github.com/andrew-goad/survival-strategy-framework/releases/download/v1.0.1/Survival_Strategy_Four_Stories.zip). Open **index.html** from the extracted release to read the stories offline. To analyze a spreadsheet, start with the [software and setup instructions](RUNBOOK.md), then use the [input and parameter reference](docs/PARAMETERS.md) to choose the event, time units and forecast deadline. For an overview of the downloadable files, see the [release notes](release/RELEASE_NOTES.md).
 
 ## Review the evidence
 

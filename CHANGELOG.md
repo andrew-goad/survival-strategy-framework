@@ -1,5 +1,9 @@
 # Change log
 
+## v1.0.1 · Choose one deadline per question
+
+A hand-edited question with a repeated property now stops before a summary or fitted forecast is produced. The error identifies the repeated name. A five-day question and a ten-day question still run independently. The release keeps the four stories and their saved study results.
+
 ## Public repository and website · November 2026
 
 The merchant forecast reveal identifies which model gave the most accurate individual probabilities. Its evidence table reports the Brier scores. The landing link now includes an illustrated preview of the two day-30 cases. The repository includes an MIT license, a direct download of the audited operator and an automated source-manifest check. See the [publishing guide](release/PUBLISH.md) to refresh and verify the source inventory after edits.
