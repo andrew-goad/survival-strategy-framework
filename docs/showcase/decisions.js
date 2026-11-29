@@ -28,7 +28,7 @@
         (pair.selection.landmark_day + days) + ".";
       document.getElementById("pair-verdict").textContent = "You picked " + label + ". " +
         (row.outcome.payoff_day <= pair.selection.horizon_day ? "It finished before the deadline. " : "") +
-        "Business B still owed " + money.format(pair.cases[1].outcome.day_60_balance) + " on day " + pair.selection.horizon_day +
+        "The construction firm still owed " + money.format(pair.cases[1].outcome.day_60_balance) + " on day " + pair.selection.horizon_day +
         " and finished paying on day " + pair.cases[1].outcome.payoff_day + ".";
     });
     const bucket = pair.portfolio?.predicted_full_probability;

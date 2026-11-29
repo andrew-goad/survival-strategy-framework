@@ -36,25 +36,29 @@
 <section class="decision-case payoff-decision" id="day30"><div class="wrap decision-layout">
 <div class="decision-copy"><p class="eyebrow"><span class="event-dot"></span>Merchant finance · Simulated businesses</p>
 <h2>Who will finish paying in the next 30 days?</h2>
-<p>It’s day 30. Two businesses still owe about <strong>$4,440 each</strong>. Both repay a share of daily sales. Use their payments so far to make your pick.</p></div>
+<p>It’s day 30. A restaurant and a construction firm both show <strong>Current</strong> in the lender’s Baseline monitoring records. Their balances are just <strong>42 cents apart</strong>. If you were planning next month’s cash, which payoff would you count on first?</p></div>
 <div class="choice-sheet pair-sheet"><fieldset id="pair-choice"><legend>Make your pick</legend>
 <p class="sheet-sub">Payment records at the end of day 30</p>
 <div class="pair-columns pair-column-head" aria-hidden="true"><span>Business</span><span>Still owes</span><span>Paid per day*</span></div>
-<label class="pair-columns pair-option"><span><input type="radio" name="pair" value="M006449"><b>Business A</b></span><span class="pair-balance"><span class="decision-sr">Still owes </span>$4,438.61</span><span class="pair-daily"><span class="decision-sr">Average payment per day </span><strong>$292.38</strong><i class="pace-track" aria-hidden="true"><i style="width:100%"></i></i></span></label>
-<label class="pair-columns pair-option"><span><input type="radio" name="pair" value="M011187"><b>Business B</b></span><span class="pair-balance"><span class="decision-sr">Still owes </span>$4,438.19</span><span class="pair-daily"><span class="decision-sr">Average payment per day </span><strong>$73.32</strong><i class="pace-track" aria-hidden="true"><i style="width:25.08%"></i></i></span></label></fieldset>
+<label class="pair-columns pair-option"><span><input type="radio" name="pair" value="M006449"><b>Restaurant</b></span><span class="pair-balance"><span class="decision-sr">Still owes </span>$4,438.61</span><span class="pair-daily"><span class="decision-sr">Average payment per day </span><strong>$292.38</strong><i class="pace-track" aria-hidden="true"><i style="width:100%"></i></i></span></label>
+<label class="pair-columns pair-option"><span><input type="radio" name="pair" value="M011187"><b>Construction</b></span><span class="pair-balance"><span class="decision-sr">Still owes </span>$4,438.19</span><span class="pair-daily"><span class="decision-sr">Average payment per day </span><strong>$73.32</strong><i class="pace-track" aria-hidden="true"><i style="width:25.08%"></i></i></span></label></fieldset>
 <p class="pace-note">*Average over the first 30 days, including days with no payment.</p>
+<details class="model-notes" id="day30-terms"><summary>What did the lender know by day 30?</summary>
+<p><strong>Restaurant · 006449.</strong> It received $10,800 and agreed to repay $13,210.01 from 9.54% of eligible sales. In 30 days it paid $8,771.40.</p>
+<p><strong>Construction · 011187.</strong> It received $5,000 and agreed to repay $6,637.77 from 10.78% of eligible sales. In 30 days it paid $2,199.58.</p>
+<p>The restaurant sent in nearly four times as many dollars per day despite its smaller share of sales. Future payments depend on future sales.</p></details>
 <p class="choice-estimate" id="pair-estimate" aria-live="polite">Choose a business to see how long its balance would take to repay at that pace.</p>
 <details class="outcome-reveal" id="pair-reveal"><summary>See who finished paying by day 60</summary><div class="outcome" id="pair-outcome">
-<h3>Business A finished paying on day 47.</h3>
-<p id="pair-verdict">Business B still owed $2,077.78 at day 60 and finished paying on day 87.</p>
+<h3>The restaurant finished paying on day 47.</h3>
+<p id="pair-verdict">The construction firm still owed $2,077.78 at day 60 and finished paying on day 87.</p>
 <figure class="pair-timeline"><figcaption>From the day-30 forecast to payoff</figcaption>
 <p class="pair-legend"><span><i class="predicted-mark"></i>If the pace held</span><span><i class="observed-mark"></i>Actual payoff</span></p>
 <div class="time-axis" aria-hidden="true"><span>Day 30</span><span>Day 60</span><span>Day 90</span></div>
-<div class="time-row"><strong>Business A</strong><div class="time-rail" style="--predicted:23.08%;--actual:26.15%" aria-hidden="true"><i></i><b></b></div><span>About 15 more days at that pace. Finished 17 days later.</span></div>
-<div class="time-row"><strong>Business B</strong><div class="time-rail" style="--predicted:93.85%;--actual:87.69%" aria-hidden="true"><i></i><b></b></div><span>About 61 more days at that pace. Finished 57 days later.</span></div></figure>
-<p>On day 60 you already knew B missed the deadline. You learned its eventual payoff date only by following it for another 27 days.</p>
+<div class="time-row"><strong>Restaurant</strong><div class="time-rail" style="--predicted:23.08%;--actual:26.15%" aria-hidden="true"><i></i><b></b></div><span>About 15 more days at that pace. Finished 17 days later.</span></div>
+<div class="time-row"><strong>Construction</strong><div class="time-rail" style="--predicted:93.85%;--actual:87.69%" aria-hidden="true"><i></i><b></b></div><span>About 61 more days at that pace. Finished 57 days later.</span></div></figure>
+<p>On day 60 you already knew the construction firm missed the deadline. You learned its eventual payoff date only by following it for another 27 days.</p>
 <p>These two businesses were picked using only their balances and payment pace on day 30.</p>
-<a href="../../labs/msbf_forecast/two_merchants/cases.json">Check both payment records</a></div></details>
+<a href="../../labs/msbf_forecast/two_merchants/cases.json">Check both payment records</a><p>Open the lender’s day-30 monitoring record for the <a href="https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#study=aws25000&amp;merchant=006449&amp;day=30&amp;view=monitoring">restaurant</a> or the <a href="https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#study=aws25000&amp;merchant=011187&amp;day=30&amp;view=monitoring">construction firm</a>.</p></div></details>
 <a class="case-next pair-next" href="#portfolio-check">Would payment pace work for a whole portfolio? <span aria-hidden="true">→</span></a></div>
 </div></section>
 <section class="portfolio-study"><div class="wrap"><details id="portfolio-check" class="portfolio-check" tabindex="-1"><summary><span>Did payment pace work in the larger study?</span><small>Compare three forecasts across 3,157 repayment histories.</small></summary><div class="portfolio-evidence">

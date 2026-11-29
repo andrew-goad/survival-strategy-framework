@@ -4,6 +4,10 @@
 
 | Information available at the close of day 30 | M006449 | M011187 |
 |---|---:|---:|
+| Business | Restaurant | Construction |
+| Baseline advance | $10,800 | $5,000 |
+| Agreed share of eligible sales | 9.5353% | 10.7766% |
+| Monitoring status at the close of day 30 | Current | Current |
 | Opening contractual receivable | $13,210.01 | $6,637.77 |
 | Payments collected in the first 30 days | $8,771.40 | $2,199.58 |
 | Balance outstanding | $4,438.61 | $4,438.19 |
@@ -15,6 +19,8 @@
 <details><summary>Reveal the later payments</summary>
 
 M006449 finished on day 47. M011187 still owed $2,077.78 on day 60 and finished on day 87. The measured event is the first zero closing balance. An open balance on day 60 leaves the payoff time ahead of that horizon.
+
+[Restaurant monitoring record](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#study=aws25000&merchant=006449&day=30&view=monitoring) · [Construction monitoring record](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#study=aws25000&merchant=011187&day=30&view=monitoring)
 
 Across both scenarios, 1,576 of 3,157 paths still owing on day 30 paid by day 60. The pace model had assigned 1,389 paths a 100% payoff estimate, yet 39 of them still owed money on day 60. It learned the relationship between pace and payoff on a separate synthetic training population of 100 eligible paths. Its two case predictions were 100% and 13.0%. Those are model estimates for a time horizon; they carry no guarantee for either merchant.
 
