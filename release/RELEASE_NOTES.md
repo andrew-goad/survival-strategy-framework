@@ -20,7 +20,9 @@ For the Python route, start with **RUNBOOK.md** in the ZIP. It explains what to 
 python tools/run_showcase.py --lab YourQuestion --output-directory runs/first-study
 ```
 
-Open **runs/first-study/curve.svg** for the chart. **docs/PARAMETERS.md** explains how to set the event, units, time horizon and predictors. The optional model comparison uses additional Python packages and tests four approaches, including a random survival forest, on the same held-out subjects.
+Open **runs/first-study/curve.svg** for the chart. To repeat the study with your data, follow [Use your own CSV](https://github.com/andrew-goad/survival-strategy-framework/blob/v1.0.0/RUNBOOK.md#use-your-own-csv). The [browser workbench](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/index.html#apply) exports **cohort.csv** and **question.json** for the command in that section.
+
+**docs/PARAMETERS.md** explains how to set the event, units, time horizon and predictors. The optional model comparison uses additional Python packages and tests four approaches, including a random survival forest, on the same held-out subjects.
 
 ## Other downloads
 

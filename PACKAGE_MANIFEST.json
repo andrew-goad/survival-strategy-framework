@@ -1032,8 +1032,8 @@
       "sha256": "63abbb7867c54d971eb711e4a2e08eeba6f0eaf13c510f012ac3e8c9560fd480"
     },
     "release/RELEASE_NOTES.md": {
-      "bytes": 3720,
-      "sha256": "c32d18d1c54efc34d7d951a44761b15a9450fca5afbc1c9096a436b951790038"
+      "bytes": 4076,
+      "sha256": "2ab6617a8062ba790a807a45b5a98ea95d7e3e6f7ea562519edb3cc7be7972df"
     },
     "release/prepare_source.py": {
       "bytes": 4007,
