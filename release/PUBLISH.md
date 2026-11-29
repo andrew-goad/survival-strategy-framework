@@ -50,3 +50,15 @@ GitHub's release editor, tag target and attachment controls are described in its
 ## Attribution
 
 The original repository has no project-wide license. The included MSBF license accompanies that study's public inputs. The field-study guides record their own data sources and attribution. Preserve those files in both source and release.
+
+## Maintain the current GitHub source manifest
+
+After changing the source, stage intended additions and deletions so Git knows which files belong in the checkout. From the repository root, run the following commands using Python 3.10 or later.
+
+```powershell
+python tools/source_manifest.py --write
+python tools/source_manifest.py
+git add PACKAGE_MANIFEST.json
+```
+
+The check compares the tracked paths, file sizes and SHA-256 digests with the GitHub source manifest. It runs on pull requests targeting main and on pushes to main. The released offline ZIP has its own manifest and published digest.

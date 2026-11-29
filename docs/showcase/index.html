@@ -2,6 +2,20 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Survival Strategy Framework · Andrew R. Goad</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Survival Strategy Framework · Andrew R. Goad">
+<meta property="og:description" content="Two businesses each owe about $4,440. Which will pay off in the next month? Make a forecast, test it across 3,157 repayment histories, then use the framework on your own data.">
+<meta property="og:url" content="https://andrew-goad.github.io/survival-strategy-framework/">
+<meta property="og:image" content="https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/payoff-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two simulated businesses on day 30. The restaurant owes $4,438.61 and has paid $292 a day. The construction firm owes $4,438.19 and has paid $73 a day.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Survival Strategy Framework · Andrew R. Goad">
+<meta name="twitter:description" content="Two businesses each owe about $4,440. Which will pay off in the next month? Make a forecast, test it across 3,157 repayment histories, then use the framework on your own data.">
+<meta name="twitter:image" content="https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/payoff-preview.png">
+<meta name="twitter:image:alt" content="Two simulated businesses on day 30. The restaurant owes $4,438.61 and has paid $292 a day. The construction firm owes $4,438.19 and has paid $73 a day.">
+
 <meta name="description" content="Estimate how long it takes for something to happen. Predict which business will finish paying, make a call for Pittsburgh or Green Bay, or decide when to lock a mortgage rate. Try the same method with your own data.">
 <link rel="stylesheet" href="showcase.css">
 <link rel="stylesheet" href="framework-charts.css">
@@ -72,7 +86,7 @@
 <h3>1,576 of 3,157 paid off <span>49.9%</span></h3>
 <p class="pace-gap"><strong id="pace-gap">Payment pace forecast 296 more payoffs than occurred.</strong></p>
 <figure class="result-bars" aria-label="Forecast and observed payoff"><div id="selected-forecast-bar"><span>Payment pace</span><i style="--bar:59.3%"></i><b>1,872 (59.3%)</b></div><div><span>Observed</span><i style="--bar:49.9%"></i><b>1,576 (49.9%)</b></div></figure>
-<p id="payoff-verdict">Payment pace worked best for predicting who would finish. It predicted 1,872 full payoffs across the portfolio. The past rate came within three of the total while giving every business the same chance.</p>
+<p id="payoff-verdict">Payment pace gave the most accurate individual probabilities in this test. It predicted 1,872 full payoffs across the portfolio. The past rate came within three of the total while giving every business the same chance.</p>
 <p id="pace-certainty"></p>
 <details class="model-notes"><summary>Compare the models and their errors</summary>
 <table><caption>Individual probability error (Brier score, lower is better)</caption><thead><tr><th scope="col">Forecast</th><th scope="col">Error</th></tr></thead><tbody><tr><th scope="row">Past payoff rate</th><td>0.2500</td></tr><tr><th scope="row">Calibrated payment pace</th><td>0.0733</td></tr><tr><th scope="row">Expanded Cox model</th><td>0.0881</td></tr></tbody></table>

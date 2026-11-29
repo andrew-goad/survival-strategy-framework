@@ -1,8 +1,12 @@
 {
   "distribution": "Survival Strategy Framework | GitHub source",
   "public_base": "620991e428942b0cc09faaafc111670ad35deca2",
-  "file_count": 342,
+  "file_count": 346,
   "files": {
+    ".github/workflows/source-manifest.yml": {
+      "bytes": 344,
+      "sha256": "5a266eaefa0c874ac797f14636bd9c61bd1e847f3940eff4d58d582eccb51352"
+    },
     ".gitignore": {
       "bytes": 56,
       "sha256": "c06d9e7d13c3543c436bd075984baf00df660826654ec64a0f98c0b9965e02b6"
@@ -12,16 +16,20 @@
       "sha256": "d82b0976582d4863c6a28def142dc4a100d7d58c31d6d22980d1ab191b627308"
     },
     "CHANGELOG.md": {
-      "bytes": 15572,
-      "sha256": "8f60b986ae7d01ce47072d26d114d200a4e1666b20819d57e4f448c3a93eb30a"
+      "bytes": 16073,
+      "sha256": "c70175486209d7cbfc58b93e8f6097573f678f244645eeabddcc3702e60a5bb8"
+    },
+    "LICENSE": {
+      "bytes": 1071,
+      "sha256": "2b5c1a60a3fbddf0b0c6a678a867eb7e0057122c1607487997621bb87f3ff2b7"
     },
     "PROJECT_ARTIFACT_MAP.md": {
       "bytes": 5076,
       "sha256": "29918ca58dcbdd7f001f522ad771daa1f01372f7a7763421a3ccb06e77a9624b"
     },
     "README.md": {
-      "bytes": 3317,
-      "sha256": "52273831834765e4fe519403006c231c5f1bfaef672770f7723529485d65975a"
+      "bytes": 3829,
+      "sha256": "28ee35c593431f21f487aa8f39f52757dbdfb4c7c95c33da72b5aed6142dce49"
     },
     "README.offline.md": {
       "bytes": 2727,
@@ -96,12 +104,12 @@
       "sha256": "3c3d0163f3b5524ccc05647f385414d0913eda75dd75fe3ada03b99151953c92"
     },
     "docs/showcase/decisions.css": {
-      "bytes": 17396,
-      "sha256": "051af438fc3d75d1fd6a57dca17f461312eb2d5aeb98a580bfa43d79ed2d360b"
+      "bytes": 17487,
+      "sha256": "48c6a14d86725fad95970bf3e34731e204bf2876630eea070ba410f044adc38b"
     },
     "docs/showcase/decisions.js": {
-      "bytes": 6013,
-      "sha256": "ec5aee7bae3165a49beccdf55d2305867c824ce265e8d5b837f4af7595900a82"
+      "bytes": 6258,
+      "sha256": "29a1c3038c77a838b1dc9bcf5612d4e54a03d171f435c139cc801c5c6d6bdfa5"
     },
     "docs/showcase/dexter.html": {
       "bytes": 13155,
@@ -148,8 +156,8 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 30848,
-      "sha256": "00fd609cd8f277c24c7e69019c504308f02e348b713a1cc51b0766e9a14871e4"
+      "bytes": 32496,
+      "sha256": "f955055e56d1c4c41e919e9721e368061323275dfe4888b518a368315fdf99a6"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
@@ -182,6 +190,10 @@
     "docs/showcase/msbf-receipt.json": {
       "bytes": 2278,
       "sha256": "4c0721c1ff773f5934177bbc66659ada0789035091e3ebd271b9944d7d264f4c"
+    },
+    "docs/showcase/payoff-preview.png": {
+      "bytes": 62138,
+      "sha256": "e6e56229244189501319ffc35275e07c82dcb8d330a475aa08e89a1e22d670ff"
     },
     "docs/showcase/politics.html": {
       "bytes": 12548,
@@ -220,8 +232,8 @@
       "sha256": "d90cde07f8561831c8c93ecb9b4201b3992b76515d9a8585dd53bc909811c9ce"
     },
     "index.html": {
-      "bytes": 367,
-      "sha256": "46422de6f4fbd523f67e2f8c9e2fd77c2e425cacc3dc93a1b19fbcfb066e1f7d"
+      "bytes": 2121,
+      "sha256": "29d7eae3960ca5ad070ecf6a5a4857deeccb1dd51938963622909b187fab1b6b"
     },
     "labs/abs_challenges/PITCH_DATA_CHECKS.md": {
       "bytes": 9378,
@@ -1012,8 +1024,8 @@
       "sha256": "b9cdd6908ae6fcd33254dccd6d350d3427fc162eab92311762069121270ba57a"
     },
     "release/PUBLISH.md": {
-      "bytes": 5219,
-      "sha256": "185deb64f0bab5cf5d13209eda1f57aee6c7bdfb9a33047ac69d480ba341b0c2"
+      "bytes": 5819,
+      "sha256": "3996dc02f58c11f6ce8dc5a249eeb04133c74717f493a8cd231061d5e25d3e22"
     },
     "release/README.github.md": {
       "bytes": 3133,
@@ -1362,6 +1374,10 @@
     "tools/run_showcase.py": {
       "bytes": 5443,
       "sha256": "341432b8a65e0faa59b5301f53adad6717edd5a608cdb0fd96172f3812215f44"
+    },
+    "tools/source_manifest.py": {
+      "bytes": 1521,
+      "sha256": "1439e1e6fc99c38f6fce843364489f6dc3d423ae61ef109b5a441ebf8dd12256"
     },
     "tools/stage_pages.py": {
       "bytes": 5564,

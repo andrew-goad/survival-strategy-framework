@@ -1,5 +1,9 @@
 # Change log
 
+## Public repository and website · November 2026
+
+The merchant forecast reveal identifies which model gave the most accurate individual probabilities. Its evidence table reports the Brier scores. The landing link now includes an illustrated preview of the two day-30 cases. The repository includes an MIT license, a direct download of the audited operator and an automated source-manifest check. See the [publishing guide](release/PUBLISH.md) to refresh and verify the source inventory after edits.
+
 ## v1.0.0 · Baseball data access and release downloads
 
 Removed the season pitch ledger (366,426 takes) and the table derived from it (95,251 pass decisions) from distribution. The Gonzales page keeps both forecasts and the historical reveal available offline. Its [source guide](labs/abs_challenges/forecast_study/DATA_ACCESS.md) tells an analyst how to rebuild the season using upstream data. The study and verification commands now identify which checks need external inputs.

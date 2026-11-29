@@ -22,8 +22,12 @@ For a larger example, compare four forecasts for 180 simulated devices. Each met
 
 ## Run or configure a study
 
-Open **index.html** from the extracted release to read the stories offline. To analyze a spreadsheet, start with the [software and setup instructions](RUNBOOK.md), then use the [input and parameter reference](docs/PARAMETERS.md) to choose the event, time units and forecast deadline. For an overview of the downloadable files, see the [release notes](release/RELEASE_NOTES.md).
+[Download the verified v1.0.0 operator ZIP](https://github.com/andrew-goad/survival-strategy-framework/releases/download/v1.0.0/Survival_Strategy_Four_Stories.zip). Open **index.html** from the extracted release to read the stories offline. To analyze a spreadsheet, start with the [software and setup instructions](RUNBOOK.md), then use the [input and parameter reference](docs/PARAMETERS.md) to choose the event, time units and forecast deadline. For an overview of the downloadable files, see the [release notes](release/RELEASE_NOTES.md).
 
 ## Review the evidence
 
 [Business requirements](BUSINESS_REQUIREMENTS.md) · [Validation record](VALIDATION.md) · [Change log](CHANGELOG.md) · [Files and study guides](PROJECT_ARTIFACT_MAP.md) · [Development history](docs/AI_COLLABORATION.md)
+
+## License and data sources
+
+Andrew’s original code and documentation are available under the [MIT License](LICENSE). Upstream datasets and materials remain subject to their own terms. See the [baseball data guide](labs/abs_challenges/forecast_study/DATA_ACCESS.md) and the [merchant data source notes](labs/msbf/data/SOURCES.md) for examples.
