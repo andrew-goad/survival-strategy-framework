@@ -68,7 +68,7 @@
       const plan = id === "pace" ? "" : "Your plan was " + count.format(Math.abs(excess)) +
         (excess >= 0 ? " above" : " below") + " the observed total. ";
       document.getElementById("payoff-verdict").textContent = plan +
-        "Payment pace worked best for predicting who would finish. It predicted " + count.format(paceExpected) +
+        "Payment pace gave the most accurate individual probabilities in this test. It predicted " + count.format(paceExpected) +
         " full payoffs across the portfolio. The past rate came within " +
         count.format(Math.abs(pastExpected - day60.observedPaid)) + " of the total while giving every business the same chance.";
     }

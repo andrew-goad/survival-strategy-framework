@@ -1,11 +1,15 @@
 {
-  "distribution": "Survival Strategy Framework | Four decisions about timing",
+  "distribution": "Survival Strategy Framework | GitHub Pages",
   "public_base": "620991e428942b0cc09faaafc111670ad35deca2",
-  "file_count": 340,
+  "file_count": 344,
   "files": {
     ".gitignore": {
       "bytes": 56,
       "sha256": "c06d9e7d13c3543c436bd075984baf00df660826654ec64a0f98c0b9965e02b6"
+    },
+    ".nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "BUSINESS_REQUIREMENTS.md": {
       "bytes": 19085,
@@ -14,6 +18,10 @@
     "CHANGELOG.md": {
       "bytes": 15572,
       "sha256": "8f60b986ae7d01ce47072d26d114d200a4e1666b20819d57e4f448c3a93eb30a"
+    },
+    "LICENSE": {
+      "bytes": 1071,
+      "sha256": "2b5c1a60a3fbddf0b0c6a678a867eb7e0057122c1607487997621bb87f3ff2b7"
     },
     "PROJECT_ARTIFACT_MAP.md": {
       "bytes": 5076,
@@ -88,16 +96,20 @@
       "sha256": "3c3d0163f3b5524ccc05647f385414d0913eda75dd75fe3ada03b99151953c92"
     },
     "docs/showcase/decisions.css": {
-      "bytes": 17396,
-      "sha256": "051af438fc3d75d1fd6a57dca17f461312eb2d5aeb98a580bfa43d79ed2d360b"
+      "bytes": 17487,
+      "sha256": "48c6a14d86725fad95970bf3e34731e204bf2876630eea070ba410f044adc38b"
     },
     "docs/showcase/decisions.js": {
-      "bytes": 6013,
-      "sha256": "ec5aee7bae3165a49beccdf55d2305867c824ce265e8d5b837f4af7595900a82"
+      "bytes": 6258,
+      "sha256": "29a1c3038c77a838b1dc9bcf5612d4e54a03d171f435c139cc801c5c6d6bdfa5"
     },
     "docs/showcase/dexter.html": {
       "bytes": 13155,
       "sha256": "5cb337b50eac41fa7f5531a77be117b087fb4d492218d6d49e0c0bfe00d13fc2"
+    },
+    "docs/showcase/downloads/Survival_Strategy_Four_Stories.zip": {
+      "bytes": 9292865,
+      "sha256": "5bdc915e6e043afc04eaeb60d14fc3793857676f440b5341af8c0e642bf0c015"
     },
     "docs/showcase/examples.html": {
       "bytes": 2854,
@@ -140,8 +152,8 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 30848,
-      "sha256": "00fd609cd8f277c24c7e69019c504308f02e348b713a1cc51b0766e9a14871e4"
+      "bytes": 32496,
+      "sha256": "f955055e56d1c4c41e919e9721e368061323275dfe4888b518a368315fdf99a6"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
@@ -174,6 +186,10 @@
     "docs/showcase/msbf-receipt.json": {
       "bytes": 2278,
       "sha256": "4c0721c1ff773f5934177bbc66659ada0789035091e3ebd271b9944d7d264f4c"
+    },
+    "docs/showcase/payoff-preview.png": {
+      "bytes": 62138,
+      "sha256": "e6e56229244189501319ffc35275e07c82dcb8d330a475aa08e89a1e22d670ff"
     },
     "docs/showcase/politics.html": {
       "bytes": 12548,
@@ -212,8 +228,8 @@
       "sha256": "d90cde07f8561831c8c93ecb9b4201b3992b76515d9a8585dd53bc909811c9ce"
     },
     "index.html": {
-      "bytes": 367,
-      "sha256": "46422de6f4fbd523f67e2f8c9e2fd77c2e425cacc3dc93a1b19fbcfb066e1f7d"
+      "bytes": 2121,
+      "sha256": "29d7eae3960ca5ad070ecf6a5a4857deeccb1dd51938963622909b187fab1b6b"
     },
     "labs/abs_challenges/PITCH_DATA_CHECKS.md": {
       "bytes": 9378,
