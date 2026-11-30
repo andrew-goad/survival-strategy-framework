@@ -2,7 +2,7 @@
   "distribution": "Survival Strategy Framework | GitHub Pages",
   "version": "1.0.1",
   "public_base": "620991e428942b0cc09faaafc111670ad35deca2",
-  "file_count": 347,
+  "file_count": 350,
   "files": {
     ".gitignore": {
       "bytes": 56,
@@ -31,6 +31,10 @@
     "README.md": {
       "bytes": 2727,
       "sha256": "80f715196b6e505f6c36e3325d0695de6b65a8d7b35cbd09a74247a729b498ee"
+    },
+    "RUNBOOK.html": {
+      "bytes": 28291,
+      "sha256": "0ee80f449b9312658073278e299471128a22ad84affe3d35af17008b996b806d"
     },
     "RUNBOOK.md": {
       "bytes": 23299,
@@ -69,8 +73,8 @@
       "sha256": "14bd8ee90ed0f5bf747711ffb769965cf5ca5fa828348da64ab03580cc7f57f9"
     },
     "docs/showcase/abs-replay.html": {
-      "bytes": 7967,
-      "sha256": "f7b097c7064790bf30753510f0f0e045e55bbbe1402d54ad771fd9556f3838e6"
+      "bytes": 7974,
+      "sha256": "b53a3b8f04480f34018b76e07976e209beee685eb2ec3bcc4d1ccd17e472c724"
     },
     "docs/showcase/abs-replay.js": {
       "bytes": 13276,
@@ -157,8 +161,8 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 32496,
-      "sha256": "f955055e56d1c4c41e919e9721e368061323275dfe4888b518a368315fdf99a6"
+      "bytes": 32505,
+      "sha256": "5ccf3061c7d52038d7af9bc868b2a4e20cb8ea44ffdc8209929f0892a82846eb"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
@@ -216,6 +220,10 @@
       "bytes": 26366,
       "sha256": "e2fa2c7463026df1d3485c6fbf48dfc0191bc650cc730750ea52e2504da14bc3"
     },
+    "docs/showcase/reading-guide.css": {
+      "bytes": 1102,
+      "sha256": "2ed18ce197252fcef98ecb377ae58b5ea54af2d1456ff40cc1ae508b89db6df9"
+    },
     "docs/showcase/showcase.css": {
       "bytes": 22482,
       "sha256": "a9f89912ebc42a88bb90df2d9c084b3012c55eb214ccf776f004d1b0d3ccea55"
@@ -255,6 +263,10 @@
     "labs/abs_challenges/forecast_study/CASE.md": {
       "bytes": 5203,
       "sha256": "4e8044419b408c61650081dac2fbd968bbc901f1966bfd772d53deea82b6dbb4"
+    },
+    "labs/abs_challenges/forecast_study/DATA_ACCESS.html": {
+      "bytes": 7636,
+      "sha256": "c1c8c37852714f02501f8acf59f75f0603b26b7a1bee450faf41fbbc83e70b7b"
     },
     "labs/abs_challenges/forecast_study/DATA_ACCESS.md": {
       "bytes": 6122,
