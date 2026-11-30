@@ -1,10 +1,12 @@
 # Survival Strategy Framework
 
+Define an event, a time unit and a deadline for your own data. This Python framework uses the time observed for each subject, including cases still open at the cutoff. Estimate the share still waiting, compare forecasts on held-out cases, and see how a forecast changes a decision. [Prepare your own study](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/input-guide.html).
+
 Two simulated businesses repay a share of their daily sales. On day 30, they each owe about **$4,440**. One has paid **$292 a day** and the other **$73**. Which will finish paying in the next month?
 
 [Make your forecast, then see what happened](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/index.html#day30) · [All six portfolios](https://andrew-goad.github.io/)
 
-Andrew R. Goad built this Python framework to answer questions about **when something happens**. Try the two businesses first. After the reveal, check whether you would use the same clue to plan for 3,157 repayment histories from the [merchant financing study](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#25000/outcomes).
+After the reveal, check whether you would use the same clue to plan for 3,157 repayment histories from the [merchant financing study](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#25000/outcomes).
 
 ## Make three more decisions
 
