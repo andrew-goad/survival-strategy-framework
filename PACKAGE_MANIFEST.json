@@ -73,8 +73,8 @@
       "sha256": "14bd8ee90ed0f5bf747711ffb769965cf5ca5fa828348da64ab03580cc7f57f9"
     },
     "docs/showcase/abs-replay.html": {
-      "bytes": 7974,
-      "sha256": "b53a3b8f04480f34018b76e07976e209beee685eb2ec3bcc4d1ccd17e472c724"
+      "bytes": 8046,
+      "sha256": "148ff4c9d1610736d4dc29ffee08f299e5f27773adf9d8bda47f43199b19290c"
     },
     "docs/showcase/abs-replay.js": {
       "bytes": 13276,
@@ -85,8 +85,8 @@
       "sha256": "631a5ffbafbe033e6f830bddd50af0823aa231de19f9208cb0ff325f09d1debe"
     },
     "docs/showcase/baseball.html": {
-      "bytes": 13430,
-      "sha256": "40d360bd9558d04fe5b8da8fb665dcd714cdfea6f4c7fc4146e8bd533d2458c5"
+      "bytes": 13502,
+      "sha256": "fd85ff88dde2845ca52cffbe42f8b33420e11770e9b7986a651299037c9e3941"
     },
     "docs/showcase/build_abs_replay.py": {
       "bytes": 9874,
@@ -113,16 +113,16 @@
       "sha256": "29a1c3038c77a838b1dc9bcf5612d4e54a03d171f435c139cc801c5c6d6bdfa5"
     },
     "docs/showcase/dexter.html": {
-      "bytes": 13155,
-      "sha256": "5cb337b50eac41fa7f5531a77be117b087fb4d492218d6d49e0c0bfe00d13fc2"
+      "bytes": 13227,
+      "sha256": "12c3751e704ab5c83eaee869a010fef1a22052805da4e811740de503303d5b78"
     },
     "docs/showcase/downloads/Survival_Strategy_Four_Stories.zip": {
       "bytes": 9359399,
       "sha256": "65f68df49769b19c20ca890a30a2f43e3001501697f585c9b60255e84ebcc489"
     },
     "docs/showcase/examples.html": {
-      "bytes": 2854,
-      "sha256": "035c386152f1161b085722a3d44ccccf2e741c84fed581feb2ef95a69ff629fc"
+      "bytes": 2926,
+      "sha256": "dfebe97bcc30efbcc3616f4f44cdd5607968ccfe87381e4da19b89f1dbd6ed8d"
     },
     "docs/showcase/field-studies.css": {
       "bytes": 8153,
@@ -145,8 +145,8 @@
       "sha256": "3454d49cabc5f82b57b371b1fbed6ddd7659fa25eb526aad6ac44bc07bfeb52d"
     },
     "docs/showcase/fourth-down.html": {
-      "bytes": 15863,
-      "sha256": "21f5a087553b75faed14ae2d1a337c0a09790815aad7a00b4572f6a7f07c12ba"
+      "bytes": 15935,
+      "sha256": "8982622cac187e524c61dbbec83f9814373ec46f832b1797e8570491b408304e"
     },
     "docs/showcase/fourth-down.js": {
       "bytes": 2826,
@@ -161,16 +161,16 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 32614,
-      "sha256": "34b30f541a7831a1e302120fb948e373d3a5bb2619def3e5e84475b42e6a67ed"
+      "bytes": 32686,
+      "sha256": "0797a9d57b6cdeb6f55a99df84d4fec977ed9de7028bf493447fd684baa5f15b"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
       "sha256": "9393701839a036008fbb95c68cadabcd2ed24b09fb3e14e4bc393d958a26516b"
     },
     "docs/showcase/input-guide.html": {
-      "bytes": 9830,
-      "sha256": "4531794ea7c3f24dabbc70a453756c9aac01531180d47675523c96f4eb1eaada"
+      "bytes": 9902,
+      "sha256": "dc583819d43b7c09580559ca84b66ca1d3ec0c7634a7a710e335e49d359a59d9"
     },
     "docs/showcase/input-guide.js": {
       "bytes": 2154,
@@ -181,8 +181,8 @@
       "sha256": "c541828ec426c890ef1c9ec41246b0dfccb6084a4238d208fa74908f9245d4cb"
     },
     "docs/showcase/mortgage-lock.html": {
-      "bytes": 7448,
-      "sha256": "d0ad3379fae5fcc5c55f6988f3550c97a9f886b848e8d6a2beb64e6402320f12"
+      "bytes": 7520,
+      "sha256": "d43681d767c263db9aa782ad8ec5380ab097810dbbd4a163c74d1b7c224f37f6"
     },
     "docs/showcase/mortgage-lock.js": {
       "bytes": 12908,
@@ -201,8 +201,8 @@
       "sha256": "e6e56229244189501319ffc35275e07c82dcb8d330a475aa08e89a1e22d670ff"
     },
     "docs/showcase/politics.html": {
-      "bytes": 12548,
-      "sha256": "807b7fc1122ce0d9533c290a705cb80704e408712a4cbd5a304dc35ce61a3b3f"
+      "bytes": 12620,
+      "sha256": "07c6ec202708dfdb6f2b7ac19a7873feb23183e5eb67daa0ba09e3695012c615"
     },
     "docs/showcase/portable-reference.js": {
       "bytes": 5831,
@@ -225,20 +225,20 @@
       "sha256": "2ed18ce197252fcef98ecb377ae58b5ea54af2d1456ff40cc1ae508b89db6df9"
     },
     "docs/showcase/showcase.css": {
-      "bytes": 22482,
-      "sha256": "a9f89912ebc42a88bb90df2d9c084b3012c55eb214ccf776f004d1b0d3ccea55"
+      "bytes": 22656,
+      "sha256": "c0d84d5c9b44d3b5dc312732d8e6d19b88e22998815586702f40734ff916fec6"
     },
     "docs/showcase/showcase.js": {
       "bytes": 10161,
       "sha256": "043d5a62c0345918c11c6de101b7c73c8a558390b4b47408662e19d546e2ae79"
     },
     "docs/showcase/sports.html": {
-      "bytes": 15919,
-      "sha256": "27517d8f64ff66fec406babf006c83eda126556b48f8050771a55e45e217aa7e"
+      "bytes": 15991,
+      "sha256": "6f11de2b71c7088905c929b7e6a0f6019864e3ff90c27ea61045eb3771c8180a"
     },
     "docs/showcase/television.html": {
-      "bytes": 15183,
-      "sha256": "d90cde07f8561831c8c93ecb9b4201b3992b76515d9a8585dd53bc909811c9ce"
+      "bytes": 15255,
+      "sha256": "26e07b5a4a918299c0592a194b717418eb20148298f0faa090a15f71742fa763"
     },
     "index.html": {
       "bytes": 2121,
@@ -481,8 +481,8 @@
       "sha256": "167960b3f612d005c80f062a6aa85d41fcdb2556f15d68969731ee2f1b46cb3b"
     },
     "labs/fourth_down/page.html.template": {
-      "bytes": 9548,
-      "sha256": "b0c33f9b25040d8076b654e9df4cf905f6160876bbec6c32cf63fa2e25933d06"
+      "bytes": 9620,
+      "sha256": "9cd6c27df87dab45d8aaa99e90c8e96d3fb74724fe8551c59f21accb121bee25"
     },
     "labs/fourth_down/result.json": {
       "bytes": 31428,
@@ -1369,8 +1369,8 @@
       "sha256": "b76f19e38fb394e7ae30a1f5b3ca0874adafe2cf7bf6dc3d229bc8fd6da45206"
     },
     "tools/build_field_studies.py": {
-      "bytes": 18957,
-      "sha256": "e318dcbcd68d0cd7d5c6887b51fbcdae3b2c59c77bd1e63305b2a2a4401304f7"
+      "bytes": 19029,
+      "sha256": "dbc696e428f36df4e7bc052ab001718300ba06f4ffae413c3fdccab3dcffc969"
     },
     "tools/build_field_workbench.py": {
       "bytes": 5558,
