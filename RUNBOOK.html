@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run the Survival Strategy Framework · Andrew R. Goad</title><link rel="stylesheet" href="docs/showcase/reading-guide.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="docs/showcase/index.html">Framework home</a><a href="https://andrew-goad.github.io/">All six portfolios</a></nav></header>
+<main><h1 id="run-the-survival-strategy-framework">Run the Survival Strategy Framework</h1>
+<p>After extracting the kit, open <a href="docs/showcase/index.html">the interactive portfolio</a> in a browser. The opening case gives you two businesses, their balances and their first 30 days of payments. Choose which business you think will pay off by day 60. Reveal their payment histories when you are ready. Continue from the two payoffs to the portfolio result. Then try Pittsburgh’s last challenge, Green Bay’s fourth down or two historical mortgage decisions. The examples and CSV workbench run offline.</p>
+<h2 id="start-here">Start here</h2>
+<p>Download the release ZIP and extract it to a folder you can write to. Open <strong>index.html</strong> from that folder for all four stories and the CSV workbench. A current browser with JavaScript enabled is enough. To run the code, open a terminal in the extracted folder that contains <strong>Run-Showcase.ps1</strong>, <strong>requirements.txt</strong> and <strong>tools/</strong>. These instructions use relative paths from that folder.</p>
+<table>
+<thead>
+<tr class="header">
+<th>What you want to do</th>
+<th>What to install</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Read the stories, use the browser workbench or view its saved examples</td>
+<td>Browser only</td>
+</tr>
+<tr class="even">
+<td>Rebuild a curve in Python or run the included MSBF comparison of merchant payoffs</td>
+<td>Python 3.10 or later, standard library only</td>
+</tr>
+<tr class="odd">
+<td>Compare four forecasts for your own question or refit the retained customer model comparison</td>
+<td>64-bit CPython 3.12 and <a href="requirements-models.txt">requirements-models.txt</a></td>
+</tr>
+<tr class="even">
+<td>Fit the full Cox reports, generate a new retention study or run the test suite</td>
+<td>64-bit CPython 3.12 and <a href="requirements.txt">requirements.txt</a>, which includes the comparison libraries</td>
+</tr>
+<tr class="odd">
+<td>Use the PowerShell launcher</td>
+<td>PowerShell 7 or later alongside the Python installation for your task</td>
+</tr>
+</tbody>
+</table>
+<h3 id="windows-setup">Windows setup</h3>
+<ol type="1">
+<li>Install 64-bit CPython 3.12 with the <a href="https://www.python.org/downloads/windows/">official Python installer or install manager</a>. If using the install manager, run <code>pymanager install 3.12</code>. Open a new terminal and check that <code>py -3.12 --version</code> prints a Python 3.12 version. <a href="https://docs.python.org/3/using/windows.html">Python’s Windows instructions</a></li>
+<li>For the PowerShell launcher, install <a href="https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows">PowerShell 7</a>. On a Windows machine with WinGet, the installation command is <code>winget install --id Microsoft.PowerShell --source winget</code>. Open <strong>PowerShell 7</strong> in the extracted folder. Run <code>$PSVersionTable.PSVersion</code> and check that the major version is at least 7. The Python commands below also work if you do not install this launcher.</li>
+<li>From the extracted folder, run the commands below. The first checks the distributed files. The second creates an isolated Python environment. The third saves the full path to its interpreter, including when the folder name contains spaces.</li>
+</ol>
+<pre class="powershell"><code>py -3.12 tools/verify_package.py .
+py -3.12 -m venv .venv
+$py = (Resolve-Path &#39;./.venv/Scripts/python.exe&#39;).Path
+&amp; $py --version</code></pre>
+<p>Use the same terminal for the examples. In a new terminal, repeat the <strong>$py =</strong> line from the extracted folder. Calling the interpreter by its path also works when environment activation scripts are restricted. Installing the optional libraries needs internet access or a prepared package mirror. The supplied studies and saved exhibits then run locally. These workflows run on a local CPU using the files inside the kit.</p>
+<h3 id="run-your-first-study">Run your first study</h3>
+<p>The bundled device example asks how long a new device runs before its first service interruption.</p>
+<pre class="powershell"><code>./Run-Showcase.ps1 -Lab YourQuestion -Python $py -OutputDirectory ./runs/first-study</code></pre>
+<p>Alternatively, from the same Windows terminal, use <code>&amp; $py tools/run_showcase.py --lab YourQuestion --output-directory ./runs/first-study</code> in place of the launcher command. Each run needs a <strong>new output directory</strong>. If you already ran one command, pick a different name before trying another.</p>
+<p>Open <strong>runs/first-study/curve.svg</strong> to see the estimated share of devices still running over time. <strong>curve.csv</strong> gives the counts behind the curve. <strong>result.json</strong> records 180 devices, 96 observed interruptions and 84 devices last seen operating. The estimated share still operating at day 30 is about 68%.</p>
+<h3 id="linux-and-macos">Linux and macOS</h3>
+<p>From the extracted folder, use a Python 3.12 installation that includes the standard <code>venv</code> module. These commands make a separate environment, verify the kit and run the same device example.</p>
+<pre class="sh"><code>python3.12 -m venv .venv
+./.venv/bin/python tools/verify_package.py .
+./.venv/bin/python tools/run_showcase.py --lab YourQuestion --output-directory ./runs/first-study</code></pre>
+<p>For the fitting examples below, use <code>./.venv/bin/python -m pip install -r requirements-models.txt</code> or <code>requirements.txt</code> as shown in the table. Use the Python command-line options listed below when following a PowerShell example. Each operating system needs its own environment.</p>
+<h3 id="use-your-own-csv">Use your own CSV</h3>
+<p>Give each subject one row with an ID, elapsed time greater than zero and an event flag. Use <strong>1</strong> if you saw the event and <strong>0</strong> if the subject was still waiting the last time you checked. Follow the <a href="labs/your_question/INPUT_GUIDE.md">ticket example</a> if your file has several dated records per subject.</p>
+<p>In <a href="docs/showcase/index.html#apply">the browser workbench</a>, select your file and match its columns. Save <strong>cohort.csv</strong> and <strong>question.json</strong> together in a local working folder. Use their actual paths in place of the sample paths below. Use pseudonymous IDs when sharing examples. Model predictions and some output tables retain subject-level IDs. Choose a new output folder for each run.</p>
+<p>When editing <strong>question.json</strong> by hand, give each property one value. To compare day 5 with day 10, save two question files with one <code>horizon</code> each and run them in separate output folders. If a property is repeated, the runner names it so you can correct the file before it creates results.</p>
+<pre class="powershell"><code>./Run-Showcase.ps1 -Lab YourQuestion -Python $py -Config ./question.json -Data ./cohort.csv -OutputDirectory ./runs/my-study</code></pre>
+<p>The browser starts with 12 devices so you can check the curve by hand. The command-line starter uses 180 simulated devices with measurements taken at entry, enough to try fitting models. To repeat the browser example exactly, use its two downloaded files.</p>
+<h3 id="compare-models-on-your-own-data">Compare models on your own data</h3>
+<p>With the Python 3.12 environment from setup, install the model libraries and check for dependency conflicts. The first comparison uses bundled device data. The second uses your two exported files. The requirements files pin the direct packages to exact versions. Pip resolves their dependencies during installation.</p>
+<pre class="powershell"><code>&amp; $py -m pip install -r requirements-models.txt
+&amp; $py -m pip check
+./Run-Showcase.ps1 -Lab YourQuestion -Python $py -CompareModels -OutputDirectory ./runs/device-comparison
+./Run-Showcase.ps1 -Lab YourQuestion -Python $py -CompareModels -Config ./question.json -Data ./cohort.csv -OutputDirectory ./runs/my-comparison</code></pre>
+<p>The Python equivalent in the same Windows terminal is <code>&amp; $py tools/run_showcase.py --lab YourQuestion --compare-models --config ./question.json --data ./cohort.csv --output-directory ./runs/my-comparison</code>. Open <strong>comparison.html</strong> for the offline report. Each of the four models predicts for the same subjects at the same time point. Check how closely its forecasts match the outcome and how well it identifies people or devices likely to experience the event sooner. The report shows how many subjects were still being followed. <strong>predictions.csv</strong> contains each subject’s ID and forecast. <strong>result.json</strong> contains the results for each test group. <a href="labs/your_question/README.md#compare-models-on-your-own-data">How to read the report</a></p>
+<h3 id="generate-the-native-cox-study-reports">Generate the native Cox study reports</h3>
+<p>For the full Cox model reports, first run <code>&amp; $py -m pip install -r requirements.txt</code> and <code>&amp; $py -m pip check</code>. In your CSV, identify numeric measurements you knew at the start for each subject. Include those columns in the file and list their names under <strong>predictors</strong> in the configuration. Run <code>./Run-Showcase.ps1 -Lab YourQuestion -Python $py -Fit -Config ./question.json -Data ./cohort.csv -OutputDirectory ./runs/my-cox</code>. Each subject needs a comparable starting point. If another outcome can prevent the event entirely, consider a competing-risks model that tracks both outcomes. <a href="labs/your_question/README.md">Custom CSV and fitting guide</a></p>
+<p>See all four methods on the same held-out devices, or use the 250-call customer exercise to explore what happens when a team can help only part of a group. <a href="docs/showcase/index.html#portable-models">Compare the device forecasts</a> · <a href="docs/showcase/index.html#pilot">Choose the contact list</a></p>
+<h3 id="launcher-options">Launcher options</h3>
+<p>Use <code>&amp; $py tools/run_showcase.py --help</code> to list all Python options. Paths with spaces must be quoted. Start with <a href="labs/your_question/INPUT_GUIDE.md">the input guide</a> for event definitions and the <a href="labs/your_question/README.md">modeling guide</a> for how predictors and forecast horizons affect eligibility and interpretation.</p>
+<table>
+<thead>
+<tr class="header">
+<th>PowerShell</th>
+<th>Python CLI</th>
+<th>What to provide</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>-Lab</code></td>
+<td><code>--lab</code></td>
+<td>One of the four names in the experiment table below. Default <strong>YourQuestion</strong>.</td>
+</tr>
+<tr class="even">
+<td><code>-OutputDirectory</code></td>
+<td><code>--output-directory</code></td>
+<td>Required for every run. Choose a folder that does not exist yet.</td>
+</tr>
+<tr class="odd">
+<td><code>-Config</code> and <code>-Data</code></td>
+<td><code>--config</code> and <code>--data</code></td>
+<td><strong>YourQuestion</strong> only. Supply both a question JSON and a one-row-per-subject CSV, or omit both for the bundled data.</td>
+</tr>
+<tr class="even">
+<td><code>-Fit</code></td>
+<td><code>--fit</code></td>
+<td><strong>YourQuestion</strong> only. Run the native Cox reports. Omit both fit switches for a descriptive curve.</td>
+</tr>
+<tr class="odd">
+<td><code>-CompareModels</code></td>
+<td><code>--compare-models</code></td>
+<td><strong>YourQuestion</strong> only. Compare four methods. Choose one fit switch per run.</td>
+</tr>
+<tr class="even">
+<td><code>-Records</code></td>
+<td><code>--records</code></td>
+<td><strong>Retention</strong> only. Number of synthetic records. Default 7,500. Minimum 500. Large values increase time and memory.</td>
+</tr>
+<tr class="odd">
+<td><code>-Seed</code></td>
+<td><code>--seed</code></td>
+<td><strong>Retention</strong> only. Nonnegative integer for cohort generation. Default 42. Keep it fixed to reproduce a cohort.</td>
+</tr>
+<tr class="even">
+<td><code>-Python</code></td>
+<td>Invoke the chosen interpreter</td>
+<td>Path to the Python executable, e.g. <code>$py</code>. The launcher defaults to <code>python</code> on PATH.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="choose-an-experiment">Choose an experiment</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Mode</th>
+<th>Input</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>YourQuestion (default)</td>
+<td>Your CSV and event definition, or the bundled device example</td>
+<td>A curve and a table showing how many subjects were still being followed. <strong>-CompareModels</strong> produces a four-model held-out comparison. <strong>-Fit</strong> runs the native Cox reporting pipeline.</td>
+</tr>
+<tr class="even">
+<td>MSBF</td>
+<td>Six verified data files from Andrew’s public merchant financing simulator (MSBF)</td>
+<td>How many merchants still owed on day 120, payoff times for merchants with matching terms, and two daily payment histories</td>
+</tr>
+<tr class="odd">
+<td>Retention</td>
+<td>A newly generated customer cohort with your choice of size and seed</td>
+<td>Simulated customer histories, personas, Cox risk and scenario scores, support-checked validation, PowerPoint and PDF</td>
+</tr>
+<tr class="even">
+<td>ModelComparison</td>
+<td>The original July customer snapshot, predictors and holdout assignments</td>
+<td>A fresh matched comparison of KM, published and lightly penalized Cox, Weibull AFT and a random survival forest, including customer-level examples and a crossing-risk experiment</td>
+</tr>
+</tbody>
+</table>
+<p>The day-120 merchant balances come from the 25,000-merchant study. The repayment histories come from the separate 750-merchant study labeled Local GUI Take 4. The original retention comparison retains its published fold assignments. The corrected live engine creates a stable ID-based assignment for a new input, so use the comparison command when reproducing the original model experiment.</p>
+<h2 id="replay-the-football-forecast">Replay the football forecast</h2>
+<p>The NFL study includes each eligible decision and its later-possession outcomes. Install <strong>requirements-models.txt</strong> and run the following from the kit root. The script refits on 2015–19 seasons and scores 2020–25, keeping every game in one split. Use a new output directory. Compare the row-level predictions and results with the <a href="labs/fourth_down/README.md">source data and reported metrics</a>.</p>
+<pre class="powershell"><code>&amp; $py labs/fourth_down/forecast.py --output ./runs/fourth-down</code></pre>
+<p>The MLB replay starts with Pittsburgh’s last challenge. Use the case and forecasts offline. For a season refit, the data guide shows how to obtain the source files, rebuild the two ledgers in a local research folder, and test the forecasts on later games. <a href="docs/showcase/abs-replay.html">Play the decision</a> · <a href="labs/abs_challenges/forecast_study/README.md">Study methods</a> · <a href="labs/abs_challenges/forecast_study/DATA_ACCESS.md">Get the data and rebuild</a></p>
+<h2 id="replay-the-mortgage-lock">Replay the mortgage lock</h2>
+<p>Start with a $350,000 mortgage and a four-week closing deadline. Decide whether to lock on September 5, 2024, then make a fresh choice on September 19. Switch to a one-release deadline and check what changed. The figures use the published national average for a 30-year fixed mortgage. Monthly dollars represent principal and interest. <a href="docs/showcase/mortgage-lock.html">Try the historical replay</a> · <a href="labs/mortgage_lock/README.md">Check the observations and calculations</a></p>
+<h2 id="replay-a-public-field-study">Replay a public field study</h2>
+<p>Each public study defines who or what can experience its event. The guides give the data sources, dates, commands and rules for counting outcomes.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Input</th>
+<th>Reader exercise</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Paired two-year and ten-year U.S. Treasury yields</td>
+<td>Rebuild inversion episodes and compare a 2023 cutoff with the later snapshot. A day with no publication contributes zero quote intervals. <a href="labs/treasury/README.md">Treasury replay commands</a></td>
+</tr>
+<tr class="even">
+<td>Formal Supreme Court nominations submitted from 1981 through 2022</td>
+<td>Follow pending nominations to a recorded disposition, then inspect an earlier cutoff when the final outcome was unknown. <a href="labs/politics/README.md">Senate study</a></td>
+</tr>
+<tr class="odd">
+<td>NFL Thanksgiving scoring records</td>
+<td>Use game-clock time since kickoff. Compare the end-of-first-quarter snapshot with the full-game first-score record. <a href="labs/sports/README.md">Football study</a></td>
+</tr>
+<tr class="even">
+<td>World Series linescores from 2015 through 2026</td>
+<td>Identify the first scoring half-inning and replay a five-inning cutoff. <a href="labs/baseball/README.md">Baseball study</a></td>
+</tr>
+</tbody>
+</table>
+<p>To see the Treasury market as it looked in 2023, rebuild the episodes and open the bundled 2023 data with the same command that reads your own CSV.</p>
+<pre class="powershell"><code>&amp; $py labs/treasury/build_study.py --output ./runs/treasury-rebuild
+./Run-Showcase.ps1 -Lab YourQuestion -Python $py -Config ./labs/treasury/question_2023.json -Data ./labs/treasury/episodes_2023.csv -OutputDirectory ./runs/treasury-2023</code></pre>
+<p>Twenty-five completed Treasury spells belong to one historical market series. Repeated market regimes, political eras and games involving the same teams deserve attention when designing a forecast. These exhibits support descriptive questions about recorded waits.</p>
+<h2 id="replay-a-television-study">Replay a television study</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Clock and exercise</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Grey’s Anatomy</strong> U.S. broadcast dates</td>
+<td>One row per season break, measured in calendar days from an ABC regular-season finale to the following regular-season premiere. Rebuild the September 30, 2023 snapshot and the March 14, 2024 reveal for the same 19 breaks. <a href="labs/television/README.md">Source and replay instructions</a></td>
+</tr>
+<tr class="even">
+<td><strong>Dexter</strong> original-series narrative (<em>data contain spoilers</em>)</td>
+<td>One row per eligible pilot regular alive in the present-day story. Count numbered episodes through first confirmed in-story death, or through the last verified event-free observation at the chosen cutoff. Use the study’s two cutoff files to reproduce the change in available evidence. <a href="labs/dexter/README.md">Source definitions and replay instructions</a></td>
+</tr>
+</tbody>
+</table>
+<p>Air dates describe publication in the real world. The episode-level study describes observations within a scripted story. Both use the same first-event CSV format. Repeated production seasons and characters from a shared script make these descriptive teaching examples.</p>
+<h2 id="reproduce-the-financing-application">Reproduce the financing application</h2>
+<p>From PowerShell 7 in the extracted folder, using the interpreter selected during setup, run</p>
+<pre class="powershell"><code>./Run-Showcase.ps1 -Lab MSBF -Python $py -OutputDirectory ./runs/payoff</code></pre>
+<p>For the Linux or macOS environment described above, the equivalent command is</p>
+<pre class="shell"><code>./.venv/bin/python tools/run_showcase.py --lab MSBF --output-directory ./runs/payoff</code></pre>
+<p>Open <strong>reference-result.json</strong> for the calculated balances, counts and payoff dates. <strong>msbf-data.js</strong> supplies the same results to the offline viewer. Use a new output folder for each run. The script checks that the source files match the published copies. <a href="labs/msbf/README.md">Source fields and definitions</a></p>
+<h2 id="refit-the-retention-models">Refit the retention models</h2>
+<p>Use the Python environment from setup. Install the full reporting stack for both commands below.</p>
+<pre class="powershell"><code>&amp; $py -m pip install -r requirements.txt
+&amp; $py -m pip check
+./Run-Showcase.ps1 -Lab ModelComparison -Python $py -OutputDirectory ./runs/matched-models
+./Run-Showcase.ps1 -Lab Retention -Python $py -Records 7500 -Seed 42 -OutputDirectory ./runs/new-retention</code></pre>
+<p>On Linux or macOS, create the environment with <strong>python3.12 -m venv .venv</strong> and use <strong>./.venv/bin/python</strong> as the interpreter. Call <strong>tools/run_showcase.py</strong> directly with <strong>--lab</strong>, <strong>--output-directory</strong>, and optionally <strong>--records</strong> and <strong>--seed</strong> for the Retention mode. For a shorter first run, use <code>-Records 500</code> and a new output folder. For a repeatable experiment, keep the seed, cohort, settings, and environment with the results.</p>
+<p><strong>ModelComparison</strong> writes <strong>reference-result.json</strong>, <strong>reference-result.js</strong> and <strong>run-evidence.json</strong>. Compare per-horizon probability error and event capture in the fixed outreach list. <strong>Retention</strong> writes a time-stamped study directory with a run receipt, tables, figures, workbook-style CSVs, executive deck, technical PDF and manifest. A supported horizon can still have a review finding. Consult both the run status and horizon-level evidence.</p>
+<h2 id="use-a-notebook">Use a notebook</h2>
+<p>For the notebook route, install the full reporting stack first. Install <a href="https://jupyter.org/install">JupyterLab</a> in that environment using <code>&amp; $py -m pip install jupyterlab</code>. Run <code>&amp; $py -m jupyterlab notebooks/retention_lab.ipynb</code> from the kit root. Alternatively, upload <a href="notebooks/retention_lab.ipynb">retention_lab.ipynb</a> to Google Colab with the bundled teaching data. In Colab the first cell can accept the same candidate ZIP you downloaded. The default path reads the retained study and charts the archived held-out comparison. The final cell can refit all five model specifications when you enable it. The original model inputs are included. The notebook distinguishes the saved model evidence from a fresh fit.</p>
+<h2 id="verify-the-package-or-a-new-run">Verify the package or a new run</h2>
+<pre class="powershell"><code>&amp; $py tools/verify_package.py .
+&amp; $py -m unittest discover -s tests -p &#39;test_*.py&#39;</code></pre>
+<p>The package verifier checks files against <strong>PACKAGE_MANIFEST.json</strong>. Use it on a clean extraction. It checks the distributed files and reports any missing or altered bytes. Generated run folders are independent of the sealed file list. Obtain the ZIP SHA-256 from the accompanying review brief when checking the transferred package itself. A fresh native run has a separate verifier:</p>
+<pre class="powershell"><code>$manifest = Get-ChildItem ./runs/new-retention -File -Recurse -Filter artifact_manifest.json | Select-Object -First 1
+&amp; $py src/verify_run.py $manifest.DirectoryName</code></pre>
+<p>Use a separate output folder for each experiment and keep the comparator population and reporting cutoff fixed when interpreting a change. Synthetic scenario differences describe what the configured simulator does. Estimating effects of real interventions requires assignment and outcome data.</p>
+<h2 id="forecast-payoff-using-a-servicing-study">Forecast payoff using a servicing study</h2>
+<p>The day-30 forecast uses only advances that still had a balance after the first month. Two bundled reports give the results for the test portfolios. To fit the forecast again, supply daily payment records from compatible studies or the original private files. The <a href="labs/msbf_forecast/README.md">forecast guide</a> gives the fields and commands. To run the merchant example using only files in the kit, use the <strong>MSBF</strong> command above.</p>
+<h2 id="if-a-command-stops">If a command stops</h2>
+<table>
+<thead>
+<tr class="header">
+<th>What you see</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cannot find a script, CSV, interpreter or requirements file</td>
+<td>In PowerShell, run <code>Get-Location</code> and <code>Get-ChildItem</code>. The root contains <strong>Run-Showcase.ps1</strong>. Check your <strong>$py</strong> path and quote any file paths with spaces.</td>
+</tr>
+<tr class="even">
+<td>PowerShell reports the launcher is blocked</td>
+<td>Invoke the equivalent Python CLI directly with <code>&amp; $py tools/run_showcase.py</code> and the Python options in the launcher table.</td>
+</tr>
+<tr class="odd">
+<td>Pip reports a missing package or no matching distribution</td>
+<td>Check the interpreter with <code>&amp; $py --version</code>. Use 64-bit CPython 3.12 for fitting. Install the requirements for your selected mode through that same interpreter and run <code>&amp; $py -m pip check</code>.</td>
+</tr>
+<tr class="even">
+<td>Output directory already exists</td>
+<td>Choose a new directory. Keep the earlier study for comparison.</td>
+</tr>
+<tr class="odd">
+<td>The custom study rejects a row or forecast horizon</td>
+<td>Check for duplicated IDs, missing or non-positive elapsed times, and event values outside 0/1. For fitted studies, confirm the predictor values were observable at entry and inspect follow-up support at your chosen time. The validation message identifies the next check.</td>
+</tr>
+</tbody>
+</table>
+<p>For a reproducible fit, save the input files, settings, Python version and resolved environment beside the generated output. For example, after a successful run use <code>&amp; $py -m pip freeze | Set-Content ./runs/first-study/environment.txt</code> to record installed versions. Work with private data locally. Share only outputs you intend others to see.</p>
+<h2 id="prepare-the-github-pages-edition">Prepare the GitHub Pages edition</h2>
+<p>Follow <a href="release/PUBLISH.md">the publication procedure</a> for the repository, page deployment, release asset and checks after publication.</p>
+<p>The extracted ZIP is the offline edition. Its README opens the local page. For the repository front page, use <a href="release/README.github.md">the Pages-ready README</a> as the root README in the publication checkout. Its first link targets the interactive case on Andrew’s project site. The ZIP keeps its own relative links.</p>
+<p>From the extracted kit, stage the web files in a new folder. Supply the SHA-256 from the publication receipt that accompanied the approved archive.</p>
+<pre class="powershell"><code>$approvedHash = Read-Host &#39;SHA-256 from the publication receipt&#39;
+&amp; $py tools/stage_pages.py --archive ../Survival_Strategy_Four_Stories.zip --sha256 $approvedHash --output ../pages-ready</code></pre>
+<p>The command verifies the archive and its file list, stages the project tree at its original paths, and places the approved ZIP under the homepage’s download button. Publish the contents of <strong>pages-ready</strong> as the Pages artifact at the project root; the homepage loads its payment records and model results from <strong>labs/</strong>. The same ZIP works from the private preview. The download button appears on a web server that supplies the archive. Opening a file locally or serving the extracted kit alone keeps the study and its run guide available offline.</p>
+<p>After publication, follow the first link in the rendered repository README, try both businesses, follow the portfolio result to the three public-data decisions and fetch the kit. Compare the downloaded archive to the same approved SHA-256, then extract it and open the homepage offline.</p>
+</main><footer><a href="RUNBOOK.md" download>Download the Markdown guide</a></footer></body></html>
