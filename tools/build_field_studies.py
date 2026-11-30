@@ -187,7 +187,7 @@ def render(slug, exhibit, horizon, unit=None, reader_title=None):
 <body class="field-study fs-{slug}" id="top">
 <a class="skip" href="#study">Skip to the study</a>
 <header class="portfolio-bar"><div class="portfolio-row">
-<a class="portfolio-brand" href="index.html"><span class="portfolio-monogram" aria-hidden="true">AG</span>Andrew R. Goad<span class="portfolio-project">Survival Strategy Framework</span></a>
+<span class="portfolio-identity"><a class="portfolio-brand" href="https://andrew-goad.github.io/"><span class="portfolio-monogram" aria-hidden="true">AG</span>Andrew R. Goad</a><a class="portfolio-project" href="index.html">Survival Strategy Framework</a></span>
 <details class="portfolio-contents" id="fs-menu"><summary>Contents</summary><nav aria-label="Study contents">
 <a href="#study">Study question</a><a href="#curve">Explore the chart</a><a href="#case">Worked case</a><a href="#method">Study design</a>
 <a href="#run">Run the study</a><a href="examples.html">More examples</a><a href="index.html#opening">Framework overview</a>
