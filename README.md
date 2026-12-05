@@ -1,12 +1,24 @@
 # Survival Strategy Framework
 
-Define an event, a time unit and a deadline for your own data. This Python framework uses the time observed for each subject, including cases still open at the cutoff. Estimate the share still waiting, compare forecasts on held-out cases, and see how a forecast changes a decision. [Prepare your own study](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/input-guide.html).
+## Forecast time to payoff, failure or churn.
 
-Two simulated businesses repay a share of their daily sales. On day 30, they each owe about **$4,440**. One has paid **$292 a day** and the other **$73**. Which will finish paying in the next month?
+Estimate the chance of an event by a chosen deadline while retaining subjects whose outcomes are still unobserved. Compare forecasts on held-out cases, inspect calibration, and reproduce the complete device study in Python.
 
-[Make your forecast, then see what happened](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/index.html#day30) · [All six portfolios](https://andrew-goad.github.io/)
+[Prepare your own study](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/input-guide.html).
 
-After the reveal, check whether you would use the same clue to plan for 3,157 repayment histories from the [merchant financing study](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#25000/outcomes).
+The retained day-30 model with the smallest individual probability error forecast about **1,872 payoffs** across **3,157 held-out financing paths**. Only **1,576** paid off by day 60. Its **0.0733 Brier score** was better than the training baseline’s **0.2500**, but the aggregate forecast overstated payoff by about **296**. This project asks which definition, validation design and calibration evidence makes a forecast useful for a decision.
+
+[Inspect the model judgment](docs/showcase/index.html#model-judgment) · [All six portfolios and the full career story](https://andrew-goad.github.io/)
+
+The two merchants with day-30 balances 42 cents apart remain a supporting example: inspect their measurements before revealing later outcomes. [Open the paired case](docs/showcase/index.html#day30). The portfolio study extends that clue into a held-out prediction problem, separate from the [merchant financing simulator’s](https://andrew-goad.github.io/merchant-sales-based-financing-strategy-simulator/#25000/outcomes) underwriting and pricing decisions.
+
+## Inspect the method and reproduce the complete example
+
+This independent portfolio project presents Andrew’s data-science work alongside the OCC experience described in his [full career story](https://andrew-goad.github.io/). It is separate from his OCC employment.
+
+[One-minute model judgment](docs/showcase/index.html#model-judgment) · [Five-minute validation inspection](docs/showcase/methods.html#merchant-study) · [Methods and complete reproduction](docs/showcase/methods.html#reproduce)
+
+The bundled **180-device study** includes its inputs, event/censoring contract, Python curve calculation, four-model fitting procedure, pinned dependencies and held-out reference results. Start with the [methods guide](docs/showcase/methods.html) to see how the risk set, leakage checks, censoring weights and calibration affect interpretation. The historical 25,000-application day-30 model results remain separately identified: refitting those requires private daily ledgers that are not in this repository.
 
 ## Make three more decisions
 
@@ -28,7 +40,7 @@ For a larger example, compare four forecasts for 180 simulated devices. Each met
 
 ## Review the evidence
 
-[Business requirements](BUSINESS_REQUIREMENTS.md) · [Validation record](VALIDATION.md) · [Change log](CHANGELOG.md) · [Files and study guides](PROJECT_ARTIFACT_MAP.md) · [Development history](docs/AI_COLLABORATION.md)
+[Business requirements](BUSINESS_REQUIREMENTS.md) · [Validation record](VALIDATION.md) · [Change log](CHANGELOG.md) · [Files and study guides](PROJECT_ARTIFACT_MAP.md) · [Selected AI collaboration excerpts](docs/AI_COLLABORATION.md) · [Public disclosure scope](PUBLIC_DISCLOSURE_POLICY.md)
 
 ## License and data sources
 

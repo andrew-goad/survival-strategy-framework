@@ -5,6 +5,7 @@ from html import escape
 import json
 from math import ceil, floor, isfinite, log10
 from pathlib import Path
+from portfolio_shell import apply_shell
 from urllib.parse import urlsplit
 
 if __package__:
@@ -272,7 +273,7 @@ def build(slug):
     exhibit = json.loads((lab / "exhibit.json").read_text(encoding="utf-8"))
     contract = json.loads((lab / "question.json").read_text(encoding="utf-8"))
     output = DEST / f"{slug}.html"
-    output.write_text(render(slug, exhibit, contract["horizon"], contract["unit"], reader_title=PAGES[slug]["question"]), encoding="utf-8")
+    output.write_text(apply_shell(render(slug, exhibit, contract["horizon"], contract["unit"], reader_title=PAGES[slug]["question"]), f"docs/showcase/{slug}.html"), encoding="utf-8")
     return output
 
 

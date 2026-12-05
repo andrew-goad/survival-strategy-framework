@@ -1,6 +1,6 @@
 # Run the Survival Strategy Framework
 
-After extracting the kit, open [the interactive portfolio](docs/showcase/index.html) in a browser. The opening case gives you two businesses, their balances and their first 30 days of payments. Choose which business you think will pay off by day 60. Reveal their payment histories when you are ready. Continue from the two payoffs to the portfolio result. Then try Pittsburgh’s last challenge, Green Bay’s fourth down or two historical mortgage decisions. The examples and CSV workbench run offline.
+After extracting the kit, open [the interactive portfolio](docs/showcase/index.html) in a browser. Start with the framework’s purpose: forecast an event by a chosen deadline while retaining incomplete observations. Inspect the [held-out forecast and calibration evidence](docs/showcase/index.html#model-judgment), then [reproduce the complete 180-device study](docs/showcase/methods.html#reproduce). The two-business case remains a supporting example: make a forecast from day-30 measurements before revealing later outcomes. You can also try Pittsburgh’s last challenge, Green Bay’s fourth down or two historical mortgage decisions. The examples and CSV workbench run offline.
 
 ## Start here
 

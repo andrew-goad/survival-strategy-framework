@@ -1,6 +1,7 @@
 """Refresh the two offline HTML reading guides from their canonical Markdown with Pandoc."""
 import os
 from pathlib import Path
+from portfolio_shell import apply_shell
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,6 +27,6 @@ def render():
 <body><header><nav aria-label="Study navigation"><a href="{rel(back)}">{label}</a><a href="https://andrew-goad.github.io/">All six portfolios</a></nav></header>
 <main>{body}</main><footer><a href="{source.name}" download>Download the Markdown guide</a></footer></body></html>
 '''
-        source.with_suffix(".html").write_text(page, encoding="utf-8")
+        source.with_suffix(".html").write_text(apply_shell(page, source.with_suffix(".html").relative_to(ROOT).as_posix()), encoding="utf-8")
 if __name__ == "__main__":
     render()
