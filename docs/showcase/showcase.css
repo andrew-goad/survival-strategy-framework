@@ -270,3 +270,6 @@ caption { text-align:left; font-weight: 720; margin-bottom: .4rem; }
 .treasury-horizon-row strong {text-align:right;font-variant-numeric:tabular-nums;}
 .treasury-horizon-row small {grid-column:1/-1;color:var(--muted);}
 .treasury-finding {padding:.85rem 1rem;max-width:80ch;border-left:3px solid var(--teal);background:#e4eeeb;color:var(--ink);line-height:1.55;}
+
+/* Shared-shell Contents uses text +/−; clear the legacy drawn-arrow geometry. */
+.portfolio-shell .portfolio-contents summary::after { width: auto; height: auto; border: 0; transform: none; }

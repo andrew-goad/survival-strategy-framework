@@ -32,3 +32,7 @@ git add PACKAGE_MANIFEST.json
 ```
 
 After building a new operator, record its digest in the source manifest’s `operator_sha256` field. This field is external to the operator ZIP. The source check runs for pushes and pull requests targeting main.
+
+## Publish reading-guide changes between releases
+
+The public runbook and Pittsburgh data guide also have HTML editions that work from a local checkout. After editing either Markdown source, run `python tools/render_reading_guides.py` with Pandoc installed and review both HTML files. A guide-only update to Pages copies the current `RUNBOOK.html`, `labs/abs_challenges/forecast_study/DATA_ACCESS.html`, `docs/showcase/reading-guide.css` and the two linking showcase HTML pages to the same paths on the Pages branch. Include the Markdown sources if they changed, refresh the Pages file inventory, and check the links and existing hosted operator checksum. Released downloads continue to reproduce from their tags.

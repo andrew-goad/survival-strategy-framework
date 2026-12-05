@@ -2,6 +2,8 @@
 
 | Reader question | Start here |
 | --- | --- |
+| Can I inspect the event definition, validation design and reproduce a complete example? | [Readable methods and reproduction guide](docs/showcase/methods.html) · [Bundled 180-device input](labs/your_question/equipment.csv) · [Study contract](labs/your_question/question.json) |
+| Can I recompute the reported device scores from held-out rows without fitting models? | [All 180 predictions](labs/your_question/example-results/predictions.csv) · [Standard-library score replay](tools/reconcile_device_predictions.py) · [Interpret the rows](docs/showcase/methods.html#row-evidence) |
 | Two businesses each owe about $4,440. Who pays off sooner? | [Make your pick](docs/showcase/index.html#day30) · [Check the payment records and selection rule](labs/msbf_forecast/two_merchants/README.md) |
 | Which payoff forecast should a portfolio manager adopt at day 30? | [Forecast design, holdout limits and two receipts](labs/msbf_forecast/README.md) |
 | Which customers should fill the 250-slot onboarding pilot? | [Retention methods and target groups](labs/retention/README.md) |
