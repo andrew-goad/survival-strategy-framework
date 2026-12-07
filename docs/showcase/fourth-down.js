@@ -39,7 +39,4 @@
     $("reveal").setAttribute("aria-expanded", String(show));
     $("reveal").textContent = show ? "Hide the actual game" : "Reveal the actual game";
   });
-  const menu = $("menu");
-  menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => { menu.open = false; }));
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
 })();

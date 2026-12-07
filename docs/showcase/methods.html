@@ -4,11 +4,117 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Methods and reproduction · Survival Strategy Framework · Andrew R. Goad</title>
 <meta name="description" content="Run a complete time-to-event study with 180 bundled synthetic devices. Inspect event definitions, right censoring, held-out validation, calibration and the original Python implementations.">
+<script id="methods-history-position">
+/* Only this Methods document owns restoration. Each history entry keeps its own
+   reading position; an unchanged fragment must not erase an intentional scroll. */
+(() => {
+  'use strict';
+  if (!('scrollRestoration' in history)) return;
+  const field = 'survivalMethodsPosition', cacheKey = 'survival-methods-positions:v1';
+  const cacheLimit = 64, previousMode = history.scrollRestoration;
+  let enabled = true, ready = false, active = null, pending = null;
+  const point = p => p && Number.isFinite(p.x) && Number.isFinite(p.y) && p.y >= 0;
+  const valid = entry => entry && entry.version === 1 && typeof entry.id === 'string' &&
+    entry.id.length > 0 && entry.href === location.href;
+  function nativeFallback() {
+    enabled = false; ready = false;
+    if (pending !== null) clearTimeout(pending);
+    pending = null;
+    try { history.scrollRestoration = previousMode; } catch {}
+  }
+  function cache() {
+    const value = JSON.parse(sessionStorage.getItem(cacheKey) || '[]');
+    return (Array.isArray(value) ? value : []).filter(entry => entry &&
+      typeof entry.id === 'string' && typeof entry.href === 'string' && point(entry.position)).slice(-cacheLimit);
+  }
+  function storeCache(entry) {
+    const entries = cache().filter(item => item.id !== entry.id);
+    entries.push({id:entry.id, href:entry.href, position:entry.position});
+    sessionStorage.setItem(cacheKey, JSON.stringify(entries.slice(-cacheLimit)));
+  }
+  function storeEntry(entry) {
+    history.replaceState({...history.state, [field]:entry}, '', location.href);
+  }
+  function currentEntry() {
+    const entry = history.state?.[field];
+    if (valid(entry)) return {...entry};
+    const id = window.crypto?.randomUUID?.() || Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
+    const fresh = {version:1, id, href:location.href, position:null};
+    storeEntry(fresh);
+    return fresh;
+  }
+  function isActive(entry) {
+    const current = history.state?.[field];
+    return valid(current) && current.id === entry?.id && current.href === entry.href;
+  }
+  function remember(flush) {
+    if (!enabled || !ready || !isActive(active)) return;
+    try {
+      active = {...active, position:{x:window.scrollX, y:window.scrollY}};
+      if (!point(active.position)) return;
+      // Cache by entry ID on every scroll, without a history-write rate limit.
+      // A rapid same-document Back can otherwise outrun a debounced save.
+      storeCache(active);
+      if (flush) storeEntry(active);
+    } catch { nativeFallback(); }
+  }
+  function restore() {
+    if (!enabled) { nativeFallback(); return; }
+    if (pending !== null) clearTimeout(pending);
+    ready = false;
+    try {
+      history.scrollRestoration = 'manual';
+      active = currentEntry();
+      const expected = active;
+      // pageshow/popstate precede the browser's persisted-state restoration.
+      // One later task lets that event sequence and the existing view code finish.
+      pending = setTimeout(() => {
+        pending = null;
+        if (!enabled || !isActive(expected)) return;
+        try {
+          const retained = cache().find(entry => entry.id === expected.id && entry.href === expected.href);
+          const position = retained?.position || expected.position;
+          if (point(position)) {
+            window.scrollTo({left:position.x, top:position.y, behavior:'instant'});
+          } else if (location.hash) {
+            let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch {}
+            const target = id && document.getElementById(id);
+            if (target) target.scrollIntoView({block:'start', behavior:'instant'});
+          }
+          // With no retained point and no valid fragment, leave native arrival alone.
+          ready = true;
+          remember(true);
+        } catch { nativeFallback(); }
+      }, 0);
+    } catch { nativeFallback(); }
+  }
+  try {
+    // Storage can be blocked. In that case leave native restoration in charge.
+    sessionStorage.setItem(cacheKey, JSON.stringify(cache()));
+    history.scrollRestoration = 'manual';
+    active = currentEntry();
+  } catch { nativeFallback(); return; }
+  window.addEventListener('scroll', () => remember(false), {passive:true});
+  document.addEventListener('click', event => {
+    if (event.target.closest?.('a[href]')) remember(true);
+  }, true);
+  window.addEventListener('pagehide', () => {
+    remember(true);
+    if (pending !== null) clearTimeout(pending);
+    pending = null; ready = false;
+    // A different document keeps its own native restoration policy.
+    try { history.scrollRestoration = previousMode; } catch {}
+  });
+  window.addEventListener('pageshow', restore);
+  window.addEventListener('popstate', restore);
+  window.addEventListener('hashchange', restore);
+})();
+</script>
 <link rel="stylesheet" href="showcase.css"><link rel="stylesheet" href="experience.css">
-<link rel="stylesheet" href="portfolio-shell.css"></head>
+<link rel="stylesheet" href="portfolio-shell.css"><link rel="stylesheet" href="elevation.css"><script src="elevation.js" defer></script></head>
 <body class="method-page portfolio-experience" id="top">
 <a class="skip" href="#method-main">Skip to the methods</a>
-<header class="portfolio-shell"><div class="portfolio-shell-inner"><div class="portfolio-shell-row"><a class="portfolio-home" href="https://andrew-goad.github.io/">Andrew R. Goad</a><a class="portfolio-title" href="index.html">Survival Strategy Framework</a><details class="portfolio-contents" id="portfolio-extra-menu"><summary>Contents</summary><nav aria-label="Page contents"><a class="button secondary" href="index.html#day30">Return to the two businesses</a><a href="#study-contract">Define the study</a><a href="#validation">Inspect the validation</a><a href="#row-evidence">Trace the held-out rows</a><a href="#reproduce">Run the example</a><a href="#merchant-study">Merchant forecast evidence</a><a href="#limits">Assumptions and next steps</a></nav></details><div class="portfolio-shell-extra"><a class="button secondary" href="index.html#day30">Return to the two businesses</a></div></div><nav class="portfolio-tabs" aria-label="Project"><a href="index.html">Overview</a><a href="index.html#model-judgment" aria-label="Evidence explorer"><span class="portfolio-tab-full">Evidence explorer</span><span class="portfolio-tab-short" aria-hidden="true">Evidence</span></a><a href="methods.html#study-contract" aria-current="page" aria-label="Methods &amp; parameters"><span class="portfolio-tab-full">Methods &amp; parameters</span><span class="portfolio-tab-short" aria-hidden="true">Methods</span></a><a href="methods.html#reproduce">Run your own</a><a href="methods.html#limits" aria-label="Assumptions &amp; next steps"><span class="portfolio-tab-full">Assumptions &amp; next steps</span><span class="portfolio-tab-short" aria-hidden="true">Assumptions</span></a></nav></div></header>
+<header class="portfolio-shell"><div class="portfolio-shell-inner"><div class="portfolio-shell-row"><a class="portfolio-home" href="https://andrew-goad.github.io/">Andrew R. Goad</a><a class="portfolio-title" href="index.html">Survival Strategy Framework</a><details class="portfolio-contents" id="portfolio-extra-menu"><summary>Applications</summary><nav aria-label="Other Survival applications"><a href="abs-replay.html">A baseball challenge</a><a href="fourth-down.html">A fourth-down decision</a><a href="mortgage-lock.html">A mortgage-rate lock</a><a href="index.html#pilot">A customer contact list</a><a href="index.html#treasury">Treasury yield spells</a><a href="examples.html">Other teaching examples</a></nav></details></div><nav class="portfolio-tabs" aria-label="Project"><a href="index.html">Overview</a><a href="index.html#model-judgment">Evidence</a><a href="methods.html" aria-current="page">Methods</a><a href="index.html#run">Use &amp; downloads</a></nav></div></header>
 <main id="method-main">
 <section class="method-hero"><div class="method-wrap"><p class="eyebrow">Data science · Inspect, reproduce, adapt</p><h1>From incomplete records to a forecast you can check.</h1><p class="method-deck">A device was still working when observation stopped. Its final lifetime is unknown, but the time it survived still belongs in the analysis. Follow that distinction through the event definition, survival curve, four forecast models and held-out results.</p><p class="experience-context">This is Andrew’s independent portfolio work. His OCC employment and broader professional research experience are described separately in the <a href="https://andrew-goad.github.io/">full career story</a>.</p><nav class="method-nav" aria-label="Methods and reproduction"><a href="#study-contract">Define the study</a><a href="#validation">Inspect the validation</a><a href="#reproduce">Run the included example</a><a href="#merchant-study">Read the merchant evidence</a><a href="#source">Explore the source</a></nav></div></section>
 
@@ -60,7 +166,7 @@ python tools/run_showcase.py --lab YourQuestion --compare-models --config labs/y
 <div class="method-source-links"><a href="index.html#apply">Open the CSV workbench</a><a href="input-guide.html">Prepare your own inputs</a><a href="../../Run-Showcase.ps1" download>PowerShell launcher</a><a href="../../docs/PARAMETERS.md">Parameter reference</a></div></div>
 </div></section>
 
-<section class="method-section" id="merchant-study"><div class="method-wrap"><p class="eyebrow">04 · Apply the method to a different decision</p><h2>The two businesses are the entrance to a larger test.</h2><p>On day 30, the restaurant owed <strong>$4,438.61</strong> and the construction firm <strong>$4,438.19</strong>. Average daily remittances were <strong>$292.38</strong> and <strong>$73.32</strong>, including zero-payment days. The pair was selected using day-30 balance and payment pace. Their later payoff dates belong to the outcome record, beyond what the reader knew at the forecast time.</p><p><a href="index.html#day30">Choose a business before revealing its outcome</a>. The retained <a href="../../labs/msbf_forecast/two_merchants/cases.json">case receipt</a> and <a href="../../labs/msbf_forecast/two_merchants/README.md">selection rule</a> let an analyst inspect those records directly.</p>
+<section class="method-section" id="merchant-study"><div class="method-wrap"><p class="eyebrow">04 · Apply the method to a different decision</p><h2>The merchant forecast has its own observation contract.</h2><p>On day 30, the restaurant owed <strong>$4,438.61</strong> and the construction firm <strong>$4,438.19</strong>. Average daily remittances were <strong>$292.38</strong> and <strong>$73.32</strong>, including zero-payment days. The pair was selected using day-30 balance and payment pace. Their later payoff dates belong to the outcome record, beyond what the reader knew at the forecast time.</p><p><a href="index.html#model-judgment">Choose a business before revealing its outcome</a>. The retained <a href="../../labs/msbf_forecast/two_merchants/cases.json">case receipt</a> and <a href="../../labs/msbf_forecast/two_merchants/README.md">selection rule</a> let an analyst inspect those records directly.</p>
 <h3>Define the merchant forecast separately.</h3><p>This is a <strong>day-30 landmark study</strong>: only financing paths still open at day 30 enter the forecast. Features use the first 30 days. The event is the first zero contractual receivable after that landmark; a positive balance at the day-120 end of follow-up is right-censored. At the day-60 and day-90 horizons, the retained study has complete yes/no payoff labels. A higher payoff probability has the opposite business meaning to a higher interruption probability in the device example.</p>
 <p>The 25,000-application holdout contains <strong>3,157 open financing paths across 2,464 merchants</strong>. Some merchants appear in both sales scenarios, so the paths are not 3,157 independent merchants. Training came from a separate 750-application simulation. Merchant identities do not overlap across studies; both studies come from the same simulator family and overlapping simulated calendar.</p>
 <div class="table-wrap" role="region" aria-label="Retained merchant forecasts" tabindex="0"><table><caption>Retained holdout · Payoff by day 60, conditional on still owing at day 30</caption><thead><tr><th scope="col">Forecast</th><th scope="col" class="numeric">Mean payoff chance</th><th scope="col" class="numeric">Brier score ↓</th></tr></thead><tbody><tr><th scope="row">Training Kaplan–Meier</th><td class="numeric">50.0%</td><td class="numeric">0.2500</td></tr><tr><th scope="row">Pace Cox</th><td class="numeric">60.5%</td><td class="numeric">0.1211</td></tr><tr><th scope="row">Calibrated payment pace</th><td class="numeric">59.3%</td><td class="numeric">0.0733</td></tr><tr><th scope="row">Expanded Cox</th><td class="numeric">57.9%</td><td class="numeric">0.0881</td></tr><tr><th scope="row">Recorded payoffs</th><td class="numeric">49.9% · 1,576/3,157</td><td class="numeric">—</td></tr></tbody></table></div>

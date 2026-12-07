@@ -2,16 +2,6 @@
 (() => {
   "use strict";
   const get = id => document.getElementById(id);
-  const menu = get("mortgage-menu");
-  menu.addEventListener("click", event => {
-    if (event.target.closest("a")) menu.open = false;
-  });
-  document.addEventListener("keydown", event => {
-    if (event.key === "Escape" && menu.open) {
-      menu.open = false;
-      menu.querySelector("summary").focus();
-    }
-  });
   const data = window.MortgageLockReplay;
   if (!data || data.cases.length !== 2) {
     get("sheet-1").textContent = "Open the study guide below to read the two decisions and the calculation.";

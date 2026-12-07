@@ -4,9 +4,9 @@
 
 Estimate the chance of an event by a chosen deadline while retaining subjects whose outcomes are still unobserved. Compare forecasts on held-out cases, inspect calibration, and reproduce the complete device study in Python.
 
-[Prepare your own study](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/input-guide.html).
+[Investigate the forecast and recorded outcome](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/index.html#model-judgment).
 
-The retained day-30 model with the smallest individual probability error forecast about **1,872 payoffs** across **3,157 held-out financing paths**. Only **1,576** paid off by day 60. Its **0.0733 Brier score** was better than the training baseline’s **0.2500**, but the aggregate forecast overstated payoff by about **296**. This project asks which definition, validation design and calibration evidence makes a forecast useful for a decision.
+The retained day-30 model with the smallest individual probability error forecast about **1,872 payoffs** across **3,157 held-out financing paths still open at day 30**, representing **2,464 simulated merchants**. Only **1,576** paid off by day 60. Its **0.0733 Brier score** was better than the training baseline’s **0.2500**, but the aggregate forecast overstated payoff by about **296**. That is a count gap, not an established dollar cash shortfall. The method selector reads the same saved day-60 receipt for all four methods; it does not refit them. This project asks which definition, validation design and calibration evidence makes a forecast useful for a decision.
 
 [Inspect the model judgment](docs/showcase/index.html#model-judgment) · [All six portfolios and the full career story](https://andrew-goad.github.io/)
 
@@ -16,11 +16,11 @@ The two merchants with day-30 balances 42 cents apart remain a supporting exampl
 
 This independent portfolio project presents Andrew’s data-science work alongside the OCC experience described in his [full career story](https://andrew-goad.github.io/). It is separate from his OCC employment.
 
-[One-minute model judgment](docs/showcase/index.html#model-judgment) · [Five-minute validation inspection](docs/showcase/methods.html#merchant-study) · [Methods and complete reproduction](docs/showcase/methods.html#reproduce)
+[Forecast and recorded outcome](docs/showcase/index.html#model-judgment) · [Observation time, holdout and calibration](docs/showcase/methods.html#merchant-study) · [Methods and complete reproduction](docs/showcase/methods.html#reproduce)
 
 The bundled **180-device study** includes its inputs, event/censoring contract, Python curve calculation, four-model fitting procedure, pinned dependencies and held-out reference results. Start with the [methods guide](docs/showcase/methods.html) to see how the risk set, leakage checks, censoring weights and calibration affect interpretation. The historical 25,000-application day-30 model results remain separately identified: refitting those requires private daily ledgers that are not in this repository.
 
-## Make three more decisions
+## Apply the framework to other decisions
 
 | At the moment of the choice | What you can try |
 | --- | --- |
@@ -34,9 +34,9 @@ Start with four support tickets. One was last seen open on day six. Those six da
 
 For a larger example, compare four forecasts for 180 simulated devices. Each method predicts what will happen to devices it has never trained on. Or try a team decision with only 250 customer calls to give out. [Compare the device forecasts](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/index.html#portable-models) · [Choose whom to call](https://andrew-goad.github.io/survival-strategy-framework/docs/showcase/index.html#pilot) · [Run your first Python study](RUNBOOK.md)
 
-## Run or configure a study
+## Use the public kit
 
-[Download the verified v1.0.1 operator ZIP](https://github.com/andrew-goad/survival-strategy-framework/releases/download/v1.0.1/Survival_Strategy_Four_Stories.zip). Open **index.html** from the extracted release to read the stories offline. To analyze a spreadsheet, start with the [software and setup instructions](RUNBOOK.md), then use the [input and parameter reference](docs/PARAMETERS.md) to choose the event, time units and forecast deadline. For an overview of the downloadable files, see the [release notes](release/RELEASE_NOTES.md).
+[Download the original v1.0.1 operator ZIP](https://github.com/andrew-goad/survival-strategy-framework/releases/download/v1.0.1/Survival_Strategy_Four_Stories.zip). This historical archive retains its original interface and filenames; it is not the revised presentation. Open **index.html** from that extracted release to read its stories offline. To analyze a spreadsheet, start with the [software and setup instructions](RUNBOOK.md), then use the [input and parameter reference](docs/PARAMETERS.md) to choose the event, time units and forecast deadline. For an overview of the downloadable files, see the [release notes](release/RELEASE_NOTES.md).
 
 ## Review the evidence
 

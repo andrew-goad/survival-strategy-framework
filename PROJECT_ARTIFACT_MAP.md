@@ -2,6 +2,7 @@
 
 | Reader question | Start here |
 | --- | --- |
+| Why did the lowest individual probability error still produce about 296 excess forecast payoffs? | [Forecast investigation and four-method comparison](docs/showcase/index.html#model-judgment) · [Unchanged day-60 source receipt](labs/msbf_forecast/receipt_25000.json) |
 | Can I inspect the event definition, validation design and reproduce a complete example? | [Readable methods and reproduction guide](docs/showcase/methods.html) · [Bundled 180-device input](labs/your_question/equipment.csv) · [Study contract](labs/your_question/question.json) |
 | Can I recompute the reported device scores from held-out rows without fitting models? | [All 180 predictions](labs/your_question/example-results/predictions.csv) · [Standard-library score replay](tools/reconcile_device_predictions.py) · [Interpret the rows](docs/showcase/methods.html#row-evidence) |
 | Two businesses each owe about $4,440. Who pays off sooner? | [Make your pick](docs/showcase/index.html#day30) · [Check the payment records and selection rule](labs/msbf_forecast/two_merchants/README.md) |

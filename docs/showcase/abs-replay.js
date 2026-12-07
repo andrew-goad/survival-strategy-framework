@@ -228,8 +228,4 @@
   renderBreakdown(source.waitBreakdown);
   backtest();
   waitingEvidence(window.AbsWaitingEvidence);
-  const menu = get("abs-menu");
-  menu.addEventListener("click", e => {if(e.target.closest("a")) menu.open = false;});
-  document.addEventListener("keydown", e => {if(e.key === "Escape" && menu.open) {menu.open=false;menu.querySelector("summary").focus();}});
-  document.addEventListener("click", e => { if(!menu.contains(e.target)) menu.open = false; });
 })();

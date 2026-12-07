@@ -1,7 +1,7 @@
 {
   "distribution": "Survival Strategy Framework | GitHub source",
-  "public_base": "620991e428942b0cc09faaafc111670ad35deca2",
-  "file_count": 357,
+  "public_base": "d50a32bcfcdfbb0bdf4b92cbc58966ecfb9de9ff",
+  "file_count": 360,
   "files": {
     ".github/workflows/source-manifest.yml": {
       "bytes": 344,
@@ -24,20 +24,20 @@
       "sha256": "2b5c1a60a3fbddf0b0c6a678a867eb7e0057122c1607487997621bb87f3ff2b7"
     },
     "PROJECT_ARTIFACT_MAP.md": {
-      "bytes": 5663,
-      "sha256": "743c4a1c9c961c949b9b63c00376a558f0027a03be75484776f57a947fe86543"
+      "bytes": 5935,
+      "sha256": "0dd4107ec72798d8b02e82bd7791df493a242c0157c59ddfeb2c9c4ed1c8e2d2"
     },
     "PUBLIC_DISCLOSURE_POLICY.md": {
       "bytes": 1280,
       "sha256": "b063580863d69be0d965f53e295af37a4fc628ed608c6569a8a6ddac10b464d6"
     },
     "README.md": {
-      "bytes": 5667,
-      "sha256": "29a0b38f71782bd5675c68525c84f6a4b4a29688e85eab794d660fed17d60849"
+      "bytes": 6055,
+      "sha256": "c4ed2a0492f4a1975f522b9e34aac4f9d376a1dbb1d06f28ba7657fd71bdf8b4"
     },
     "README.offline.md": {
-      "bytes": 3348,
-      "sha256": "ab87b216f0022e5238ab8dd0f19469f8ef1c29ede710d84e73a4b0110a642e6c"
+      "bytes": 3435,
+      "sha256": "a7b739855bdabb088be6abe921bfebf98f1b8bf3fccb155375d26289490ca82d"
     },
     "RUNBOOK.html": {
       "bytes": 29948,
@@ -80,20 +80,20 @@
       "sha256": "14bd8ee90ed0f5bf747711ffb769965cf5ca5fa828348da64ab03580cc7f57f9"
     },
     "docs/showcase/abs-replay.html": {
-      "bytes": 8828,
-      "sha256": "8196366460d00047bea6fc5e08b3eb34726b8ef724996b1ac63bd9a2bd1404d4"
+      "bytes": 8717,
+      "sha256": "bf77b4cd024b3c6a19c9c59e082123d25796798d651fa2e01c1edb72f6ca4f4a"
     },
     "docs/showcase/abs-replay.js": {
-      "bytes": 13276,
-      "sha256": "1baa7ae95bd9bb9428a2547f4bdfbaa1b4348127233696ffa6be31def6af56e2"
+      "bytes": 12920,
+      "sha256": "e2c49f1e9cec78a0b639dee295475848dd5e332fb33abee04033029c11b173cc"
     },
     "docs/showcase/abs-waiting.js": {
       "bytes": 630,
       "sha256": "631a5ffbafbe033e6f830bddd50af0823aa231de19f9208cb0ff325f09d1debe"
     },
     "docs/showcase/baseball.html": {
-      "bytes": 14275,
-      "sha256": "244d0579504c322cec8f363b7db44b9d9e34137eaa2774020e458b75e014861c"
+      "bytes": 13504,
+      "sha256": "907f4cb8ae94eaf6d6fba95adbd6452d9573e5434c90bb931024b731b121169c"
     },
     "docs/showcase/build_abs_replay.py": {
       "bytes": 9874,
@@ -116,16 +116,28 @@
       "sha256": "48c6a14d86725fad95970bf3e34731e204bf2876630eea070ba410f044adc38b"
     },
     "docs/showcase/decisions.js": {
-      "bytes": 6258,
-      "sha256": "29a1c3038c77a838b1dc9bcf5612d4e54a03d171f435c139cc801c5c6d6bdfa5"
+      "bytes": 7558,
+      "sha256": "fe7c6c4ac94e5e3c77b7f718c61be2724eba76b24d3943d0dbd8a69e122334d0"
     },
     "docs/showcase/dexter.html": {
-      "bytes": 14000,
-      "sha256": "cae3b9f2f7cb68770a493ef969221118e3d4ad15336df3ef3ed909d79847c20c"
+      "bytes": 13229,
+      "sha256": "49dd44a0e9479390d0ad0962231c7b373b9ad1c2c35d3f045af0bfa5ad326357"
+    },
+    "docs/showcase/elevation-receipt.js": {
+      "bytes": 829,
+      "sha256": "b67ecd76dad84bdb04a3ebd3c58df41e20aae47f932acba299c5b9eeba9d24d1"
+    },
+    "docs/showcase/elevation.css": {
+      "bytes": 9531,
+      "sha256": "e596803edba17427a1f189b38f3170138747a42e0ff3e63042a2bb9911ece576"
+    },
+    "docs/showcase/elevation.js": {
+      "bytes": 7490,
+      "sha256": "5837e20bbfa49977d86f02515c366f8201ce68d61bde72e48d564c839d4549e3"
     },
     "docs/showcase/examples.html": {
-      "bytes": 3948,
-      "sha256": "32f434931a85202a72ca0e8a800b15efdf6df6cd93e1bf72e2406e3b933b45e5"
+      "bytes": 3664,
+      "sha256": "5df5bb33415caa043eb319f2bd5e01985b594be7b7e2e1a364a8ffe5922c7d89"
     },
     "docs/showcase/experience.css": {
       "bytes": 7091,
@@ -152,12 +164,12 @@
       "sha256": "3454d49cabc5f82b57b371b1fbed6ddd7659fa25eb526aad6ac44bc07bfeb52d"
     },
     "docs/showcase/fourth-down.html": {
-      "bytes": 16718,
-      "sha256": "15ea5efc652a854f94b3c547ebcc933b9f70785d2d6eb5a9295170685ae19f3d"
+      "bytes": 16583,
+      "sha256": "a50b0ad4eb2383fb2766b1806fae70c416d894081f08489dbbc8873f3ba0b90b"
     },
     "docs/showcase/fourth-down.js": {
-      "bytes": 2826,
-      "sha256": "284339aca63cba506185c29dfe4bf7474bd37574ec12aa0518ddc2701e841aa9"
+      "bytes": 2545,
+      "sha256": "9d6606592498ec94f5b00383d1892eec203112a46358f4eef9a63a5b00ee08fb"
     },
     "docs/showcase/framework-charts.css": {
       "bytes": 5418,
@@ -168,36 +180,36 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 40335,
-      "sha256": "672a235fba0a53d8ecb2c0f623f87aee9514a2452539f6032c43a91955f8942c"
+      "bytes": 42843,
+      "sha256": "1cad8e3276973a531b3de7c47c7877c3009377aea2a83b220753524774bf6db4"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
       "sha256": "9393701839a036008fbb95c68cadabcd2ed24b09fb3e14e4bc393d958a26516b"
     },
     "docs/showcase/input-guide.html": {
-      "bytes": 10674,
-      "sha256": "696da93d5f6b31d8fe22758b8fdf305c5d13607c33852a5c56293ad739f9edb8"
+      "bytes": 10316,
+      "sha256": "d3454026a20fff4f66a09f4c52f0207d980641a9a815836524ff8b03b4f45e77"
     },
     "docs/showcase/input-guide.js": {
-      "bytes": 2154,
-      "sha256": "3effa859f946c1ccea6dcfdeed2dd9a93676742d10c3cbdebae008ad6e98db29"
+      "bytes": 1710,
+      "sha256": "aa4c70fcdeec6a0bf554d3ac68f74d35959c4cca81a07088a4eb20ec42482110"
     },
     "docs/showcase/methods.html": {
-      "bytes": 27173,
-      "sha256": "063d3c75833544f7dc6c3f3e4894e6fbf060bf6714f61f018f802aee77555676"
+      "bytes": 31381,
+      "sha256": "a0902bffe0d042a161c6b39e43dc763f16e3558854d734c187587f635878f029"
     },
     "docs/showcase/mortgage-lock.css": {
       "bytes": 5722,
       "sha256": "c541828ec426c890ef1c9ec41246b0dfccb6084a4238d208fa74908f9245d4cb"
     },
     "docs/showcase/mortgage-lock.html": {
-      "bytes": 8301,
-      "sha256": "9edd05ebb6076d565482bce8b19d27da77918e929412c99e9eaf5360a35b59c0"
+      "bytes": 8124,
+      "sha256": "875fdf6c6073d5b493b93efc6b027ce70017f141e18581d30a70e16ef6ec4553"
     },
     "docs/showcase/mortgage-lock.js": {
-      "bytes": 12908,
-      "sha256": "57fa7860830bb41f57ee7f2c5be43825b725bf9a65f6dd66181e2216bdb1d9c4"
+      "bytes": 12588,
+      "sha256": "2d6ce02a3463c3525ebd9668e9940b5d9d39ee4ec5a3d61f6c158f1efdcbdecb"
     },
     "docs/showcase/msbf-data.js": {
       "bytes": 67647,
@@ -212,8 +224,8 @@
       "sha256": "e6e56229244189501319ffc35275e07c82dcb8d330a475aa08e89a1e22d670ff"
     },
     "docs/showcase/politics.html": {
-      "bytes": 13393,
-      "sha256": "a99f0e89884e6a04be802aafc6dae98c36759b92b63ef9045b8fadaa9afb8731"
+      "bytes": 12622,
+      "sha256": "33e609ec499d4c77efd387d8d827630cc3652cf1a1c217173f5bad3768b88912"
     },
     "docs/showcase/portable-reference.js": {
       "bytes": 5831,
@@ -248,16 +260,16 @@
       "sha256": "043d5a62c0345918c11c6de101b7c73c8a558390b4b47408662e19d546e2ae79"
     },
     "docs/showcase/sports.html": {
-      "bytes": 16764,
-      "sha256": "0fdfebe563fecc4331e51dbaf7987ecbff83365aa63c1d1623af3299ec279e47"
+      "bytes": 15993,
+      "sha256": "284f4ee7ba68ce748fe7c05003b17d41c18977221a9f29fab35c2ac1b4410cb3"
     },
     "docs/showcase/television.html": {
-      "bytes": 16028,
-      "sha256": "586a5f9d25be36712b27b01f8358625963e66f9ad0ca5e16340ad0583f65f3fe"
+      "bytes": 15257,
+      "sha256": "5b9d1574b863cc7e1adaa42327c2102ffc61bc284024b0a9d6e3b61fd05cd731"
     },
     "index.html": {
-      "bytes": 2265,
-      "sha256": "8dbab84e61e3af52707d412521abdc2c62260cea4a517ed36cfcecdd7a65037f"
+      "bytes": 2293,
+      "sha256": "1a25f2c11b1c0828420f530a75fff5f009cf92c04e6e87d787ce15f344fa2d7c"
     },
     "labs/abs_challenges/PITCH_DATA_CHECKS.md": {
       "bytes": 9378,
@@ -1441,5 +1453,7 @@
     "historical_version": "1.0.1",
     "historical_operator_sha256": "65f68df49769b19c20ca890a30a2f43e3001501697f585c9b60255e84ebcc489"
   },
-  "operator_sha256": "585993f5a3e0dbc8c63e56350d7f2a120be04ba1520def9bea2d5a2612bcf618"
+  "operator_sha256": "585993f5a3e0dbc8c63e56350d7f2a120be04ba1520def9bea2d5a2612bcf618",
+  "private_revision": "E5 finite secondary-page shared-menu correction",
+  "publication": "NOT AUTHORIZED"
 }

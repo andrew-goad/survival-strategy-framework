@@ -4,13 +4,13 @@
 
 Estimate the chance of an event by a chosen deadline while retaining subjects whose outcomes are still unobserved. Compare forecasts on held-out cases, inspect calibration, and reproduce the complete device study in Python.
 
-The retained day-30 model with the lowest individual probability error among the compared methods forecast about **1,872 payoffs** across **3,157 held-out financing paths**; **1,576** paid off by day 60. Inspect the aggregate calibration gap, then follow the separate, fully included **180-device study**. The historical merchant refit requires private daily inputs that are not in this kit.
+The retained day-30 model with the lowest individual probability error among the compared methods forecast about **1,872 payoffs** across **3,157 held-out financing paths still open at day 30**, representing **2,464 simulated merchants**; **1,576** paid off by day 60. Inspect the aggregate calibration gap, then follow the separate, fully included **180-device study**. The historical merchant refit requires private daily inputs that are not in this kit.
 
-[One-minute forecast evidence](docs/showcase/index.html#model-judgment) · [Five-minute validation inspection](docs/showcase/methods.html#merchant-study) · [Complete device-study reproduction](docs/showcase/methods.html#reproduce)
+[Forecast and recorded outcome](docs/showcase/index.html#model-judgment) · [Observation time, holdout and calibration](docs/showcase/methods.html#merchant-study) · [Complete device-study reproduction](docs/showcase/methods.html#reproduce)
 
 The two simulated businesses remain a supporting case. On day 30, they each owe about **$4,440**. One has paid **$292 a day** and the other **$73**. [Make your forecast, then see what happened](docs/showcase/index.html#day30).
 
-## Make three more decisions
+## Apply the framework to other decisions
 
 | At the moment of the choice | What you can try |
 | --- | --- |
