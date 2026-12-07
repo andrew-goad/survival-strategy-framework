@@ -18,19 +18,29 @@
       option.querySelector(".pair-daily strong").textContent = money.format(row.day_30.mean_daily);
       option.querySelector(".pace-track i").style.width = (100 * row.day_30.mean_daily / largest) + "%";
     }
-    document.getElementById("pair-choice").addEventListener("change", event => {
-      const row = lookup.get(event.target.value);
-      if (!row) return;
+    const pairEstimate = document.getElementById("pair-estimate");
+    const pairVerdict = document.getElementById("pair-verdict");
+    const initialPair = {estimate: pairEstimate.textContent, verdict: pairVerdict.textContent};
+    function renderPair() {
+      const selected = document.querySelector('input[name="pair"]:checked');
+      const row = lookup.get(selected?.value);
+      if (!row) {
+        pairEstimate.textContent = initialPair.estimate;
+        pairVerdict.textContent = initialPair.verdict;
+        return;
+      }
       const days = Math.round(row.day_30.pace_days);
-      const label = event.target.closest("label").querySelector("b").textContent;
-      document.getElementById("pair-estimate").textContent = label + " would need about " + days + " more days (" +
+      const label = selected.closest("label").querySelector("b").textContent;
+      pairEstimate.textContent = label + " would need about " + days + " more days (" +
         money.format(row.day_30.balance) + " ÷ " + money.format(row.day_30.mean_daily) + " per day). That puts payoff around day " +
         (pair.selection.landmark_day + days) + ".";
-      document.getElementById("pair-verdict").textContent = "You picked " + label + ". " +
+      pairVerdict.textContent = "You picked " + label + ". " +
         (row.outcome.payoff_day <= pair.selection.horizon_day ? "It finished before the deadline. " : "") +
         "The construction firm still owed " + money.format(pair.cases[1].outcome.day_60_balance) + " on day " + pair.selection.horizon_day +
         " and finished paying on day " + pair.cases[1].outcome.payoff_day + ".";
-    });
+    }
+    document.getElementById("pair-choice").addEventListener("change", renderPair);
+    renderPair();
     const bucket = pair.portfolio?.predicted_full_probability;
     if (bucket) {
       document.getElementById("pace-certainty").textContent = "The payment-pace model assigned a 100% chance of payoff to " +
@@ -45,46 +55,65 @@
       pace: { name: "Payment pace", probability: day60.calibratedPredicted },
       expanded: { name: "Pace and changes in sales", probability: day60.modelPredicted }
     };
-    function renderPayoff(id, chosen) {
-      const choice = forecasts[id];
-      if (!choice) return;
+    const payoffEstimate = document.getElementById("payoff-estimate");
+    const paceGapText = document.getElementById("pace-gap");
+    const payoffVerdict = document.getElementById("payoff-verdict");
+    const initialPayoff = {estimate: payoffEstimate.textContent, gap: paceGapText.textContent, verdict: payoffVerdict.textContent};
+    function renderPayoff() {
+      const id = document.querySelector('input[name="payoff"]:checked')?.value;
+      const chosen = Object.prototype.hasOwnProperty.call(forecasts, id);
+      const choice = chosen ? forecasts[id] : forecasts.pace;
       const expected = Math.round(study.testN * choice.probability);
       const percentage = (100 * choice.probability).toFixed(1) + "%";
       const chartRow = document.getElementById("selected-forecast-bar");
       chartRow.querySelector("span").textContent = choice.name;
       chartRow.querySelector("i").style.setProperty("--bar", percentage);
       chartRow.querySelector("b").textContent = count.format(expected) + " (" + percentage + ")";
-      if (!chosen) return;
-      document.getElementById("payoff-estimate").textContent =
+      if (!chosen) {
+        payoffEstimate.textContent = initialPayoff.estimate;
+        paceGapText.textContent = initialPayoff.gap;
+        payoffVerdict.textContent = initialPayoff.verdict;
+        return;
+      }
+      payoffEstimate.textContent =
         choice.name + " projects about " + count.format(expected) + " full payoffs across " + count.format(study.testN) + " histories.";
       const excess = expected - day60.observedPaid;
       const paceExpected = Math.round(study.testN * forecasts.pace.probability);
       const pastExpected = Math.round(study.testN * forecasts.benchmark.probability);
       const paceGap = paceExpected - day60.observedPaid;
-      document.getElementById("pace-gap").textContent = paceGap === 0
+      paceGapText.textContent = paceGap === 0
         ? "Payment pace forecast exactly as many payoffs as occurred."
         : "Payment pace forecast " + count.format(Math.abs(paceGap)) +
           (paceGap > 0 ? " more" : " fewer") + " payoffs than occurred.";
       const plan = id === "pace" ? "" : "Your plan was " + count.format(Math.abs(excess)) +
         (excess >= 0 ? " above" : " below") + " the observed total. ";
-      document.getElementById("payoff-verdict").textContent = plan +
+      payoffVerdict.textContent = plan +
         "Payment pace gave the most accurate individual probabilities in this test. It predicted " + count.format(paceExpected) +
         " full payoffs across the portfolio. The past rate came within " +
         count.format(Math.abs(pastExpected - day60.observedPaid)) + " of the total while giving every business the same chance.";
     }
-    document.getElementById("forecast-choice").addEventListener("change", event => renderPayoff(event.target.value, true));
-    renderPayoff("pace",false);
+    document.getElementById("forecast-choice").addEventListener("change", renderPayoff);
+    renderPayoff();
   }
 
   if (pilot) {
-    document.getElementById("pilot-choice").addEventListener("change", event => {
-      const risk = event.target.value === "risk";
+    const pilotVerdict = document.getElementById("pilot-verdict");
+    const initialPilot = pilotVerdict.textContent;
+    function renderPilot() {
+      const value = document.querySelector('input[name="retention"]:checked')?.value;
+      if (value !== "risk" && value !== "improvement") {
+        pilotVerdict.textContent = initialPilot;
+        return;
+      }
+      const risk = value === "risk";
       const selected = pilot.rules[risk ? "risk_first" : "modeled_change_first"];
       const title = risk ? "most likely to leave" : "most likely to benefit";
-      document.getElementById("pilot-verdict").textContent =
+      pilotVerdict.textContent =
         "You chose " + title + ". Its " + count.format(pilot.capacity) + " customers show an average modeled improvement of " +
         selected.mean_modeled_difference_pp.toFixed(2) + " percentage points. Switching rules would replace every customer.";
-    });
+    }
+    document.getElementById("pilot-choice").addEventListener("change", renderPilot);
+    renderPilot();
   }
 
   // Deep links and back/forward should reveal evidence even when its collection started collapsed.

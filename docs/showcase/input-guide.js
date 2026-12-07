@@ -1,17 +1,5 @@
 (() => {
   "use strict";
-  const menu = document.getElementById("ig-menu");
-  menu.addEventListener("click", event => {
-    if (event.target.closest("nav a")) menu.open = false;
-  });
-  document.addEventListener("click", event => { if (!menu.contains(event.target)) menu.open = false; });
-  document.addEventListener("keydown", event => {
-    if (event.key === "Escape" && menu.open) {
-      menu.open = false;
-      menu.querySelector("summary").focus();
-    }
-  });
-
   // Each example describes only information observable by the common study cutoff.
   const cases = {
     T01: {start: "Mar 1", stop: "Mar 11", kind: "First resolution", days: 10, event: 1,

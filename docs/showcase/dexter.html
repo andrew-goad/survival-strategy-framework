@@ -1,12 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Follow the pilot cast of Dexter · Survival Strategy Framework</title><meta name="description" content="Who should count when you follow the pilot cast of Dexter?">
-<link rel="stylesheet" href="showcase.css"><link rel="stylesheet" href="field-studies.css"><link rel="stylesheet" href="portfolio-shell.css"></head>
+<link rel="stylesheet" href="showcase.css"><link rel="stylesheet" href="field-studies.css"><link rel="stylesheet" href="portfolio-shell.css"><link rel="stylesheet" href="elevation.css"><script src="elevation.js" defer></script></head>
 <body class="field-study fs-dexter portfolio-experience" id="top">
 <a class="skip" href="#study">Skip to the study</a>
-<header class="portfolio-shell"><div class="portfolio-shell-inner"><div class="portfolio-shell-row"><a class="portfolio-home" href="https://andrew-goad.github.io/">Andrew R. Goad</a><a class="portfolio-title" href="index.html">Survival Strategy Framework</a><details class="portfolio-contents" id="fs-menu"><summary>Contents</summary><nav aria-label="Study contents">
-<a href="#study">Study question</a><a href="#curve">Explore the chart</a><a href="#case">Worked case</a><a href="#method">Study design</a>
-<a href="#run">Run the study</a><a href="examples.html">More examples</a><a href="index.html#opening">Framework overview</a>
-</nav></details></div><nav class="portfolio-tabs" aria-label="Project"><a href="index.html">Overview</a><a href="index.html#model-judgment" aria-label="Evidence explorer"><span class="portfolio-tab-full">Evidence explorer</span><span class="portfolio-tab-short" aria-hidden="true">Evidence</span></a><a href="methods.html#study-contract" aria-label="Methods &amp; parameters"><span class="portfolio-tab-full">Methods &amp; parameters</span><span class="portfolio-tab-short" aria-hidden="true">Methods</span></a><a href="methods.html#reproduce">Run your own</a><a href="methods.html#limits" aria-label="Assumptions &amp; next steps"><span class="portfolio-tab-full">Assumptions &amp; next steps</span><span class="portfolio-tab-short" aria-hidden="true">Assumptions</span></a></nav></div></header>
+<header class="portfolio-shell"><div class="portfolio-shell-inner"><div class="portfolio-shell-row"><a class="portfolio-home" href="https://andrew-goad.github.io/">Andrew R. Goad</a><a class="portfolio-title" href="index.html">Survival Strategy Framework</a><details class="portfolio-contents" id="portfolio-extra-menu"><summary>Applications</summary><nav aria-label="Other Survival applications"><a href="abs-replay.html">A baseball challenge</a><a href="fourth-down.html">A fourth-down decision</a><a href="mortgage-lock.html">A mortgage-rate lock</a><a href="index.html#pilot">A customer contact list</a><a href="index.html#treasury">Treasury yield spells</a><a href="examples.html">Other teaching examples</a></nav></details></div><nav class="portfolio-tabs" aria-label="Project"><a href="index.html">Overview</a><a href="index.html#model-judgment">Evidence</a><a href="methods.html">Methods</a><a href="index.html#run">Use &amp; downloads</a></nav></div></header>
 <main id="study"><section class="fs-hero"><div class="wrap"><a class="fs-back" href="examples.html">More examples</a>
 <div class="fs-opening"><div><p class="eyebrow">Television · Scripted character outcomes</p><h1>Who should count when you follow the pilot cast of Dexter?</h1>
 <p class="fs-lede">Start watching with six regular characters alive in the pilot’s present-day story. By episode 48 the series has confirmed two deaths. Would you divide those two by everyone you started following, or by the characters whose deaths the finale eventually lets you count?</p>
@@ -48,12 +45,6 @@
 <script type="application/json" id="fs-chart-data">{"series":[{"name":"Original-series pilot cohort","points":[[0.0,1.0],[24.0,0.833333333333],[48.0,0.666666666667],[84.0,0.5],[96.0,0.333333333333]]}],"times":[0.0,24.0,48.0,84.0,96.0],"max":96.0,"unit":"episodes","clock":false}</script>
 <script>(() => {
   "use strict";
-  const menu = document.getElementById("fs-menu");
-  menu.addEventListener("click", e => { if (e.target.closest("nav a")) menu.open = false; });
-  document.addEventListener("click", e => { if (!menu.contains(e.target)) menu.open = false; });
-  document.addEventListener("keydown", e => {
-    if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); }
-  });
   const data = JSON.parse(document.getElementById("fs-chart-data").textContent);
   const time = document.getElementById("fs-time");
   const marker = document.getElementById("fs-marker");
