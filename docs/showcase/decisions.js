@@ -110,7 +110,7 @@
       const title = risk ? "most likely to leave" : "most likely to benefit";
       pilotVerdict.textContent =
         "You chose " + title + ". Its " + count.format(pilot.capacity) + " customers show an average modeled improvement of " +
-        selected.mean_modeled_difference_pp.toFixed(2) + " percentage points. Switching rules would replace every customer.";
+        selected.mean_modeled_difference_pp.toFixed(2) + " percentage points in its own selected list, from the same 1,875 eligible customers. The July full-fit projection is not an observed treatment response. Switching rules would replace every customer.";
     }
     document.getElementById("pilot-choice").addEventListener("change", renderPilot);
     renderPilot();

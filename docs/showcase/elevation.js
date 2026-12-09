@@ -1,7 +1,7 @@
 /* View selection and navigation for recorded evidence. No uploaded data is stored. */
 (() => {
   'use strict';
-  const labels = {calibrated_pace:'Calibrated payment pace',training_km:'Training Kaplan–Meier',pace_cox:'Pace Cox',pace_trend_variability_cox:'Expanded Cox'};
+  const labels = {calibrated_pace:'Calibrated pace',training_km:'Training Kaplan–Meier',pace_cox:'Pace-only Cox',pace_trend_variability_cox:'Expanded Cox'};
   function describeMethod(receipt, id) {
     if (!receipt || !Object.prototype.hasOwnProperty.call(labels,id) || !receipt.models?.[id]) return null;
     const row=receipt.models[id], expected=Math.round(receipt.paths*row.mean_predicted_payoff);
