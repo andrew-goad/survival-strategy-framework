@@ -135,37 +135,32 @@ if (get("model-results")) {
 }
 
 function initForecast(studies) {
-  const horizon = get("forecast-day");
-  const study = get("forecast-study");
-  const intro = get("forecast-split");
+  const horizon = get("forecast-day"), study = get("forecast-study"), intro = get("forecast-split");
   function render() {
-    const data = study.value === "primary" ? studies : studies.externalValidation;
-    intro.textContent = "The models learned from " + integer(data.trainN) + " repayment histories for " + integer(data.trainMerchants) + " merchants in the " + data.trainingStudy +
-      " study. For this check, they predicted payoff on " + integer(data.testN) + " histories from " + integer(data.testMerchants) + " different merchants in the " + data.testStudy + " study. A merchant can appear under two sales scenarios.";
-    const r = data.byDay.find((row) => row.day === Number(horizon.value));
-    const output = get("forecast-results");
-    const forecastRows = [
-      [data.baselineLabel, percent(r.baselinePredicted), r.baselineBrier.toFixed(4)],
-      [data.modelLabel, percent(r.modelPredicted), r.modelBrier.toFixed(4)]
-    ];
-    if (Number.isFinite(r.calibratedBrier)) {
-      forecastRows.push(["Calibrated pace only", Number.isFinite(r.calibratedPredicted) ? percent(r.calibratedPredicted) : "Unavailable", r.calibratedBrier.toFixed(4)]);
+    const output = get("forecast-results"), data = study.value === "primary" ? studies : study.value === "larger" ? studies.externalValidation : null;
+    const r = data?.byDay?.find(row => row.day === Number(horizon.value));
+    const keys = ["historicalPredicted","historicalBrier","baselinePredicted","baselineBrier","modelPredicted","modelBrier","calibratedPredicted","calibratedBrier","observedPaid","observed"];
+    if (!data || !r || !Number.isFinite(data.testN) || data.testN <= 0 || keys.some(k => !Number.isFinite(r[k]))) {
+      intro.textContent = "Selected study: " + (study.selectedOptions[0]?.textContent || study.value) + "; horizon: day " + horizon.value + ".";
+      output.replaceChildren(element("p", "Recorded comparison unavailable for this study and horizon. The fixed 25,000/day-60 four-method table and both original receipts remain available.", "note"));
+      output.dataset.availability = "unavailable";
+      return;
     }
-    output.replaceChildren(element("p", "By day " + r.day + ", " + integer(r.observedPaid) + " of " + integer(data.testN) + " advances in the test scenarios had paid off (" + percent(r.observed) + ")."),
-      table(["Forecast", "Average chance of payoff", "Probability error (Brier)"], forecastRows),
-      element("p", "The forecast using pace, trend and sales variability was " + (100 * Math.abs(r.modelPredicted - r.observed)).toFixed(2) + " percentage points " + (r.modelPredicted >= r.observed ? "above" : "below") + " the share that actually paid off. Both studies used the same simulated calendar.", "note"));
-    if (r.calibratedBrier < Math.min(r.baselineBrier, r.modelBrier)) {
-      output.append(element("p", "The model that learned payoff rates from payment pace had the smallest average error for individual advances. A good estimate for individual advances can still miss the portfolio total.", "note"));
-    }
+    output.dataset.availability = "recorded";
+    intro.textContent = "Training: " + integer(data.trainN) + " paths from " + integer(data.trainMerchants) + " merchants in " + data.trainingStudy + ". Holdout: " + integer(data.testN) + " paths from " + integer(data.testMerchants) + " distinct merchants in " + data.testStudy + ". A merchant can appear in both alternative economies.";
+    const definitions = [["Training Kaplan–Meier","historicalPredicted","historicalBrier"],["Pace-only Cox","baselinePredicted","baselineBrier"],["Expanded Cox","modelPredicted","modelBrier"],["Calibrated pace","calibratedPredicted","calibratedBrier"]];
+    const rows = definitions.map(([name,mean,brier]) => {const expected=Math.round(data.testN*r[mean]),gap=expected-r.observedPaid; return [name,percent(r[mean]),r[brier].toFixed(4),"≈"+integer(expected),(gap>=0?"+":"−")+integer(Math.abs(gap))];});
+    const resultTable=table(["Recorded method","Mean payoff probability","Brier ↓","Expected paths ≈","Expected − recorded ≈"],rows);
+    const caption=document.createElement("caption");caption.textContent=data.testStudy+" · payoff by monitoring day "+r.day+" · conditional on being open at day 30";resultTable.querySelector("table").prepend(caption);
+    output.replaceChildren(element("p", "By monitoring day " + r.day + ", " + integer(r.observedPaid) + " of " + integer(data.testN) + " eligible financing paths had paid off (" + percent(r.observed) + ")."),resultTable,
+      element("p", "Expected counts multiply each retained six-decimal mean probability by the eligible path count, then round half-up; signed gaps compare the rounded expected count with the exact recorded outcome. They are not individually classified people or cash. Both holdouts share the simulator family and calendar.", "note"));
   }
-  study.addEventListener("change", render);
-  horizon.addEventListener("change", render);
-  render();
+  study.addEventListener("change",render);horizon.addEventListener("change",render);render();
 }
 if (get("forecast-results")) {
   if (window.MSBF_FORECAST) initForecast(window.MSBF_FORECAST);
   else {
-    get("forecast-results").textContent = "Open the forecast guide to see how predictions compared with later payments.";
+    get("forecast-results").textContent = "Recorded comparison unavailable: the saved comparison payload could not be loaded. The fixed four-method 25,000/day-60 table and both original receipts remain available.";
     get("forecast-day").disabled = true;
     get("forecast-study").disabled = true;
   }

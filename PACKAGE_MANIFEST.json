@@ -1,7 +1,7 @@
 {
   "distribution": "Survival Strategy Framework | GitHub source",
   "public_base": "d50a32bcfcdfbb0bdf4b92cbc58966ecfb9de9ff",
-  "file_count": 360,
+  "file_count": 363,
   "files": {
     ".github/workflows/source-manifest.yml": {
       "bytes": 344,
@@ -40,8 +40,8 @@
       "sha256": "a7b739855bdabb088be6abe921bfebf98f1b8bf3fccb155375d26289490ca82d"
     },
     "RUNBOOK.html": {
-      "bytes": 29948,
-      "sha256": "e48de613e7f606f34005797dad7ecf5b569a2b2a7c7728919368f5b54f685a74"
+      "bytes": 29950,
+      "sha256": "371951db4809389b693a826faef2170ede0ec944eec6dafa3395eef0d14a84ff"
     },
     "RUNBOOK.md": {
       "bytes": 23479,
@@ -54,6 +54,10 @@
     "VALIDATION.md": {
       "bytes": 30088,
       "sha256": "03445ba2abfe1cc7d558e2296c4e2df9eae86f4f7e0c58a3947f179405a77456"
+    },
+    "assets/sps-r1.css": {
+      "bytes": 5468,
+      "sha256": "2609d9be171cb6d28dfacc60fb3e8f3bb7849203f8dbba71dda7801441733e51"
     },
     "docs/AI_COLLABORATION.md": {
       "bytes": 3639,
@@ -80,8 +84,8 @@
       "sha256": "14bd8ee90ed0f5bf747711ffb769965cf5ca5fa828348da64ab03580cc7f57f9"
     },
     "docs/showcase/abs-replay.html": {
-      "bytes": 8717,
-      "sha256": "bf77b4cd024b3c6a19c9c59e082123d25796798d651fa2e01c1edb72f6ca4f4a"
+      "bytes": 10491,
+      "sha256": "fd70556f35a8973517b60a0e81911869a188bc98bacad69f1b3b6ecb62a279e9"
     },
     "docs/showcase/abs-replay.js": {
       "bytes": 12920,
@@ -92,8 +96,8 @@
       "sha256": "631a5ffbafbe033e6f830bddd50af0823aa231de19f9208cb0ff325f09d1debe"
     },
     "docs/showcase/baseball.html": {
-      "bytes": 13504,
-      "sha256": "907f4cb8ae94eaf6d6fba95adbd6452d9573e5434c90bb931024b731b121169c"
+      "bytes": 13938,
+      "sha256": "7590b1159e7517090653aae117ccc030ba11c283dc24097b468c6dec90df378a"
     },
     "docs/showcase/build_abs_replay.py": {
       "bytes": 9874,
@@ -116,12 +120,12 @@
       "sha256": "48c6a14d86725fad95970bf3e34731e204bf2876630eea070ba410f044adc38b"
     },
     "docs/showcase/decisions.js": {
-      "bytes": 7558,
-      "sha256": "fe7c6c4ac94e5e3c77b7f718c61be2724eba76b24d3943d0dbd8a69e122334d0"
+      "bytes": 7691,
+      "sha256": "708cf997fb991fdacb16d153e81bf7768a0765454907df594f8dadcb97b6ff47"
     },
     "docs/showcase/dexter.html": {
-      "bytes": 13229,
-      "sha256": "49dd44a0e9479390d0ad0962231c7b373b9ad1c2c35d3f045af0bfa5ad326357"
+      "bytes": 13660,
+      "sha256": "fd18ae99ef4957a7410c7fce4081c353e4bae6b158d195fb3be4644bd0743c6b"
     },
     "docs/showcase/elevation-receipt.js": {
       "bytes": 829,
@@ -132,12 +136,12 @@
       "sha256": "e596803edba17427a1f189b38f3170138747a42e0ff3e63042a2bb9911ece576"
     },
     "docs/showcase/elevation.js": {
-      "bytes": 7490,
-      "sha256": "5837e20bbfa49977d86f02515c366f8201ce68d61bde72e48d564c839d4549e3"
+      "bytes": 7487,
+      "sha256": "1989eaaaacec93b05d89c685dc03dd65111f5ee78b37c3b126f63b6e17f959d7"
     },
     "docs/showcase/examples.html": {
-      "bytes": 3664,
-      "sha256": "5df5bb33415caa043eb319f2bd5e01985b594be7b7e2e1a364a8ffe5922c7d89"
+      "bytes": 4511,
+      "sha256": "8cbcf3fffa046d24f22256cd7e877b287717b02fe44395ccf8a04399a1cfe415"
     },
     "docs/showcase/experience.css": {
       "bytes": 7091,
@@ -164,8 +168,8 @@
       "sha256": "3454d49cabc5f82b57b371b1fbed6ddd7659fa25eb526aad6ac44bc07bfeb52d"
     },
     "docs/showcase/fourth-down.html": {
-      "bytes": 16583,
-      "sha256": "a50b0ad4eb2383fb2766b1806fae70c416d894081f08489dbbc8873f3ba0b90b"
+      "bytes": 17059,
+      "sha256": "bc9eca0b1dba11ba81022fe56b29dcab260b6fa337aa1d3be6e2a5e39002f50d"
     },
     "docs/showcase/fourth-down.js": {
       "bytes": 2545,
@@ -180,32 +184,32 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 42843,
-      "sha256": "1cad8e3276973a531b3de7c47c7877c3009377aea2a83b220753524774bf6db4"
+      "bytes": 46021,
+      "sha256": "d67d40b01c5f3b45e7b0ecf55c92c95caafd0634c4683d7b64b8a9f3b123c845"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
       "sha256": "9393701839a036008fbb95c68cadabcd2ed24b09fb3e14e4bc393d958a26516b"
     },
     "docs/showcase/input-guide.html": {
-      "bytes": 10316,
-      "sha256": "d3454026a20fff4f66a09f4c52f0207d980641a9a815836524ff8b03b4f45e77"
+      "bytes": 10722,
+      "sha256": "9961ea2f5e352fcd2aa26e576d625e4f446a843c6a08fb7c4130654505393736"
     },
     "docs/showcase/input-guide.js": {
       "bytes": 1710,
       "sha256": "aa4c70fcdeec6a0bf554d3ac68f74d35959c4cca81a07088a4eb20ec42482110"
     },
     "docs/showcase/methods.html": {
-      "bytes": 31381,
-      "sha256": "a0902bffe0d042a161c6b39e43dc763f16e3558854d734c187587f635878f029"
+      "bytes": 32978,
+      "sha256": "a8eb5fdb7d6ec31f97571c5d136051576bf46c49928e6db1f1f59af6a3414074"
     },
     "docs/showcase/mortgage-lock.css": {
       "bytes": 5722,
       "sha256": "c541828ec426c890ef1c9ec41246b0dfccb6084a4238d208fa74908f9245d4cb"
     },
     "docs/showcase/mortgage-lock.html": {
-      "bytes": 8124,
-      "sha256": "875fdf6c6073d5b493b93efc6b027ce70017f141e18581d30a70e16ef6ec4553"
+      "bytes": 8563,
+      "sha256": "837f9962f7a351259cc5f42488d9ad7f4d36f309f7a5e11ce5d2529bff60f95b"
     },
     "docs/showcase/mortgage-lock.js": {
       "bytes": 12588,
@@ -224,8 +228,8 @@
       "sha256": "e6e56229244189501319ffc35275e07c82dcb8d330a475aa08e89a1e22d670ff"
     },
     "docs/showcase/politics.html": {
-      "bytes": 12622,
-      "sha256": "33e609ec499d4c77efd387d8d827630cc3652cf1a1c217173f5bad3768b88912"
+      "bytes": 13053,
+      "sha256": "036ab8ae82f3a9cd4dc1295321b89dda1b2abe6a1da488bd6d6608dc20ef070a"
     },
     "docs/showcase/portable-reference.js": {
       "bytes": 5831,
@@ -238,6 +242,14 @@
     "docs/showcase/portfolio-shell.css": {
       "bytes": 5575,
       "sha256": "a1eb374758e23bac0f4abf1ea0a987b5db851c8accea71212fdb33ac329d238e"
+    },
+    "docs/showcase/presentation-r1.css": {
+      "bytes": 6622,
+      "sha256": "00667d9196b281684c099a63868abd8828ab431a96ca23ddfa1a27248f05d5e0"
+    },
+    "docs/showcase/presentation-r1.js": {
+      "bytes": 1978,
+      "sha256": "8234fb4ed28f55b591be945e81b3c051ff04374a1ea265b7e8ff6b37d00c503c"
     },
     "docs/showcase/question-studio.css": {
       "bytes": 5244,
@@ -256,16 +268,16 @@
       "sha256": "3ee28ef21d76654729740061697d2dff68a7d925d39ecb4f5640dbd2e23de333"
     },
     "docs/showcase/showcase.js": {
-      "bytes": 10161,
-      "sha256": "043d5a62c0345918c11c6de101b7c73c8a558390b4b47408662e19d546e2ae79"
+      "bytes": 11023,
+      "sha256": "f92f30b73d9d39b50894d4899945cdd75779c4c09e0f05a51232dee4fcc1af36"
     },
     "docs/showcase/sports.html": {
-      "bytes": 15993,
-      "sha256": "284f4ee7ba68ce748fe7c05003b17d41c18977221a9f29fab35c2ac1b4410cb3"
+      "bytes": 16426,
+      "sha256": "28889dc415fcd68f1d65149ce60c19fcc50fead48989290c3f1fde65ce47fca6"
     },
     "docs/showcase/television.html": {
-      "bytes": 15257,
-      "sha256": "5b9d1574b863cc7e1adaa42327c2102ffc61bc284024b0a9d6e3b61fd05cd731"
+      "bytes": 15727,
+      "sha256": "9df21ea692d4e0d602b2b6b139a879ca7a48e22830aaab3a88e37913b94525c9"
     },
     "index.html": {
       "bytes": 2293,
@@ -292,8 +304,8 @@
       "sha256": "4e8044419b408c61650081dac2fbd968bbc901f1966bfd772d53deea82b6dbb4"
     },
     "labs/abs_challenges/forecast_study/DATA_ACCESS.html": {
-      "bytes": 9180,
-      "sha256": "4cfdadeb77f383a52edb8408d4c2b32de6b7fb078a6c7fc686cf7b59e3e73ddb"
+      "bytes": 9102,
+      "sha256": "70259d38f55714452cdf26c7d381536dc5da3f2068a86d182632125267070194"
     },
     "labs/abs_challenges/forecast_study/DATA_ACCESS.md": {
       "bytes": 6122,
