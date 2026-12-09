@@ -32,8 +32,8 @@
       "sha256": "b063580863d69be0d965f53e295af37a4fc628ed608c6569a8a6ddac10b464d6"
     },
     "README.md": {
-      "bytes": 6055,
-      "sha256": "c4ed2a0492f4a1975f522b9e34aac4f9d376a1dbb1d06f28ba7657fd71bdf8b4"
+      "bytes": 7442,
+      "sha256": "345e93eaf6abda41d794bb9916c586fe503ae2d00bffa18072ce15470d9c78fb"
     },
     "README.offline.md": {
       "bytes": 3435,
@@ -1076,16 +1076,16 @@
       "sha256": "b9cdd6908ae6fcd33254dccd6d350d3427fc162eab92311762069121270ba57a"
     },
     "release/PUBLISH.md": {
-      "bytes": 3509,
-      "sha256": "dd6a93ee0c728530e7f7a68bee23a1cffb1b7ea36e0066fd16b8e1470ee34a82"
+      "bytes": 4190,
+      "sha256": "36a14a1569b38d79931e08fced89ba4339b4abaccfe50264d23f04496db8c536"
     },
     "release/README.github.md": {
-      "bytes": 3885,
-      "sha256": "20443dfd60043b478414a820fceab56f18eff0dcad6c98b9ad370c8328154337"
+      "bytes": 7442,
+      "sha256": "345e93eaf6abda41d794bb9916c586fe503ae2d00bffa18072ce15470d9c78fb"
     },
     "release/RELEASE_NOTES.md": {
-      "bytes": 4873,
-      "sha256": "cfdb082f6bbb5aa0642ab56cc3d740eb8cf0b13d1d0743601c9bd90f2eabd4e1"
+      "bytes": 2721,
+      "sha256": "9b95ea20af1af961e2e26a2221c280410ba28d66dd15a90ca89a8e708c49b03c"
     },
     "release/build_operator.py": {
       "bytes": 2485,
