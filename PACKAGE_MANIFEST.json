@@ -40,8 +40,8 @@
       "sha256": "a7b739855bdabb088be6abe921bfebf98f1b8bf3fccb155375d26289490ca82d"
     },
     "RUNBOOK.html": {
-      "bytes": 29950,
-      "sha256": "371951db4809389b693a826faef2170ede0ec944eec6dafa3395eef0d14a84ff"
+      "bytes": 29875,
+      "sha256": "55ef8cfa848aa45374d62119be86d5091389044a15ac3c5057460d374650adfb"
     },
     "RUNBOOK.md": {
       "bytes": 23479,
@@ -84,8 +84,8 @@
       "sha256": "14bd8ee90ed0f5bf747711ffb769965cf5ca5fa828348da64ab03580cc7f57f9"
     },
     "docs/showcase/abs-replay.html": {
-      "bytes": 10491,
-      "sha256": "fd70556f35a8973517b60a0e81911869a188bc98bacad69f1b3b6ecb62a279e9"
+      "bytes": 10416,
+      "sha256": "f52e26cbc552bc3ee0af28617356eedfa36c7b73da185a05d7f94876867a5586"
     },
     "docs/showcase/abs-replay.js": {
       "bytes": 12920,
@@ -96,8 +96,8 @@
       "sha256": "631a5ffbafbe033e6f830bddd50af0823aa231de19f9208cb0ff325f09d1debe"
     },
     "docs/showcase/baseball.html": {
-      "bytes": 13938,
-      "sha256": "7590b1159e7517090653aae117ccc030ba11c283dc24097b468c6dec90df378a"
+      "bytes": 13863,
+      "sha256": "0dc7a925674348a7e7a6185c157a37a6894bfd11be4d922836ce7a7ec415afac"
     },
     "docs/showcase/build_abs_replay.py": {
       "bytes": 9874,
@@ -124,8 +124,8 @@
       "sha256": "708cf997fb991fdacb16d153e81bf7768a0765454907df594f8dadcb97b6ff47"
     },
     "docs/showcase/dexter.html": {
-      "bytes": 13660,
-      "sha256": "fd18ae99ef4957a7410c7fce4081c353e4bae6b158d195fb3be4644bd0743c6b"
+      "bytes": 13585,
+      "sha256": "3b60b9393fe4a9589697b2e28d043ce2721359b5205ab9cc22229504f5d19a01"
     },
     "docs/showcase/elevation-receipt.js": {
       "bytes": 829,
@@ -140,8 +140,8 @@
       "sha256": "1989eaaaacec93b05d89c685dc03dd65111f5ee78b37c3b126f63b6e17f959d7"
     },
     "docs/showcase/examples.html": {
-      "bytes": 4511,
-      "sha256": "8cbcf3fffa046d24f22256cd7e877b287717b02fe44395ccf8a04399a1cfe415"
+      "bytes": 4436,
+      "sha256": "cfce77ff17590a781cf667d9a54a4b53b7bf545b4107e780b09bce32d89cff5e"
     },
     "docs/showcase/experience.css": {
       "bytes": 7091,
@@ -168,8 +168,8 @@
       "sha256": "3454d49cabc5f82b57b371b1fbed6ddd7659fa25eb526aad6ac44bc07bfeb52d"
     },
     "docs/showcase/fourth-down.html": {
-      "bytes": 17059,
-      "sha256": "bc9eca0b1dba11ba81022fe56b29dcab260b6fa337aa1d3be6e2a5e39002f50d"
+      "bytes": 16984,
+      "sha256": "ec8d3bcd17a50adb37acc9bec67a9055bf7f8b3c46cba081b3a170c5098c379b"
     },
     "docs/showcase/fourth-down.js": {
       "bytes": 2545,
@@ -184,32 +184,32 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 46021,
-      "sha256": "d67d40b01c5f3b45e7b0ecf55c92c95caafd0634c4683d7b64b8a9f3b123c845"
+      "bytes": 45511,
+      "sha256": "55e3f46b2094ef611a37770d51e21f15a344169842f5ee1c7e007cb380d028d2"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
       "sha256": "9393701839a036008fbb95c68cadabcd2ed24b09fb3e14e4bc393d958a26516b"
     },
     "docs/showcase/input-guide.html": {
-      "bytes": 11298,
-      "sha256": "ebe243a23c7b95c6cda3bb5ea7a30da1c1690198b314ce4a6adae1d5954303d4"
+      "bytes": 11223,
+      "sha256": "dca9cbbd1c08ef045fa9feb09b57f6d267803e8d5b614b61759debc925aeff96"
     },
     "docs/showcase/input-guide.js": {
       "bytes": 1710,
       "sha256": "aa4c70fcdeec6a0bf554d3ac68f74d35959c4cca81a07088a4eb20ec42482110"
     },
     "docs/showcase/methods.html": {
-      "bytes": 32978,
-      "sha256": "a8eb5fdb7d6ec31f97571c5d136051576bf46c49928e6db1f1f59af6a3414074"
+      "bytes": 32653,
+      "sha256": "32534a63030c552dc38fcc0e9ccb222721c319490a46dcafbcceed82aa4c843d"
     },
     "docs/showcase/mortgage-lock.css": {
       "bytes": 5722,
       "sha256": "c541828ec426c890ef1c9ec41246b0dfccb6084a4238d208fa74908f9245d4cb"
     },
     "docs/showcase/mortgage-lock.html": {
-      "bytes": 8563,
-      "sha256": "837f9962f7a351259cc5f42488d9ad7f4d36f309f7a5e11ce5d2529bff60f95b"
+      "bytes": 8488,
+      "sha256": "0171fa6ace815f4abbae576d50fd8495ea220012e47781df182c34c7395c3744"
     },
     "docs/showcase/mortgage-lock.js": {
       "bytes": 12588,
@@ -228,8 +228,8 @@
       "sha256": "e6e56229244189501319ffc35275e07c82dcb8d330a475aa08e89a1e22d670ff"
     },
     "docs/showcase/politics.html": {
-      "bytes": 13053,
-      "sha256": "036ab8ae82f3a9cd4dc1295321b89dda1b2abe6a1da488bd6d6608dc20ef070a"
+      "bytes": 12978,
+      "sha256": "ef1b10201f70785606baa4214dacc420536cede8523bc8a76cdf06515384370c"
     },
     "docs/showcase/portable-reference.js": {
       "bytes": 5831,
@@ -244,8 +244,8 @@
       "sha256": "a1eb374758e23bac0f4abf1ea0a987b5db851c8accea71212fdb33ac329d238e"
     },
     "docs/showcase/presentation-r1.css": {
-      "bytes": 6622,
-      "sha256": "00667d9196b281684c099a63868abd8828ab431a96ca23ddfa1a27248f05d5e0"
+      "bytes": 8223,
+      "sha256": "00d19e75fbf4de6d006f3abe2648ff2fb92885b7de94c31acb0e365fa8b86b0b"
     },
     "docs/showcase/presentation-r1.js": {
       "bytes": 1978,
@@ -272,12 +272,12 @@
       "sha256": "f92f30b73d9d39b50894d4899945cdd75779c4c09e0f05a51232dee4fcc1af36"
     },
     "docs/showcase/sports.html": {
-      "bytes": 16426,
-      "sha256": "28889dc415fcd68f1d65149ce60c19fcc50fead48989290c3f1fde65ce47fca6"
+      "bytes": 16351,
+      "sha256": "7e88f5a3af8bff66cf2e65367e756389245b40ba7144407d11addf1e69e0e3e2"
     },
     "docs/showcase/television.html": {
-      "bytes": 15727,
-      "sha256": "9df21ea692d4e0d602b2b6b139a879ca7a48e22830aaab3a88e37913b94525c9"
+      "bytes": 15652,
+      "sha256": "4f473307e70a7ad01aabb58c043b71c4a2808db638d1bb4c0308becab359208c"
     },
     "index.html": {
       "bytes": 2293,
@@ -304,8 +304,8 @@
       "sha256": "4e8044419b408c61650081dac2fbd968bbc901f1966bfd772d53deea82b6dbb4"
     },
     "labs/abs_challenges/forecast_study/DATA_ACCESS.html": {
-      "bytes": 9102,
-      "sha256": "70259d38f55714452cdf26c7d381536dc5da3f2068a86d182632125267070194"
+      "bytes": 9018,
+      "sha256": "79f92d09c2fd1a791f64f6148129d362944ff255173f7f78cfa111f309675a5b"
     },
     "labs/abs_challenges/forecast_study/DATA_ACCESS.md": {
       "bytes": 6122,
