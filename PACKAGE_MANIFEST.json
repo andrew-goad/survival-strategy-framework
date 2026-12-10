@@ -1,21 +1,5 @@
 {
   "distribution": "Survival Strategy Framework | GitHub Pages",
-  "version": "Portfolio Elevation E7",
-  "publication_revision": "Portfolio Elevation E7",
-  "publication_authorized": true,
-  "source_base": "d50a32bcfcdfbb0bdf4b92cbc58966ecfb9de9ff",
-  "source_staged_tree": "9f3d5ab79fc7d7abb9900fe70134ff040efe5c76",
-  "gh_pages_base": "9c4d9ce07d09674f1501941aff5fce7e5ec3d71e",
-  "reviewed_private_candidate_sha256": "3672a15df5f9ef5811364d082dce807a5065aae02bee3cbc9535e9821dd6b852",
-  "accepted_e7_handoff_sha256": "eb6c7d05d22d8dfbe3d8b8cdbb6977179ee631430b403a25bf8305001a3645bf",
-  "independent_acceptance": {
-    "date": "2026-12-07",
-    "return_sha256": "591fef2eb0c0f3842cd19ff59e6fdfed69fd2129c51621ebd4efefcd81083aa0",
-    "report_sha256": "5465524a26a7791b6bf6d5c73d0e70df5111135f441e3386bdac87f3837a63bb",
-    "disposition": "ACCEPT_WITHIN_REVIEWED_SCOPES_RETAIN_E7_PREPARE_EXACT_PUBLICATION",
-    "browser_attribution": "Owner-executed Windows Edge evidence independently reviewed; earlier failures preserved additively.",
-    "prior_acceptance": "Accepted S2 protection and E1-E7 evidence scopes retained; no new analytical or native qualification."
-  },
   "operator_sha256": "585993f5a3e0dbc8c63e56350d7f2a120be04ba1520def9bea2d5a2612bcf618",
   "operator_treatment": "Existing hosted operator preserved unchanged; current web presentation is a separate edition.",
   "external_original_operator": {
@@ -25,7 +9,7 @@
     "bytes": 9359399,
     "sha256": "65f68df49769b19c20ca890a30a2f43e3001501697f585c9b60255e84ebcc489"
   },
-  "file_count": 360,
+  "file_count": 363,
   "files": {
     ".gitignore": {
       "bytes": 56,
@@ -60,8 +44,8 @@
       "sha256": "a7b739855bdabb088be6abe921bfebf98f1b8bf3fccb155375d26289490ca82d"
     },
     "RUNBOOK.html": {
-      "bytes": 29948,
-      "sha256": "e48de613e7f606f34005797dad7ecf5b569a2b2a7c7728919368f5b54f685a74"
+      "bytes": 29875,
+      "sha256": "55ef8cfa848aa45374d62119be86d5091389044a15ac3c5057460d374650adfb"
     },
     "RUNBOOK.md": {
       "bytes": 23479,
@@ -74,6 +58,10 @@
     "VALIDATION.md": {
       "bytes": 30088,
       "sha256": "03445ba2abfe1cc7d558e2296c4e2df9eae86f4f7e0c58a3947f179405a77456"
+    },
+    "assets/sps-r1.css": {
+      "bytes": 5468,
+      "sha256": "2609d9be171cb6d28dfacc60fb3e8f3bb7849203f8dbba71dda7801441733e51"
     },
     "docs/AI_COLLABORATION.md": {
       "bytes": 3639,
@@ -100,8 +88,8 @@
       "sha256": "14bd8ee90ed0f5bf747711ffb769965cf5ca5fa828348da64ab03580cc7f57f9"
     },
     "docs/showcase/abs-replay.html": {
-      "bytes": 8717,
-      "sha256": "bf77b4cd024b3c6a19c9c59e082123d25796798d651fa2e01c1edb72f6ca4f4a"
+      "bytes": 10416,
+      "sha256": "f52e26cbc552bc3ee0af28617356eedfa36c7b73da185a05d7f94876867a5586"
     },
     "docs/showcase/abs-replay.js": {
       "bytes": 12920,
@@ -112,8 +100,8 @@
       "sha256": "631a5ffbafbe033e6f830bddd50af0823aa231de19f9208cb0ff325f09d1debe"
     },
     "docs/showcase/baseball.html": {
-      "bytes": 13504,
-      "sha256": "907f4cb8ae94eaf6d6fba95adbd6452d9573e5434c90bb931024b731b121169c"
+      "bytes": 13863,
+      "sha256": "0dc7a925674348a7e7a6185c157a37a6894bfd11be4d922836ce7a7ec415afac"
     },
     "docs/showcase/build_abs_replay.py": {
       "bytes": 9874,
@@ -136,12 +124,12 @@
       "sha256": "48c6a14d86725fad95970bf3e34731e204bf2876630eea070ba410f044adc38b"
     },
     "docs/showcase/decisions.js": {
-      "bytes": 7558,
-      "sha256": "fe7c6c4ac94e5e3c77b7f718c61be2724eba76b24d3943d0dbd8a69e122334d0"
+      "bytes": 7691,
+      "sha256": "708cf997fb991fdacb16d153e81bf7768a0765454907df594f8dadcb97b6ff47"
     },
     "docs/showcase/dexter.html": {
-      "bytes": 13229,
-      "sha256": "49dd44a0e9479390d0ad0962231c7b373b9ad1c2c35d3f045af0bfa5ad326357"
+      "bytes": 13585,
+      "sha256": "3b60b9393fe4a9589697b2e28d043ce2721359b5205ab9cc22229504f5d19a01"
     },
     "docs/showcase/downloads/Survival_Strategy_Four_Stories.zip": {
       "bytes": 9398455,
@@ -156,12 +144,12 @@
       "sha256": "e596803edba17427a1f189b38f3170138747a42e0ff3e63042a2bb9911ece576"
     },
     "docs/showcase/elevation.js": {
-      "bytes": 7490,
-      "sha256": "5837e20bbfa49977d86f02515c366f8201ce68d61bde72e48d564c839d4549e3"
+      "bytes": 7487,
+      "sha256": "1989eaaaacec93b05d89c685dc03dd65111f5ee78b37c3b126f63b6e17f959d7"
     },
     "docs/showcase/examples.html": {
-      "bytes": 3664,
-      "sha256": "5df5bb33415caa043eb319f2bd5e01985b594be7b7e2e1a364a8ffe5922c7d89"
+      "bytes": 4436,
+      "sha256": "cfce77ff17590a781cf667d9a54a4b53b7bf545b4107e780b09bce32d89cff5e"
     },
     "docs/showcase/experience.css": {
       "bytes": 7091,
@@ -188,8 +176,8 @@
       "sha256": "3454d49cabc5f82b57b371b1fbed6ddd7659fa25eb526aad6ac44bc07bfeb52d"
     },
     "docs/showcase/fourth-down.html": {
-      "bytes": 16583,
-      "sha256": "a50b0ad4eb2383fb2766b1806fae70c416d894081f08489dbbc8873f3ba0b90b"
+      "bytes": 16984,
+      "sha256": "ec8d3bcd17a50adb37acc9bec67a9055bf7f8b3c46cba081b3a170c5098c379b"
     },
     "docs/showcase/fourth-down.js": {
       "bytes": 2545,
@@ -204,32 +192,32 @@
       "sha256": "47eecdbf79847796262e12408f57a28a0343499e545d5eb961271996f2d9e113"
     },
     "docs/showcase/index.html": {
-      "bytes": 42843,
-      "sha256": "1cad8e3276973a531b3de7c47c7877c3009377aea2a83b220753524774bf6db4"
+      "bytes": 45511,
+      "sha256": "55e3f46b2094ef611a37770d51e21f15a344169842f5ee1c7e007cb380d028d2"
     },
     "docs/showcase/input-guide.css": {
       "bytes": 3780,
       "sha256": "9393701839a036008fbb95c68cadabcd2ed24b09fb3e14e4bc393d958a26516b"
     },
     "docs/showcase/input-guide.html": {
-      "bytes": 10316,
-      "sha256": "d3454026a20fff4f66a09f4c52f0207d980641a9a815836524ff8b03b4f45e77"
+      "bytes": 11223,
+      "sha256": "dca9cbbd1c08ef045fa9feb09b57f6d267803e8d5b614b61759debc925aeff96"
     },
     "docs/showcase/input-guide.js": {
       "bytes": 1710,
       "sha256": "aa4c70fcdeec6a0bf554d3ac68f74d35959c4cca81a07088a4eb20ec42482110"
     },
     "docs/showcase/methods.html": {
-      "bytes": 31381,
-      "sha256": "a0902bffe0d042a161c6b39e43dc763f16e3558854d734c187587f635878f029"
+      "bytes": 32653,
+      "sha256": "32534a63030c552dc38fcc0e9ccb222721c319490a46dcafbcceed82aa4c843d"
     },
     "docs/showcase/mortgage-lock.css": {
       "bytes": 5722,
       "sha256": "c541828ec426c890ef1c9ec41246b0dfccb6084a4238d208fa74908f9245d4cb"
     },
     "docs/showcase/mortgage-lock.html": {
-      "bytes": 8124,
-      "sha256": "875fdf6c6073d5b493b93efc6b027ce70017f141e18581d30a70e16ef6ec4553"
+      "bytes": 8488,
+      "sha256": "0171fa6ace815f4abbae576d50fd8495ea220012e47781df182c34c7395c3744"
     },
     "docs/showcase/mortgage-lock.js": {
       "bytes": 12588,
@@ -248,8 +236,8 @@
       "sha256": "e6e56229244189501319ffc35275e07c82dcb8d330a475aa08e89a1e22d670ff"
     },
     "docs/showcase/politics.html": {
-      "bytes": 12622,
-      "sha256": "33e609ec499d4c77efd387d8d827630cc3652cf1a1c217173f5bad3768b88912"
+      "bytes": 12978,
+      "sha256": "ef1b10201f70785606baa4214dacc420536cede8523bc8a76cdf06515384370c"
     },
     "docs/showcase/portable-reference.js": {
       "bytes": 5831,
@@ -262,6 +250,14 @@
     "docs/showcase/portfolio-shell.css": {
       "bytes": 5575,
       "sha256": "a1eb374758e23bac0f4abf1ea0a987b5db851c8accea71212fdb33ac329d238e"
+    },
+    "docs/showcase/presentation-r1.css": {
+      "bytes": 8223,
+      "sha256": "00d19e75fbf4de6d006f3abe2648ff2fb92885b7de94c31acb0e365fa8b86b0b"
+    },
+    "docs/showcase/presentation-r1.js": {
+      "bytes": 1978,
+      "sha256": "8234fb4ed28f55b591be945e81b3c051ff04374a1ea265b7e8ff6b37d00c503c"
     },
     "docs/showcase/question-studio.css": {
       "bytes": 5244,
@@ -280,16 +276,16 @@
       "sha256": "3ee28ef21d76654729740061697d2dff68a7d925d39ecb4f5640dbd2e23de333"
     },
     "docs/showcase/showcase.js": {
-      "bytes": 10161,
-      "sha256": "043d5a62c0345918c11c6de101b7c73c8a558390b4b47408662e19d546e2ae79"
+      "bytes": 11023,
+      "sha256": "f92f30b73d9d39b50894d4899945cdd75779c4c09e0f05a51232dee4fcc1af36"
     },
     "docs/showcase/sports.html": {
-      "bytes": 15993,
-      "sha256": "284f4ee7ba68ce748fe7c05003b17d41c18977221a9f29fab35c2ac1b4410cb3"
+      "bytes": 16351,
+      "sha256": "7e88f5a3af8bff66cf2e65367e756389245b40ba7144407d11addf1e69e0e3e2"
     },
     "docs/showcase/television.html": {
-      "bytes": 15257,
-      "sha256": "5b9d1574b863cc7e1adaa42327c2102ffc61bc284024b0a9d6e3b61fd05cd731"
+      "bytes": 15652,
+      "sha256": "4f473307e70a7ad01aabb58c043b71c4a2808db638d1bb4c0308becab359208c"
     },
     "index.html": {
       "bytes": 2293,
@@ -316,8 +312,8 @@
       "sha256": "4e8044419b408c61650081dac2fbd968bbc901f1966bfd772d53deea82b6dbb4"
     },
     "labs/abs_challenges/forecast_study/DATA_ACCESS.html": {
-      "bytes": 9180,
-      "sha256": "4cfdadeb77f383a52edb8408d4c2b32de6b7fb078a6c7fc686cf7b59e3e73ddb"
+      "bytes": 9018,
+      "sha256": "79f92d09c2fd1a791f64f6148129d362944ff255173f7f78cfa111f309675a5b"
     },
     "labs/abs_challenges/forecast_study/DATA_ACCESS.md": {
       "bytes": 6122,
@@ -1467,5 +1463,27 @@
       "bytes": 1151,
       "sha256": "a7000d06e2b50ae93f074902b67d9396f94e2cd3c02757c32ce5f73f20075310"
     }
-  }
+  },
+  "historical_E7_publication": {
+    "version": "Portfolio Elevation E7",
+    "publication_revision": "Portfolio Elevation E7",
+    "publication_authorized": true,
+    "source_base": "d50a32bcfcdfbb0bdf4b92cbc58966ecfb9de9ff",
+    "source_staged_tree": "9f3d5ab79fc7d7abb9900fe70134ff040efe5c76",
+    "gh_pages_base": "9c4d9ce07d09674f1501941aff5fce7e5ec3d71e",
+    "reviewed_private_candidate_sha256": "3672a15df5f9ef5811364d082dce807a5065aae02bee3cbc9535e9821dd6b852",
+    "accepted_e7_handoff_sha256": "eb6c7d05d22d8dfbe3d8b8cdbb6977179ee631430b403a25bf8305001a3645bf",
+    "independent_acceptance": {
+      "date": "2026-12-07",
+      "return_sha256": "591fef2eb0c0f3842cd19ff59e6fdfed69fd2129c51621ebd4efefcd81083aa0",
+      "report_sha256": "5465524a26a7791b6bf6d5c73d0e70df5111135f441e3386bdac87f3837a63bb",
+      "disposition": "ACCEPT_WITHIN_REVIEWED_SCOPES_RETAIN_E7_PREPARE_EXACT_PUBLICATION",
+      "browser_attribution": "Owner-executed Windows Edge evidence independently reviewed; earlier failures preserved additively.",
+      "prior_acceptance": "Accepted S2 protection and E1-E7 evidence scopes retained; no new analytical or native qualification."
+    }
+  },
+  "publication_revision": "Survival reader presentation, 2026-12-10",
+  "previous_serving_commit": "cb331e606f4753693b0ad32dd3ca3863cc20a925",
+  "previous_control_sha256": "cd88f44c855194f329f4364a496e0916a913f67ee074e3df7ab320b0c150307f",
+  "source_staged_tree": "aadab2319ec8f7e38e8ab4913befae099bdb5faa"
 }
